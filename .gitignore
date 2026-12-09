@@ -1,0 +1,61 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Large datasets
+data/raw/*
+data/cleaned/*
+data/rejected/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+!data/rejected/.gitkeep
+
+# Runtime logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Generated benchmark files
+benchmarks/results/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
