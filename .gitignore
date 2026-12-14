@@ -59,3 +59,25 @@ desktop.ini
 # Temporary files
 *.tmp
 *.temp
+
+# ==========================================
+# E-commerce Dataset Management
+# ==========================================
+
+# Original verified baseline datasets
+/data/baseline/*
+
+# Raw datasets
+/data/raw/*
+
+# Internal data quality manifests
+/data/quality_manifest/*
+
+# Preserve directory structure
+!/data/baseline/.gitkeep
+!/data/raw/.gitkeep
+!/data/quality_manifest/.gitkeep
+
+# Temporary dataset generation files
+*.tmp
+*.partial
