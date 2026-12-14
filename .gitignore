@@ -81,3 +81,7 @@ desktop.ini
 # Temporary dataset generation files
 *.tmp
 *.partial
+
+# Blind data quality assessment
+/data/injection_work/
+/scripts/data_generation/inject_data_quality_issues.py
