@@ -1,0 +1,17 @@
+M	.gitignore
+A	data/baseline/.gitkeep
+A	data/quality_manifest/.gitkeep
+M	requirements.txt
+A	scripts/data_generation/generate_customers.py
+A	scripts/data_generation/generate_order_items.py
+A	scripts/data_generation/generate_orders.py
+A	scripts/data_generation/generate_payments.py
+A	scripts/data_generation/generate_products.py
+A	scripts/data_generation/order_item_utils.py
+A	scripts/data_generation/smoke_test_orders.py
+A	scripts/data_generation/verify_order_items.py
+A	scripts/data_generation/verify_orders.py
+A	scripts/data_generation/verify_payments.py
+A	scripts/data_generation/verify_products.py
+A	sql/04_create_audit_tables.sql
+A	sql/05_create_indexes.sql
