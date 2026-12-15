@@ -2,7 +2,7 @@
 
 **Project:** E-commerce Data Engineering Pipeline  
 **Project version:** 0.1.0  
-**Engineering ticket:** DE-038
+**Engineering tickets:** DE-038 (static configuration), DE-039 (runtime environment)
 
 ## 1. Overview
 
@@ -19,9 +19,12 @@ ecommerce-data-pipeline/
 │   └── config/
 │       ├── __init__.py
 │       ├── settings.py
-│       └── validators.py
+│       ├── validators.py
+│       └── environment.py
 ├── docs/
-│   └── configuration.md
+│   ├── configuration.md
+│   └── environment_contract.md
+├── .env.example
 └── requirements.txt
 ```
 
@@ -31,6 +34,8 @@ ecommerce-data-pipeline/
 | `src/config/__init__.py` | Configuration package initialization |
 | `src/config/settings.py` | Centralized non-sensitive settings |
 | `src/config/validators.py` | Reusable configuration validation functions |
+| `src/config/environment.py` | Runtime environment retrieval, validation and masking |
+| `docs/environment_contract.md` | Runtime configuration contract and usage |
 | `docs/configuration.md` | Developer configuration reference |
 | `requirements.txt` | Pinned Python dependencies |
 
@@ -251,7 +256,7 @@ These results are from development-time verification commands, not a committed a
 - Keep raw datasets, baseline datasets, hidden quality manifests and the issue-injection script excluded from version control during blind data quality assessment.
 - Review staged changes before committing to prevent accidental disclosure.
 
-Environment variable management is planned for Exercise 39. Final Git protection verification and commit approval are part of the remaining DE-038 closure activities.
+Environment variable management is implemented in DE-039. Its final Git protection review and commit are pending. See [Environment Variable Contract](environment_contract.md).
 
 ## 10. Known Limitations
 
@@ -265,3 +270,50 @@ Environment variable management is planned for Exercise 39. Final Git protection
 - Import checks cover the tested local environment; they do not establish universal portability.
 
 These limitations define the current component scope and will be addressed where applicable in subsequent engineering exercises.
+
+
+## 11. Environment Variable Configuration
+
+DE-039 extends the static configuration foundation with runtime settings. The modules remain separate:
+
+| Module | Responsibility |
+|---|---|
+| `settings.py` | Static project constants, paths, batch sizes and API processing defaults |
+| `validators.py` | Shared validation helpers and explicit static configuration validation |
+| `environment.py` | Explicit environment loading, runtime retrieval, conversion, validation and credential masking |
+
+Runtime configuration uses `python-dotenv` and resolves `.env` through `PROJECT_ROOT`. Existing process variables take precedence over file values; optional defaults apply only to absent settings. Importing the modules does not automatically load configuration or initiate pipeline operations.
+
+### Startup integration
+
+```python
+from src.config.validators import validate_configuration
+from src.config.environment import (
+    get_environment_config,
+    sanitize_environment_config,
+)
+
+
+def main():
+    validate_configuration()
+    config = get_environment_config()
+    safe_config = sanitize_environment_config(config)
+    # Future pipeline modules consume validated settings.
+    # Only approved reporting code may consume safe_config.
+
+
+if __name__ == "__main__":
+    main()
+```
+
+This is an illustrative future startup pattern, not an implemented pipeline entry point. Static validation and runtime validation are explicit and separate. The internal configuration preserves credentials; the reporting copy masks DB_USER and DB_PASSWORD without modifying the original. Neither dictionary should be published indiscriminately, and the reporting copy must never be used for authentication.
+
+| Future integration | Configuration interface |
+|---|---|
+| PostgreSQL connection (40) | Original validated runtime database settings |
+| Logging (41) | APP_ENV, LOG_LEVEL, LOGS_DIR and approved sanitized summaries |
+| REST API extraction (49) | API_BASE_URL and static API_TIMEOUT |
+| API pagination (50) | Static page-size settings |
+| Pipeline orchestration (135) | Explicit static and runtime validation before execution |
+
+DE-039 final targeted verification: 7/7 environment integration checks and 2/2 import checks passed, as reported during development. Database and API connectivity are not tested by these checks. See [Environment Variable Contract](environment_contract.md) for the complete variable reference, function interfaces, security policy and verification limitations.
