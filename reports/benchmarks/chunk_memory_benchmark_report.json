@@ -1,0 +1,781 @@
+{
+    "phase": 14,
+    "package": "8B",
+    "benchmark_name": "COPY Chunk Size and Memory Performance",
+    "status": "Passed",
+    "postgresql_version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+    "configuration": {
+        "records_per_trial": 1000000,
+        "chunk_sizes": [
+            1000,
+            5000,
+            10000,
+            25000,
+            50000,
+            100000,
+            250000
+        ],
+        "timing_repetitions": 3,
+        "memory_repetitions": 1,
+        "random_seed": 42,
+        "loading_method": "COPY",
+        "table_type": "Temporary",
+        "transaction_per_trial": 1,
+        "streaming_generation": true,
+        "dataset_generation_timed": true,
+        "copy_serialization_timed": true,
+        "commit_timed": true,
+        "verification_timed": false,
+        "memory_measurement": "Python tracemalloc peak",
+        "timing_memory_passes_separate": true,
+        "warmup_records": 10000,
+        "warmup_excluded": true
+    },
+    "expected_dataset": {
+        "records": 1000000,
+        "quantity_total": 5498805,
+        "amount_total": "25055383941.81"
+    },
+    "timing_trials": 21,
+    "memory_trials": 7,
+    "total_trials": 28,
+    "passed_trials": 28,
+    "failed_trials": 0,
+    "total_records_loaded_across_trials": 28000000,
+    "summary": [
+        {
+            "chunk_size": 1000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 1000,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 11.409488,
+            "maximum_seconds": 12.406844,
+            "average_seconds": 11.899197,
+            "median_seconds": 11.881259,
+            "standard_deviation_seconds": 0.49892,
+            "median_records_per_second": 84166.16,
+            "peak_python_memory_mib": 0.6801,
+            "fastest": false,
+            "lowest_memory": true,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 23.01
+        },
+        {
+            "chunk_size": 5000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 200,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 10.017112,
+            "maximum_seconds": 10.202018,
+            "average_seconds": 10.134431,
+            "median_seconds": 10.184164,
+            "standard_deviation_seconds": 0.101993,
+            "median_records_per_second": 98191.66,
+            "peak_python_memory_mib": 2.8793,
+            "fastest": false,
+            "lowest_memory": false,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 5.44
+        },
+        {
+            "chunk_size": 10000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 100,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 9.77116,
+            "maximum_seconds": 9.870836,
+            "average_seconds": 9.827538,
+            "median_seconds": 9.840617,
+            "standard_deviation_seconds": 0.051109,
+            "median_records_per_second": 101619.64,
+            "peak_python_memory_mib": 5.629,
+            "fastest": false,
+            "lowest_memory": false,
+            "recommended": true,
+            "slowdown_vs_fastest_percent": 1.89
+        },
+        {
+            "chunk_size": 25000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 40,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 9.586259,
+            "maximum_seconds": 10.332841,
+            "average_seconds": 9.859188,
+            "median_seconds": 9.658464,
+            "standard_deviation_seconds": 0.411781,
+            "median_records_per_second": 103536.13,
+            "peak_python_memory_mib": 13.8831,
+            "fastest": true,
+            "lowest_memory": false,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 0.0
+        },
+        {
+            "chunk_size": 50000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 20,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 9.975473,
+            "maximum_seconds": 11.833379,
+            "average_seconds": 10.728299,
+            "median_seconds": 10.376045,
+            "standard_deviation_seconds": 0.977761,
+            "median_records_per_second": 96375.83,
+            "peak_python_memory_mib": 27.6418,
+            "fastest": false,
+            "lowest_memory": false,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 7.43
+        },
+        {
+            "chunk_size": 100000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 10,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 10.030529,
+            "maximum_seconds": 10.996402,
+            "average_seconds": 10.374593,
+            "median_seconds": 10.096849,
+            "standard_deviation_seconds": 0.539522,
+            "median_records_per_second": 99040.8,
+            "peak_python_memory_mib": 55.0685,
+            "fastest": false,
+            "lowest_memory": false,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 4.54
+        },
+        {
+            "chunk_size": 250000,
+            "records_per_trial": 1000000,
+            "chunks_per_trial": 4,
+            "timing_repetitions": 3,
+            "memory_repetitions": 1,
+            "minimum_seconds": 10.273387,
+            "maximum_seconds": 12.468313,
+            "average_seconds": 11.218739,
+            "median_seconds": 10.914516,
+            "standard_deviation_seconds": 1.128645,
+            "median_records_per_second": 91621.1,
+            "peak_python_memory_mib": 137.5258,
+            "fastest": false,
+            "lowest_memory": false,
+            "recommended": false,
+            "slowdown_vs_fastest_percent": 13.0
+        }
+    ],
+    "recommendation": {
+        "selection_rule": "Lowest measured Python peak memory among chunk sizes within 5% of the fastest median execution time",
+        "fastest_chunk_size": 25000,
+        "fastest_median_seconds": 9.658464,
+        "lowest_memory_chunk_size": 1000,
+        "lowest_peak_memory_mib": 0.6801,
+        "recommended_chunk_size": 10000,
+        "recommended_median_seconds": 9.840617,
+        "recommended_records_per_second": 101619.64,
+        "recommended_peak_memory_mib": 5.629,
+        "recommended_slowdown_percent": 1.89
+    },
+    "timing_results": [
+        {
+            "chunk_size": 100000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 10,
+            "execution_time_seconds": 10.996402,
+            "records_per_second": 90938.84,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 250000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 4,
+            "execution_time_seconds": 10.914516,
+            "records_per_second": 91621.1,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 50000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 20,
+            "execution_time_seconds": 10.376045,
+            "records_per_second": 96375.83,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 25000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 40,
+            "execution_time_seconds": 10.332841,
+            "records_per_second": 96778.8,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 5000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 200,
+            "execution_time_seconds": 10.184164,
+            "records_per_second": 98191.66,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 10000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 100,
+            "execution_time_seconds": 9.77116,
+            "records_per_second": 102341.99,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 1000,
+            "repetition": 1,
+            "records_loaded": 1000000,
+            "chunks_processed": 1000,
+            "execution_time_seconds": 11.881259,
+            "records_per_second": 84166.16,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 10000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 100,
+            "execution_time_seconds": 9.840617,
+            "records_per_second": 101619.64,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 5000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 200,
+            "execution_time_seconds": 10.017112,
+            "records_per_second": 99829.17,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 250000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 4,
+            "execution_time_seconds": 12.468313,
+            "records_per_second": 80203.31,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 1000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 1000,
+            "execution_time_seconds": 12.406844,
+            "records_per_second": 80600.67,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 100000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 10,
+            "execution_time_seconds": 10.096849,
+            "records_per_second": 99040.8,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 50000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 20,
+            "execution_time_seconds": 11.833379,
+            "records_per_second": 84506.72,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 25000,
+            "repetition": 2,
+            "records_loaded": 1000000,
+            "chunks_processed": 40,
+            "execution_time_seconds": 9.658464,
+            "records_per_second": 103536.13,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 50000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 20,
+            "execution_time_seconds": 9.975473,
+            "records_per_second": 100245.88,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 5000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 200,
+            "execution_time_seconds": 10.202018,
+            "records_per_second": 98019.82,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 1000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 1000,
+            "execution_time_seconds": 11.409488,
+            "records_per_second": 87646.35,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 250000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 4,
+            "execution_time_seconds": 10.273387,
+            "records_per_second": 97338.88,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 100000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 10,
+            "execution_time_seconds": 10.030529,
+            "records_per_second": 99695.64,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 25000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 40,
+            "execution_time_seconds": 9.586259,
+            "records_per_second": 104315.98,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 10000,
+            "repetition": 3,
+            "records_loaded": 1000000,
+            "chunks_processed": 100,
+            "execution_time_seconds": 9.870836,
+            "records_per_second": 101308.54,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        }
+    ],
+    "memory_results": [
+        {
+            "chunk_size": 1000,
+            "records_loaded": 1000000,
+            "chunks_processed": 1000,
+            "current_python_memory_mib": 0.0848,
+            "peak_python_memory_mib": 0.6801,
+            "traced_execution_time_seconds": 32.995986,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 5000,
+            "records_loaded": 1000000,
+            "chunks_processed": 200,
+            "current_python_memory_mib": 0.1691,
+            "peak_python_memory_mib": 2.8793,
+            "traced_execution_time_seconds": 32.017932,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 10000,
+            "records_loaded": 1000000,
+            "chunks_processed": 100,
+            "current_python_memory_mib": 0.1687,
+            "peak_python_memory_mib": 5.629,
+            "traced_execution_time_seconds": 31.434531,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 25000,
+            "records_loaded": 1000000,
+            "chunks_processed": 40,
+            "current_python_memory_mib": 0.1687,
+            "peak_python_memory_mib": 13.8831,
+            "traced_execution_time_seconds": 31.927587,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 50000,
+            "records_loaded": 1000000,
+            "chunks_processed": 20,
+            "current_python_memory_mib": 0.1687,
+            "peak_python_memory_mib": 27.6418,
+            "traced_execution_time_seconds": 31.650607,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 100000,
+            "records_loaded": 1000000,
+            "chunks_processed": 10,
+            "current_python_memory_mib": 0.1688,
+            "peak_python_memory_mib": 55.0685,
+            "traced_execution_time_seconds": 32.280978,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        },
+        {
+            "chunk_size": 250000,
+            "records_loaded": 1000000,
+            "chunks_processed": 4,
+            "current_python_memory_mib": 0.1688,
+            "peak_python_memory_mib": 137.5258,
+            "traced_execution_time_seconds": 32.361703,
+            "verification": {
+                "status": "Passed",
+                "records_loaded": 1000000,
+                "duplicate_records": 0,
+                "checks": {
+                    "record_count": true,
+                    "unique_records": true,
+                    "quantity_total": true,
+                    "amount_total": true,
+                    "minimum_id": true,
+                    "maximum_id": true
+                }
+            }
+        }
+    ],
+    "core_data_modified": false,
+    "staging_data_modified": false,
+    "audit_data_modified": false,
+    "total_execution_time_seconds": 466.048
+}

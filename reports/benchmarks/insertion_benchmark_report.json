@@ -1,0 +1,592 @@
+{
+    "phase": 14,
+    "package": "8A",
+    "benchmark_name": "PostgreSQL Insertion Performance",
+    "status": "Passed",
+    "postgresql_version": "PostgreSQL 18.7 on x86_64-windows, compiled by msvc-19.44.35230, 64-bit",
+    "configuration": {
+        "dataset_sizes": [
+            10000,
+            50000,
+            100000
+        ],
+        "repetitions": 3,
+        "random_seed": 42,
+        "methods": [
+            "INSERT",
+            "executemany",
+            "COPY"
+        ],
+        "table_type": "Temporary",
+        "primary_key_enabled": true,
+        "check_constraints_enabled": true,
+        "transaction_per_trial": 1,
+        "warmup_records": 1000,
+        "warmup_excluded": true,
+        "dataset_generation_timed": false,
+        "commit_timed": true,
+        "copy_serialization_timed": true,
+        "verification_timed": false
+    },
+    "total_benchmark_trials": 27,
+    "passed_trials": 27,
+    "failed_trials": 0,
+    "total_records_loaded_across_trials": 1440000,
+    "core_data_modified": false,
+    "staging_data_modified": false,
+    "audit_data_modified": false,
+    "summary": [
+        {
+            "dataset_size": 10000,
+            "method": "INSERT",
+            "repetitions": 3,
+            "minimum_seconds": 1.460115,
+            "maximum_seconds": 2.469657,
+            "average_seconds": 1.86069,
+            "median_seconds": 1.652299,
+            "standard_deviation_seconds": 0.536063,
+            "median_records_per_second": 6052.17,
+            "speedup_vs_insert": 1.0,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 10000,
+            "method": "executemany",
+            "repetitions": 3,
+            "minimum_seconds": 1.690058,
+            "maximum_seconds": 1.867876,
+            "average_seconds": 1.754898,
+            "median_seconds": 1.706759,
+            "standard_deviation_seconds": 0.098198,
+            "median_records_per_second": 5859.06,
+            "speedup_vs_insert": 0.97,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 10000,
+            "method": "COPY",
+            "repetitions": 3,
+            "minimum_seconds": 0.06961,
+            "maximum_seconds": 0.075936,
+            "average_seconds": 0.073369,
+            "median_seconds": 0.074561,
+            "standard_deviation_seconds": 0.003327,
+            "median_records_per_second": 134118.37,
+            "speedup_vs_insert": 22.16,
+            "fastest_method": true
+        },
+        {
+            "dataset_size": 50000,
+            "method": "INSERT",
+            "repetitions": 3,
+            "minimum_seconds": 6.589624,
+            "maximum_seconds": 8.274557,
+            "average_seconds": 7.26678,
+            "median_seconds": 6.936159,
+            "standard_deviation_seconds": 0.889794,
+            "median_records_per_second": 7208.6,
+            "speedup_vs_insert": 1.0,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 50000,
+            "method": "executemany",
+            "repetitions": 3,
+            "minimum_seconds": 6.93442,
+            "maximum_seconds": 7.411535,
+            "average_seconds": 7.224225,
+            "median_seconds": 7.326721,
+            "standard_deviation_seconds": 0.254536,
+            "median_records_per_second": 6824.34,
+            "speedup_vs_insert": 0.95,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 50000,
+            "method": "COPY",
+            "repetitions": 3,
+            "minimum_seconds": 0.283399,
+            "maximum_seconds": 0.356159,
+            "average_seconds": 0.312094,
+            "median_seconds": 0.296723,
+            "standard_deviation_seconds": 0.038739,
+            "median_records_per_second": 168507.33,
+            "speedup_vs_insert": 23.38,
+            "fastest_method": true
+        },
+        {
+            "dataset_size": 100000,
+            "method": "INSERT",
+            "repetitions": 3,
+            "minimum_seconds": 12.840894,
+            "maximum_seconds": 13.355218,
+            "average_seconds": 13.123515,
+            "median_seconds": 13.174433,
+            "standard_deviation_seconds": 0.260915,
+            "median_records_per_second": 7590.46,
+            "speedup_vs_insert": 1.0,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 100000,
+            "method": "executemany",
+            "repetitions": 3,
+            "minimum_seconds": 12.858701,
+            "maximum_seconds": 13.536434,
+            "average_seconds": 13.101674,
+            "median_seconds": 12.909886,
+            "standard_deviation_seconds": 0.377382,
+            "median_records_per_second": 7746.0,
+            "speedup_vs_insert": 1.02,
+            "fastest_method": false
+        },
+        {
+            "dataset_size": 100000,
+            "method": "COPY",
+            "repetitions": 3,
+            "minimum_seconds": 0.569924,
+            "maximum_seconds": 0.599228,
+            "average_seconds": 0.580655,
+            "median_seconds": 0.572812,
+            "standard_deviation_seconds": 0.01615,
+            "median_records_per_second": 174577.35,
+            "speedup_vs_insert": 23.0,
+            "fastest_method": true
+        }
+    ],
+    "individual_results": [
+        {
+            "method": "INSERT",
+            "dataset_size": 10000,
+            "repetition": 1,
+            "execution_time_seconds": 2.469657,
+            "records_per_second": 4049.14,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 10000,
+            "repetition": 1,
+            "execution_time_seconds": 1.867876,
+            "records_per_second": 5353.68,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 10000,
+            "repetition": 1,
+            "execution_time_seconds": 0.075936,
+            "records_per_second": 131689.67,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 10000,
+            "repetition": 2,
+            "execution_time_seconds": 1.690058,
+            "records_per_second": 5916.96,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 10000,
+            "repetition": 2,
+            "execution_time_seconds": 0.06961,
+            "records_per_second": 143656.9,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 10000,
+            "repetition": 2,
+            "execution_time_seconds": 1.460115,
+            "records_per_second": 6848.77,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 10000,
+            "repetition": 3,
+            "execution_time_seconds": 0.074561,
+            "records_per_second": 134118.73,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 10000,
+            "repetition": 3,
+            "execution_time_seconds": 1.652299,
+            "records_per_second": 6052.18,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 10000,
+            "repetition": 3,
+            "execution_time_seconds": 1.706759,
+            "records_per_second": 5859.06,
+            "verification": {
+                "expected_records": 10000,
+                "actual_records": 10000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 50000,
+            "repetition": 1,
+            "execution_time_seconds": 8.274557,
+            "records_per_second": 6042.62,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 50000,
+            "repetition": 1,
+            "execution_time_seconds": 7.326721,
+            "records_per_second": 6824.34,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 50000,
+            "repetition": 1,
+            "execution_time_seconds": 0.296723,
+            "records_per_second": 168507.16,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 50000,
+            "repetition": 2,
+            "execution_time_seconds": 6.93442,
+            "records_per_second": 7210.41,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 50000,
+            "repetition": 2,
+            "execution_time_seconds": 0.356159,
+            "records_per_second": 140386.82,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 50000,
+            "repetition": 2,
+            "execution_time_seconds": 6.936159,
+            "records_per_second": 7208.6,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 50000,
+            "repetition": 3,
+            "execution_time_seconds": 0.283399,
+            "records_per_second": 176429.88,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 50000,
+            "repetition": 3,
+            "execution_time_seconds": 6.589624,
+            "records_per_second": 7587.69,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 50000,
+            "repetition": 3,
+            "execution_time_seconds": 7.411535,
+            "records_per_second": 6746.24,
+            "verification": {
+                "expected_records": 50000,
+                "actual_records": 50000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 100000,
+            "repetition": 1,
+            "execution_time_seconds": 12.840894,
+            "records_per_second": 7787.62,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 100000,
+            "repetition": 1,
+            "execution_time_seconds": 13.536434,
+            "records_per_second": 7387.47,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 100000,
+            "repetition": 1,
+            "execution_time_seconds": 0.599228,
+            "records_per_second": 166881.44,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 100000,
+            "repetition": 2,
+            "execution_time_seconds": 12.858701,
+            "records_per_second": 7776.84,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 100000,
+            "repetition": 2,
+            "execution_time_seconds": 0.572812,
+            "records_per_second": 174577.47,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 100000,
+            "repetition": 2,
+            "execution_time_seconds": 13.174433,
+            "records_per_second": 7590.46,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "COPY",
+            "dataset_size": 100000,
+            "repetition": 3,
+            "execution_time_seconds": 0.569924,
+            "records_per_second": 175461.9,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "INSERT",
+            "dataset_size": 100000,
+            "repetition": 3,
+            "execution_time_seconds": 13.355218,
+            "records_per_second": 7487.71,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        },
+        {
+            "method": "executemany",
+            "dataset_size": 100000,
+            "repetition": 3,
+            "execution_time_seconds": 12.909886,
+            "records_per_second": 7746.0,
+            "verification": {
+                "expected_records": 100000,
+                "actual_records": 100000,
+                "duplicate_records": 0,
+                "quantity_verified": true,
+                "amount_verified": true,
+                "record_range_verified": true,
+                "status": "Passed"
+            }
+        }
+    ],
+    "total_execution_time_seconds": 138.2515
+}
