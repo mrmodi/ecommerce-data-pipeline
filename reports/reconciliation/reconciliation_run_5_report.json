@@ -1,0 +1,186 @@
+{
+    "run_id": 5,
+    "reconciliation_version": "1.0.0",
+    "execution_status": "Success",
+    "transaction_status": "Committed",
+    "evaluation_scope": "Accepted core records only",
+    "started_at": "2026-12-17T13:12:02.334341+00:00",
+    "completed_at": "2026-12-17T13:15:34.926996+00:00",
+    "execution_time_seconds": 212.5924,
+    "orders_per_second": 9249.89,
+    "currency": "INR",
+    "tolerance_amount": "0.00",
+    "settlement_policy_days": 7,
+    "financial_summary": {
+        "reconciled_orders": 1966457,
+        "total_order_amount": "188092809276.91",
+        "total_expected_payment": "163721842138.15",
+        "successful_payment_amount": "171925141041.88",
+        "successful_refund_amount": "16467767252.86",
+        "net_payment_amount": "155457373789.02",
+        "net_payment_difference": "8264468349.13",
+        "total_underpayment": "8470952884.90",
+        "total_overpayment": "206484535.77",
+        "outstanding_refund_amount": "206484535.77",
+        "invalid_refund_count": "0",
+        "excess_refund_amount": "0.00",
+        "total_discrepancies": 440304,
+        "total_items": "4806314",
+        "total_payment_transactions": "2156771",
+        "total_refund_transactions": "172848"
+    },
+    "financial_verification": {
+        "reconciled_orders": {
+            "expected": 1966457,
+            "actual": 1966457,
+            "status": "Passed"
+        },
+        "successful_payment_amount": {
+            "expected": "171925141041.88",
+            "actual": "171925141041.88",
+            "status": "Passed"
+        },
+        "successful_refund_amount": {
+            "expected": "16467767252.86",
+            "actual": "16467767252.86",
+            "status": "Passed"
+        },
+        "net_payment_amount": {
+            "expected": "155457373789.02",
+            "actual": "155457373789.02",
+            "status": "Passed"
+        },
+        "total_items": {
+            "expected": 4806314,
+            "actual": "4806314",
+            "status": "Passed"
+        },
+        "total_payment_transactions": {
+            "expected": 2156771,
+            "actual": "2156771",
+            "status": "Passed"
+        },
+        "total_refund_transactions": {
+            "expected": 172848,
+            "actual": "172848",
+            "status": "Passed"
+        }
+    },
+    "reconciliation_status_distribution": [
+        {
+            "reconciliation_status": "Matched",
+            "severity": "None",
+            "order_count": 1773333,
+            "discrepancy_count": 0
+        },
+        {
+            "reconciliation_status": "Mismatch",
+            "severity": "Error",
+            "order_count": 193124,
+            "discrepancy_count": 440304
+        }
+    ],
+    "payment_classification_distribution": [
+        {
+            "payment_classification": "Fully Paid",
+            "order_count": 1622409,
+            "expected_payment_amount": "155250889253.25",
+            "net_payment_amount": "155250889253.25",
+            "payment_difference": "0.00"
+        },
+        {
+            "payment_classification": "No Payment Required",
+            "order_count": 253550,
+            "expected_payment_amount": "0.00",
+            "net_payment_amount": "0.00",
+            "payment_difference": "0.00"
+        },
+        {
+            "payment_classification": "Unpaid",
+            "order_count": 88411,
+            "expected_payment_amount": "8470952884.90",
+            "net_payment_amount": "0.00",
+            "payment_difference": "8470952884.90"
+        },
+        {
+            "payment_classification": "Refund Outstanding",
+            "order_count": 2087,
+            "expected_payment_amount": "0.00",
+            "net_payment_amount": "206484535.77",
+            "payment_difference": "-206484535.77"
+        }
+    ],
+    "refund_classification_distribution": [
+        {
+            "refund_classification": "No Refund",
+            "order_count": 1793609,
+            "successful_refund_amount": "0.00"
+        },
+        {
+            "refund_classification": "Fully Refunded",
+            "order_count": 172848,
+            "successful_refund_amount": "16467767252.86"
+        }
+    ],
+    "discrepancy_distribution": [
+        {
+            "discrepancy_code": "SUBTOTAL_MISMATCH",
+            "severity": "Error",
+            "occurrences": 94046
+        },
+        {
+            "discrepancy_code": "ORDER_TOTAL_MISMATCH",
+            "severity": "Error",
+            "occurrences": 94046
+        },
+        {
+            "discrepancy_code": "TAX_MISMATCH",
+            "severity": "Error",
+            "occurrences": 91249
+        },
+        {
+            "discrepancy_code": "PAYMENT_MISMATCH",
+            "severity": "Error",
+            "occurrences": 90498
+        },
+        {
+            "discrepancy_code": "DISCOUNT_MISMATCH",
+            "severity": "Error",
+            "occurrences": 56953
+        },
+        {
+            "discrepancy_code": "MISSING_ORDER_ITEMS",
+            "severity": "Error",
+            "occurrences": 13512
+        }
+    ],
+    "settlement_status_distribution": [
+        {
+            "settlement_status": "Settled",
+            "order_count": 1622409,
+            "outstanding_payment_amount": "0.00"
+        },
+        {
+            "settlement_status": "Not Applicable",
+            "order_count": 253550,
+            "outstanding_payment_amount": "0.00"
+        },
+        {
+            "settlement_status": "Overdue",
+            "order_count": 90498,
+            "outstanding_payment_amount": "8470952884.90"
+        }
+    ],
+    "coverage_summary": {
+        "orders_with_known_quarantined_children": 117846,
+        "known_rejected_items": "100488",
+        "known_rejected_payments": "22204"
+    },
+    "limitations": [
+        "Synthetic financial data",
+        "Only accepted core records reconciled",
+        "Known quarantined children reported when their order ID can be identified",
+        "Seven-day settlement deadline is a project-specific assumption",
+        "Successful execution does not imply all orders are financially matched"
+    ]
+}
