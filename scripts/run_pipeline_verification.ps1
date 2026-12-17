@@ -1,6 +1,6 @@
 $ErrorActionPreference = "Stop"
 
-$testFile = "tests/test_phase16_package10c.py"
+$testFile = "tests/test_pipeline_orchestration.py"
 
 if (-not (Test-Path -LiteralPath $testFile)) {
 
@@ -21,7 +21,7 @@ Write-Host "===================================="
     $testFile `
     -v `
     --tb=short `
-    --junitxml=reports/testing/package_10c_junit.xml
+    --junitxml=reports/testing/orchestration_test_results.xml
 
 if ($LASTEXITCODE -ne 0) {
 
@@ -46,4 +46,4 @@ Write-Host "PACKAGE 10C: All orchestration stages passed."
 
 Write-Host "Read-only historical production verification and rollback-only isolated workflow completed."
 
-Write-Host "Final report: reports/testing/phase16_final_verification_report.json"
+Write-Host "Final report: reports/testing/pipeline_verification_report.json"

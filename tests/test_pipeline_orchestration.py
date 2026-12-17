@@ -343,12 +343,12 @@ def test_combined_evidence_uses_all_three_packages(
     )
 
     make_junit(
-        testing / "package_10b_junit.xml",
+        testing / "database_integration_test_results.xml",
         52,
     )
 
     make_junit(
-        testing / "package_10c_junit.xml",
+        testing / "orchestration_test_results.xml",
         14,
     )
 
@@ -445,7 +445,7 @@ def test_workflow_failure_writes_report_without_running_downstream(
 
     report_path = (
         tmp_path
-        / "phase16_final_verification_report.json"
+        / "pipeline_verification_report.json"
     )
 
     report = json.loads(

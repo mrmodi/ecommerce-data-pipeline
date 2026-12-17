@@ -725,7 +725,7 @@ def write_report(report):
 
     report_path = (
         directory
-        / "phase13_integration_report.json"
+        / "incremental_verification_report.json"
     )
 
     temporary_path = (

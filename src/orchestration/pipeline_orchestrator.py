@@ -314,11 +314,11 @@ def read_project_evidence(report_dir=REPORT_DIR):
             381,
         ),
         "10B": read_junit(
-            report_dir / "package_10b_junit.xml",
+            report_dir / "database_integration_test_results.xml",
             52,
         ),
         "10C": read_junit(
-            report_dir / "package_10c_junit.xml",
+            report_dir / "orchestration_test_results.xml",
             14,
         ),
     }
@@ -430,7 +430,7 @@ def verify_full_history():
     from src.database import connection
 
     from src.incremental import (
-        phase13_verification as historical,
+        verify_incremental_pipeline as historical,
     )
 
     from src.loading import (
@@ -1743,9 +1743,9 @@ def run_orchestration(mode="final", report_dir=REPORT_DIR):
     }
 
     filename = (
-        "phase16_final_verification_report.json"
+        "pipeline_verification_report.json"
         if mode == "final"
-        else f"phase16_{mode}_report.json"
+        else f"pipeline_{mode}_report.json"
     )
 
     path = write_json(
@@ -1754,7 +1754,7 @@ def run_orchestration(mode="final", report_dir=REPORT_DIR):
     )
 
     print("\n" + "=" * 80)
-    print("PHASE 16 PACKAGE 10C ORCHESTRATION SUMMARY")
+    print("PIPELINE ORCHESTRATION AND VERIFICATION SUMMARY")
     print("=" * 80)
 
     for stage in steps:

@@ -1,43 +1,50 @@
-
-# Virtual environments
+# Python virtual environments
 .venv/
 venv/
 env/
 
-# Python cache
+# Python bytecode and cache
 __pycache__/
 *.py[cod]
-*.pyo
 
-# Environment variables and credentials
+# Environment configuration and credentials
 .env
 .env.*
 !.env.example
 
-# Large datasets
-data/raw/*
-data/cleaned/*
-data/rejected/*
+# Generated datasets and internal quality manifests
+/data/baseline/*
+/data/raw/*
+/data/cleaned/*
+/data/rejected/*
+/data/quality_manifest/*
+/data/injection_work/
 
-# Preserve directory structure
-!data/raw/.gitkeep
-!data/cleaned/.gitkeep
-!data/rejected/.gitkeep
+# Preserve empty data directories
+!/data/baseline/.gitkeep
+!/data/raw/.gitkeep
+!/data/cleaned/.gitkeep
+!/data/rejected/.gitkeep
+!/data/quality_manifest/.gitkeep
+
+
 
 # Runtime logs
-logs/*
-!logs/.gitkeep
+/logs/*
+!/logs/.gitkeep
 *.log
 
-# Generated benchmark files
-benchmarks/results/
+# Local benchmark outputs
+/benchmarks/results/
 
-# Testing and coverage
+# Testing and coverage artifacts
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
+/reports/testing/coverage_html/
 
-# Database files
+# Database backups and local database files
 *.db
 *.sqlite
 *.sqlite3
@@ -47,8 +54,6 @@ htmlcov/
 # IDE settings
 .vscode/
 .idea/
-
-# Jupyter checkpoints
 .ipynb_checkpoints/
 
 # Operating system files
@@ -56,45 +61,15 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# Temporary files
+# Temporary files and backups
 *.tmp
 *.temp
-
-# ==========================================
-# E-commerce Dataset Management
-# ==========================================
-
-# Original verified baseline datasets
-/data/baseline/*
-
-# Raw datasets
-/data/raw/*
-
-# Internal data quality manifests
-/data/quality_manifest/*
-
-# Preserve directory structure
-!/data/baseline/.gitkeep
-!/data/raw/.gitkeep
-!/data/quality_manifest/.gitkeep
-
-# Temporary dataset generation files
-*.tmp
 *.partial
-
-# Blind data quality assessment
-/data/injection_work/
-/scripts/data_generation/inject_data_quality_issues.py
-
-# Automated testing
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-reports/testing/coverage_html/
-
-# Temporary source review
-package_10a_source_review.txt
-
-# Temporary backup files
 *.bak
+
+# Temporary source review exports
+/*_source_review.txt
+
+# Development package archives
+/phase*_package*.zip
+/package_*.zip

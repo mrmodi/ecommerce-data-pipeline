@@ -7,9 +7,9 @@
     ],
     "mode": "final",
     "status": "Passed",
-    "started_at": "2026-12-17T17:14:50.267078+00:00",
-    "completed_at": "2026-12-17T17:15:02.744071+00:00",
-    "execution_seconds": 12.4766,
+    "started_at": "2026-12-17T17:36:25.933282+00:00",
+    "completed_at": "2026-12-17T17:36:38.010908+00:00",
+    "execution_seconds": 12.0772,
     "total_stages": 3,
     "passed_stages": 3,
     "failed_stages": 0,
@@ -39,7 +39,7 @@
                         "passed": 381
                     },
                     "10B": {
-                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\package_10b_junit.xml",
+                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\database_integration_test_results.xml",
                         "tests": 52,
                         "failures": 0,
                         "errors": 0,
@@ -47,7 +47,7 @@
                         "passed": 52
                     },
                     "10C": {
-                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\package_10c_junit.xml",
+                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\orchestration_test_results.xml",
                         "tests": 14,
                         "failures": 0,
                         "errors": 0,
@@ -97,7 +97,7 @@
                 },
                 "benchmark_report": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\benchmarks\\consolidated_performance_report.json"
             },
-            "execution_seconds": 0.051
+            "execution_seconds": 0.0215
         },
         {
             "stage": "Live read-only historical production verification",
@@ -957,7 +957,7 @@
                 "passed_checks": 43,
                 "total_checks": 43
             },
-            "execution_seconds": 12.0326
+            "execution_seconds": 11.5369
         },
         {
             "stage": "Fresh isolated end-to-end incremental smoke",
@@ -973,8 +973,8 @@
                 "expected_failure_recovery": "Savepoint rollback and fresh retry; persistent failure audit and checksum recovery verified in historical stage",
                 "step_outputs": {
                     "initial_load": {
-                        "run_id": 11,
-                        "batch_id": 6,
+                        "run_id": 41,
+                        "batch_id": 26,
                         "source_name": "customers",
                         "mode": "Incremental",
                         "status": "Success",
@@ -992,15 +992,15 @@
                         "starting_watermark": {
                             "last_watermark": "2024-01-01T10:00:00",
                             "last_record_key": 1,
-                            "last_successful_run_id": 10
+                            "last_successful_run_id": 40
                         },
                         "final_watermark": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "watermark_advanced": true,
-                        "execution_time_seconds": 0.0283
+                        "execution_time_seconds": 0.04
                     },
                     "no_change_run": {
                         "run_id": null,
@@ -1022,19 +1022,19 @@
                         "starting_watermark": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "final_watermark": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "watermark_advanced": false,
-                        "execution_time_seconds": 0.0024
+                        "execution_time_seconds": 0.0022
                     },
                     "incremental_update": {
-                        "run_id": 12,
-                        "batch_id": 7,
+                        "run_id": 42,
+                        "batch_id": 27,
                         "source_name": "customers",
                         "mode": "Incremental",
                         "status": "Success",
@@ -1052,19 +1052,19 @@
                         "starting_watermark": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "final_watermark": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "watermark_advanced": true,
-                        "execution_time_seconds": 0.0226
+                        "execution_time_seconds": 0.0136
                     },
                     "replay": {
-                        "run_id": 13,
-                        "batch_id": 8,
+                        "run_id": 43,
+                        "batch_id": 28,
                         "source_name": "customers",
                         "mode": "Replay",
                         "status": "Success",
@@ -1082,15 +1082,15 @@
                         "starting_watermark": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "final_watermark": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "watermark_advanced": false,
-                        "execution_time_seconds": 0.0114
+                        "execution_time_seconds": 0.0131
                     },
                     "intentional_failure": {
                         "expected_failure_observed": true,
@@ -1100,8 +1100,8 @@
                         "rollback_verified": true
                     },
                     "retry": {
-                        "run_id": 15,
-                        "batch_id": 10,
+                        "run_id": 45,
+                        "batch_id": 30,
                         "source_name": "customers",
                         "mode": "Incremental",
                         "status": "Success",
@@ -1119,15 +1119,15 @@
                         "starting_watermark": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "final_watermark": {
                             "last_watermark": "2024-01-04T10:00:00",
                             "last_record_key": 6,
-                            "last_successful_run_id": 15
+                            "last_successful_run_id": 45
                         },
                         "watermark_advanced": true,
-                        "execution_time_seconds": 0.0098
+                        "execution_time_seconds": 0.0109
                     }
                 },
                 "synthetic_snapshot_before_final_rollback": {
@@ -1141,7 +1141,7 @@
                     "watermark": [
                         "2024-01-04T10:00:00",
                         6,
-                        15
+                        45
                     ]
                 },
                 "checked_empty_tables": [
@@ -1252,12 +1252,12 @@
                         "actual": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "expected": {
                             "last_watermark": "2024-01-02T10:00:00",
                             "last_record_key": 3,
-                            "last_successful_run_id": 11
+                            "last_successful_run_id": 41
                         },
                         "passed": true
                     },
@@ -1328,12 +1328,12 @@
                         "actual": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "expected": {
                             "last_watermark": "2024-01-03T10:00:00",
                             "last_record_key": 4,
-                            "last_successful_run_id": 12
+                            "last_successful_run_id": 42
                         },
                         "passed": true
                     },
@@ -1366,7 +1366,7 @@
                             "watermark": [
                                 "2024-01-03T10:00:00",
                                 4,
-                                12
+                                42
                             ]
                         },
                         "expected": {
@@ -1380,7 +1380,7 @@
                             "watermark": [
                                 "2024-01-03T10:00:00",
                                 4,
-                                12
+                                42
                             ]
                         },
                         "passed": true
@@ -1475,8 +1475,8 @@
                     },
                     {
                         "check": "Final synthetic watermark belongs to retry",
-                        "actual": 15,
-                        "expected": 15,
+                        "actual": 45,
+                        "expected": 45,
                         "passed": true
                     },
                     {
@@ -1607,7 +1607,7 @@
                 "passed_checks": 39,
                 "total_checks": 39
             },
-            "execution_seconds": 0.3929
+            "execution_seconds": 0.5187
         }
     ]
 }

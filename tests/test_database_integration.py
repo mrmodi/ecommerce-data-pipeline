@@ -46,7 +46,7 @@ def isolated_database(monkeypatch):
     """Redirect the production connection helper only after a safety check."""
     explicit_name = os.environ.get("PHASE16_TEST_DB")
     if not explicit_name:
-        pytest.skip("Use scripts/run_package_10b_tests.ps1 for database tests")
+        pytest.skip("Use scripts/run_integration_tests.ps1 for database tests")
     if explicit_name != TEST_DB:
         pytest.fail("Refusing to operate outside the dedicated Phase 16 test DB")
     required = ["PHASE16_TEST_HOST", "PHASE16_TEST_PORT",
