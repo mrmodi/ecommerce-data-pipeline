@@ -1,0 +1,1613 @@
+{
+    "phase": 16,
+    "package": "10C",
+    "exercises": [
+        135,
+        136
+    ],
+    "mode": "final",
+    "status": "Passed",
+    "started_at": "2026-12-17T17:14:50.267078+00:00",
+    "completed_at": "2026-12-17T17:15:02.744071+00:00",
+    "execution_seconds": 12.4766,
+    "total_stages": 3,
+    "passed_stages": 3,
+    "failed_stages": 0,
+    "skipped_stages": 0,
+    "full_pipeline_rerun": false,
+    "production_access_policy": "Read-only verification; no production write mode",
+    "smoke_data_policy": "Dedicated marked test database; outer transaction rollback",
+    "scope_limitations": [
+        "Full 10-million-record historical execution is verified, not re-executed.",
+        "A fresh end-to-end run executes the existing customer incremental pipeline.",
+        "The current full-load and reconciliation managers are tied to historical run 5.",
+        "The smoke intentionally rolls back synthetic rows; test sequences may advance.",
+        "Historical full-run throughput is elapsed audit timing, not active processing throughput."
+    ],
+    "stages": [
+        {
+            "stage": "Previously completed testing and benchmark evidence",
+            "status": "Passed",
+            "details": {
+                "test_reports": {
+                    "10A": {
+                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\unit_test_results.xml",
+                        "tests": 381,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "passed": 381
+                    },
+                    "10B": {
+                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\package_10b_junit.xml",
+                        "tests": 52,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "passed": 52
+                    },
+                    "10C": {
+                        "path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\testing\\package_10c_junit.xml",
+                        "tests": 14,
+                        "failures": 0,
+                        "errors": 0,
+                        "skipped": 0,
+                        "passed": 14
+                    }
+                },
+                "combined_passed_tests": 447,
+                "package_10a_scoped_coverage_percent": 97.73,
+                "coverage_scope": "Original Package 10A measured modules only",
+                "benchmark_verification": {
+                    "checks": {
+                        "8A_report_passed": true,
+                        "8A_all_trials_passed": true,
+                        "8A_trial_count_consistent": true,
+                        "8B_report_passed": true,
+                        "8B_all_trials_passed": true,
+                        "8B_trial_count_consistent": true,
+                        "8B_recommended_chunk_exists": true,
+                        "8C_report_passed": true,
+                        "8C_all_benchmarks_passed": true,
+                        "8C_result_count_consistent": true,
+                        "8C_all_query_results_match": true,
+                        "8C_all_benchmark_indexes_used": true,
+                        "8C_core_counts_preserved": true,
+                        "8C_permanent_indexes_preserved": true,
+                        "8D_report_passed": true,
+                        "8D_all_original_checks_passed": true,
+                        "8D_expected_volume_processed": true,
+                        "8D_record_accounting_valid": true,
+                        "8D_accepted_accounting_valid": true,
+                        "8D_all_full_run_batches_successful": true,
+                        "8D_core_counts_match_verified_baseline": true,
+                        "8D_core_total_valid": true,
+                        "8D_read_only_analysis": true,
+                        "8D_batch_lifecycle_timing_verified": true,
+                        "8D_invalid_active_throughput_excluded": true,
+                        "8D_database_storage_available": true,
+                        "cross_package_no_reported_data_modifications": true,
+                        "cross_package_core_counts_consistent": true,
+                        "cross_package_all_reports_available": true
+                    },
+                    "passed_checks": 29,
+                    "failed_checks": 0,
+                    "total_checks": 29,
+                    "status": "Passed"
+                },
+                "benchmark_report": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\benchmarks\\consolidated_performance_report.json"
+            },
+            "execution_seconds": 0.051
+        },
+        {
+            "stage": "Live read-only historical production verification",
+            "status": "Passed",
+            "details": {
+                "production_database": "ecommerce_db",
+                "transaction": {
+                    "database": "ecommerce_db",
+                    "read_only": "on",
+                    "isolation": "repeatable read"
+                },
+                "full_run_rerun": false,
+                "core_counts": {
+                    "customers": 496969,
+                    "products": 98752,
+                    "orders": 1966457,
+                    "order_items": 4806314,
+                    "payments": 2329619
+                },
+                "total_core_records": 9698111,
+                "historical_runs": [
+                    {
+                        "run_id": 5,
+                        "load_type": "Full",
+                        "status": "Success",
+                        "records_processed": 10000000,
+                        "records_accepted": 9697561,
+                        "records_rejected": 302439,
+                        "records_inserted": 9697561,
+                        "records_updated": 0,
+                        "records_unchanged": 0,
+                        "successful_batches": 1090,
+                        "failed_batches": 0,
+                        "duration_seconds": "66534.280"
+                    },
+                    {
+                        "run_id": 7,
+                        "load_type": "Incremental",
+                        "status": "Success",
+                        "records_processed": 850,
+                        "records_accepted": 800,
+                        "records_rejected": 50,
+                        "records_inserted": 500,
+                        "records_updated": 300,
+                        "records_unchanged": 0,
+                        "successful_batches": 1,
+                        "failed_batches": 0,
+                        "duration_seconds": "2.445"
+                    },
+                    {
+                        "run_id": 8,
+                        "load_type": "Incremental",
+                        "status": "Success",
+                        "records_processed": 1000,
+                        "records_accepted": 950,
+                        "records_rejected": 50,
+                        "records_inserted": 0,
+                        "records_updated": 0,
+                        "records_unchanged": 950,
+                        "successful_batches": 1,
+                        "failed_batches": 0,
+                        "duration_seconds": "1.668"
+                    },
+                    {
+                        "run_id": 9,
+                        "load_type": "Incremental",
+                        "status": "Failed",
+                        "records_processed": 0,
+                        "records_accepted": 0,
+                        "records_rejected": 0,
+                        "records_inserted": 0,
+                        "records_updated": 0,
+                        "records_unchanged": 0,
+                        "successful_batches": 0,
+                        "failed_batches": 1,
+                        "duration_seconds": "0.542"
+                    },
+                    {
+                        "run_id": 10,
+                        "load_type": "Incremental",
+                        "status": "Success",
+                        "records_processed": 1000,
+                        "records_accepted": 950,
+                        "records_rejected": 50,
+                        "records_inserted": 0,
+                        "records_updated": 0,
+                        "records_unchanged": 950,
+                        "successful_batches": 1,
+                        "failed_batches": 0,
+                        "duration_seconds": "1.900"
+                    },
+                    {
+                        "run_id": 11,
+                        "load_type": "Reprocess",
+                        "status": "Success",
+                        "records_processed": 50,
+                        "records_accepted": 50,
+                        "records_rejected": 0,
+                        "records_inserted": 50,
+                        "records_updated": 0,
+                        "records_unchanged": 0,
+                        "successful_batches": 1,
+                        "failed_batches": 0,
+                        "duration_seconds": "0.571"
+                    }
+                ],
+                "full_run_sources": {
+                    "customers": {
+                        "source_name": "customers",
+                        "batches": 50,
+                        "successful_batches": 50,
+                        "extracted": "500000",
+                        "staged": "500000",
+                        "processed": "500000",
+                        "accepted": "496419",
+                        "rejected": "3581"
+                    },
+                    "order_items": {
+                        "source_name": "order_items",
+                        "batches": 500,
+                        "successful_batches": 500,
+                        "extracted": "5000000",
+                        "staged": "5000000",
+                        "processed": "5000000",
+                        "accepted": "4806314",
+                        "rejected": "193686"
+                    },
+                    "orders": {
+                        "source_name": "orders",
+                        "batches": 200,
+                        "successful_batches": 200,
+                        "extracted": "2000000",
+                        "staged": "2000000",
+                        "processed": "2000000",
+                        "accepted": "1966457",
+                        "rejected": "33543"
+                    },
+                    "payments": {
+                        "source_name": "payments",
+                        "batches": 240,
+                        "successful_batches": 240,
+                        "extracted": "2400000",
+                        "staged": "2400000",
+                        "processed": "2400000",
+                        "accepted": "2329619",
+                        "rejected": "70381"
+                    },
+                    "products": {
+                        "source_name": "products",
+                        "batches": 100,
+                        "successful_batches": 100,
+                        "extracted": "100000",
+                        "staged": "100000",
+                        "processed": "100000",
+                        "accepted": "98752",
+                        "rejected": "1248"
+                    }
+                },
+                "watermark": {
+                    "source_name": "customers",
+                    "watermark_column": "updated_at",
+                    "last_watermark": "2026-12-17T18:57:12",
+                    "last_record_key": 500550,
+                    "last_successful_run_id": 7
+                },
+                "recovery": {
+                    "rollback_verification": {
+                        "staging_records": 0,
+                        "cleaned_records": 0,
+                        "validation_issues": 0,
+                        "rejected_records": 0
+                    },
+                    "failure_checkpoint": {
+                        "stage": "failed",
+                        "committed_records": 0,
+                        "transaction_rolled_back": true,
+                        "processed_before_rollback": 100
+                    }
+                },
+                "rejection_lifecycle": [
+                    {
+                        "run_id": 7,
+                        "status": "Resolved",
+                        "total": 50
+                    },
+                    {
+                        "run_id": 8,
+                        "status": "Ignored",
+                        "total": 50
+                    },
+                    {
+                        "run_id": 10,
+                        "status": "Ignored",
+                        "total": 50
+                    }
+                ],
+                "referential_integrity": {
+                    "Orders without customers": 0,
+                    "Order items without orders": 0,
+                    "Order items without products": 0,
+                    "Payments without orders": 0,
+                    "Payments without original payments": 0
+                },
+                "financial_summary": {
+                    "reconciled_orders": 1966457,
+                    "total_order_amount": "188092809276.91",
+                    "total_expected_payment": "163721842138.15",
+                    "successful_payment_amount": "171925141041.88",
+                    "successful_refund_amount": "16467767252.86",
+                    "net_payment_amount": "155457373789.02",
+                    "net_payment_difference": "8264468349.13",
+                    "total_underpayment": "8470952884.90",
+                    "total_overpayment": "206484535.77",
+                    "outstanding_refund_amount": "206484535.77",
+                    "invalid_refund_count": "0",
+                    "excess_refund_amount": "0.00",
+                    "total_discrepancies": 440304,
+                    "total_items": "4806314",
+                    "total_payment_transactions": "2156771",
+                    "total_refund_transactions": "172848"
+                },
+                "financial_verification": {
+                    "reconciled_orders": {
+                        "expected": 1966457,
+                        "actual": 1966457,
+                        "status": "Passed"
+                    },
+                    "successful_payment_amount": {
+                        "expected": "171925141041.88",
+                        "actual": "171925141041.88",
+                        "status": "Passed"
+                    },
+                    "successful_refund_amount": {
+                        "expected": "16467767252.86",
+                        "actual": "16467767252.86",
+                        "status": "Passed"
+                    },
+                    "net_payment_amount": {
+                        "expected": "155457373789.02",
+                        "actual": "155457373789.02",
+                        "status": "Passed"
+                    },
+                    "total_items": {
+                        "expected": 4806314,
+                        "actual": "4806314",
+                        "status": "Passed"
+                    },
+                    "total_payment_transactions": {
+                        "expected": 2156771,
+                        "actual": "2156771",
+                        "status": "Passed"
+                    },
+                    "total_refund_transactions": {
+                        "expected": 172848,
+                        "actual": "172848",
+                        "status": "Passed"
+                    }
+                },
+                "core_indexes": {
+                    "total_indexes": 25,
+                    "invalid_indexes": 0
+                },
+                "checks": [
+                    {
+                        "check": "Production read-only transaction",
+                        "actual": "on",
+                        "expected": "on",
+                        "passed": true
+                    },
+                    {
+                        "check": "Core customers count",
+                        "expected": 496969,
+                        "actual": 496969,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core products count",
+                        "expected": 98752,
+                        "actual": 98752,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core orders count",
+                        "expected": 1966457,
+                        "actual": 1966457,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core order_items count",
+                        "expected": 4806314,
+                        "actual": 4806314,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core payments count",
+                        "expected": 2329619,
+                        "actual": 2329619,
+                        "passed": true
+                    },
+                    {
+                        "check": "Total core records",
+                        "expected": 9698111,
+                        "actual": 9698111,
+                        "passed": true
+                    },
+                    {
+                        "check": "Expected pipeline run IDs",
+                        "expected": [
+                            5,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11
+                        ],
+                        "actual": [
+                            5,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 5",
+                        "expected": [
+                            "Full",
+                            "Success",
+                            10000000,
+                            9697561,
+                            302439,
+                            9697561,
+                            0,
+                            0,
+                            1090,
+                            0
+                        ],
+                        "actual": [
+                            "Full",
+                            "Success",
+                            10000000,
+                            9697561,
+                            302439,
+                            9697561,
+                            0,
+                            0,
+                            1090,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 7",
+                        "expected": [
+                            "Incremental",
+                            "Success",
+                            850,
+                            800,
+                            50,
+                            500,
+                            300,
+                            0,
+                            1,
+                            0
+                        ],
+                        "actual": [
+                            "Incremental",
+                            "Success",
+                            850,
+                            800,
+                            50,
+                            500,
+                            300,
+                            0,
+                            1,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 8",
+                        "expected": [
+                            "Incremental",
+                            "Success",
+                            1000,
+                            950,
+                            50,
+                            0,
+                            0,
+                            950,
+                            1,
+                            0
+                        ],
+                        "actual": [
+                            "Incremental",
+                            "Success",
+                            1000,
+                            950,
+                            50,
+                            0,
+                            0,
+                            950,
+                            1,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 9",
+                        "expected": [
+                            "Incremental",
+                            "Failed",
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "actual": [
+                            "Incremental",
+                            "Failed",
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 10",
+                        "expected": [
+                            "Incremental",
+                            "Success",
+                            1000,
+                            950,
+                            50,
+                            0,
+                            0,
+                            950,
+                            1,
+                            0
+                        ],
+                        "actual": [
+                            "Incremental",
+                            "Success",
+                            1000,
+                            950,
+                            50,
+                            0,
+                            0,
+                            950,
+                            1,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline run 11",
+                        "expected": [
+                            "Reprocess",
+                            "Success",
+                            50,
+                            50,
+                            0,
+                            50,
+                            0,
+                            0,
+                            1,
+                            0
+                        ],
+                        "actual": [
+                            "Reprocess",
+                            "Success",
+                            50,
+                            50,
+                            0,
+                            50,
+                            0,
+                            0,
+                            1,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Pipeline counter balance violations",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Customer watermark protection",
+                        "expected": [
+                            "updated_at",
+                            "2026-12-17 18:57:12",
+                            500550,
+                            7
+                        ],
+                        "actual": [
+                            "updated_at",
+                            "2026-12-17 18:57:12",
+                            500550,
+                            7
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "New incremental customers",
+                        "expected": 500,
+                        "actual": 500,
+                        "passed": true
+                    },
+                    {
+                        "check": "Updated existing customers",
+                        "expected": 300,
+                        "actual": 300,
+                        "passed": true
+                    },
+                    {
+                        "check": "Recovered active customers",
+                        "expected": 50,
+                        "actual": 50,
+                        "passed": true
+                    },
+                    {
+                        "check": "Duplicate core customer IDs",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Retry relationship and checksum",
+                        "expected": [
+                            1105,
+                            2,
+                            "Success",
+                            1104,
+                            "Failed",
+                            true
+                        ],
+                        "actual": [
+                            1105,
+                            2,
+                            "Success",
+                            1104,
+                            "Failed",
+                            true
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Failed transaction rollback",
+                        "expected": {
+                            "staging_records": 0,
+                            "cleaned_records": 0,
+                            "validation_issues": 0,
+                            "rejected_records": 0
+                        },
+                        "actual": {
+                            "staging_records": 0,
+                            "cleaned_records": 0,
+                            "validation_issues": 0,
+                            "rejected_records": 0
+                        },
+                        "passed": true
+                    },
+                    {
+                        "check": "Failure checkpoint preserved",
+                        "expected": {
+                            "stage": "failed",
+                            "committed_records": 0,
+                            "transaction_rolled_back": true,
+                            "processed_before_rollback": 100
+                        },
+                        "actual": {
+                            "stage": "failed",
+                            "committed_records": 0,
+                            "transaction_rolled_back": true,
+                            "processed_before_rollback": 100
+                        },
+                        "passed": true
+                    },
+                    {
+                        "check": "Final rejection lifecycle",
+                        "expected": [
+                            {
+                                "run_id": 7,
+                                "status": "Resolved",
+                                "total": 50
+                            },
+                            {
+                                "run_id": 8,
+                                "status": "Ignored",
+                                "total": 50
+                            },
+                            {
+                                "run_id": 10,
+                                "status": "Ignored",
+                                "total": 50
+                            }
+                        ],
+                        "actual": [
+                            {
+                                "run_id": 7,
+                                "status": "Resolved",
+                                "total": 50
+                            },
+                            {
+                                "run_id": 8,
+                                "status": "Ignored",
+                                "total": 50
+                            },
+                            {
+                                "run_id": 10,
+                                "status": "Ignored",
+                                "total": 50
+                            }
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Correction history and resolution",
+                        "expected": 50,
+                        "actual": 50,
+                        "passed": true
+                    },
+                    {
+                        "check": "Original full-load rejection count",
+                        "expected": 302439,
+                        "actual": 302439,
+                        "passed": true
+                    },
+                    {
+                        "check": "Orders without customers",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Order items without orders",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Order items without products",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Payments without orders",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Payments without original payments",
+                        "expected": 0,
+                        "actual": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Full historical run accounting",
+                        "actual": [
+                            10000000,
+                            10000000,
+                            10000000,
+                            9697561,
+                            302439,
+                            9697561,
+                            1090,
+                            1090,
+                            0
+                        ],
+                        "expected": [
+                            10000000,
+                            10000000,
+                            10000000,
+                            9697561,
+                            302439,
+                            9697561,
+                            1090,
+                            1090,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full historical source coverage",
+                        "actual": [
+                            "customers",
+                            "order_items",
+                            "orders",
+                            "payments",
+                            "products"
+                        ],
+                        "expected": [
+                            "customers",
+                            "order_items",
+                            "orders",
+                            "payments",
+                            "products"
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full run source accounting: customers",
+                        "actual": [
+                            50,
+                            50,
+                            "500000",
+                            "500000",
+                            "500000",
+                            "496419",
+                            "3581"
+                        ],
+                        "expected": [
+                            50,
+                            50,
+                            500000,
+                            500000,
+                            500000,
+                            496419,
+                            3581
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full run source accounting: products",
+                        "actual": [
+                            100,
+                            100,
+                            "100000",
+                            "100000",
+                            "100000",
+                            "98752",
+                            "1248"
+                        ],
+                        "expected": [
+                            100,
+                            100,
+                            100000,
+                            100000,
+                            100000,
+                            98752,
+                            1248
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full run source accounting: orders",
+                        "actual": [
+                            200,
+                            200,
+                            "2000000",
+                            "2000000",
+                            "2000000",
+                            "1966457",
+                            "33543"
+                        ],
+                        "expected": [
+                            200,
+                            200,
+                            2000000,
+                            2000000,
+                            2000000,
+                            1966457,
+                            33543
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full run source accounting: order_items",
+                        "actual": [
+                            500,
+                            500,
+                            "5000000",
+                            "5000000",
+                            "5000000",
+                            "4806314",
+                            "193686"
+                        ],
+                        "expected": [
+                            500,
+                            500,
+                            5000000,
+                            5000000,
+                            5000000,
+                            4806314,
+                            193686
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Full run source accounting: payments",
+                        "actual": [
+                            240,
+                            240,
+                            "2400000",
+                            "2400000",
+                            "2400000",
+                            "2329619",
+                            "70381"
+                        ],
+                        "expected": [
+                            240,
+                            240,
+                            2400000,
+                            2400000,
+                            2400000,
+                            2329619,
+                            70381
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Historical financial reconciliation totals",
+                        "actual": 7,
+                        "expected": 7,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core index inventory",
+                        "actual": 25,
+                        "expected": 25,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core invalid or unready indexes",
+                        "actual": 0,
+                        "expected": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "Full historical quality gate",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Validated core foreign keys",
+                        "actual": 5,
+                        "expected": 5,
+                        "passed": true
+                    }
+                ],
+                "passed_checks": 43,
+                "total_checks": 43
+            },
+            "execution_seconds": 12.0326
+        },
+        {
+            "stage": "Fresh isolated end-to-end incremental smoke",
+            "status": "Passed",
+            "details": {
+                "database": "ecommerce_phase16_test",
+                "transaction_mode": "Real PostgreSQL transaction with stage savepoints; outer rollback",
+                "scope": "Customer CSV incremental pipeline through extraction, staging, cleaning, validation, core UPSERT, audit finalization, watermark, replay and retry",
+                "fresh_full_load_rerun": false,
+                "synthetic_table_rows_persisted": false,
+                "sequence_values_may_advance": true,
+                "production_database_accessed_by_smoke": false,
+                "expected_failure_recovery": "Savepoint rollback and fresh retry; persistent failure audit and checksum recovery verified in historical stage",
+                "step_outputs": {
+                    "initial_load": {
+                        "run_id": 11,
+                        "batch_id": 6,
+                        "source_name": "customers",
+                        "mode": "Incremental",
+                        "status": "Success",
+                        "source_records": 3,
+                        "extracted_records": 3,
+                        "filtered_records": 0,
+                        "processed_records": 3,
+                        "accepted_records": 2,
+                        "rejected_records": 1,
+                        "inserted_records": 2,
+                        "updated_records": 0,
+                        "unchanged_records": 0,
+                        "core_customers_before": 0,
+                        "core_customers_after": 2,
+                        "starting_watermark": {
+                            "last_watermark": "2024-01-01T10:00:00",
+                            "last_record_key": 1,
+                            "last_successful_run_id": 10
+                        },
+                        "final_watermark": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "watermark_advanced": true,
+                        "execution_time_seconds": 0.0283
+                    },
+                    "no_change_run": {
+                        "run_id": null,
+                        "batch_id": null,
+                        "source_name": "customers",
+                        "mode": "Incremental",
+                        "status": "No Changes",
+                        "source_records": 3,
+                        "extracted_records": 0,
+                        "filtered_records": 3,
+                        "processed_records": 0,
+                        "accepted_records": 0,
+                        "rejected_records": 0,
+                        "inserted_records": 0,
+                        "updated_records": 0,
+                        "unchanged_records": 0,
+                        "core_customers_before": 2,
+                        "core_customers_after": 2,
+                        "starting_watermark": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "final_watermark": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "watermark_advanced": false,
+                        "execution_time_seconds": 0.0024
+                    },
+                    "incremental_update": {
+                        "run_id": 12,
+                        "batch_id": 7,
+                        "source_name": "customers",
+                        "mode": "Incremental",
+                        "status": "Success",
+                        "source_records": 3,
+                        "extracted_records": 2,
+                        "filtered_records": 1,
+                        "processed_records": 2,
+                        "accepted_records": 2,
+                        "rejected_records": 0,
+                        "inserted_records": 1,
+                        "updated_records": 1,
+                        "unchanged_records": 0,
+                        "core_customers_before": 2,
+                        "core_customers_after": 3,
+                        "starting_watermark": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "final_watermark": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "watermark_advanced": true,
+                        "execution_time_seconds": 0.0226
+                    },
+                    "replay": {
+                        "run_id": 13,
+                        "batch_id": 8,
+                        "source_name": "customers",
+                        "mode": "Replay",
+                        "status": "Success",
+                        "source_records": 3,
+                        "extracted_records": 3,
+                        "filtered_records": 0,
+                        "processed_records": 3,
+                        "accepted_records": 3,
+                        "rejected_records": 0,
+                        "inserted_records": 0,
+                        "updated_records": 0,
+                        "unchanged_records": 3,
+                        "core_customers_before": 3,
+                        "core_customers_after": 3,
+                        "starting_watermark": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "final_watermark": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "watermark_advanced": false,
+                        "execution_time_seconds": 0.0114
+                    },
+                    "intentional_failure": {
+                        "expected_failure_observed": true,
+                        "outcomes_before_rollback": [
+                            "Inserted"
+                        ],
+                        "rollback_verified": true
+                    },
+                    "retry": {
+                        "run_id": 15,
+                        "batch_id": 10,
+                        "source_name": "customers",
+                        "mode": "Incremental",
+                        "status": "Success",
+                        "source_records": 2,
+                        "extracted_records": 2,
+                        "filtered_records": 0,
+                        "processed_records": 2,
+                        "accepted_records": 2,
+                        "rejected_records": 0,
+                        "inserted_records": 2,
+                        "updated_records": 0,
+                        "unchanged_records": 0,
+                        "core_customers_before": 3,
+                        "core_customers_after": 5,
+                        "starting_watermark": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "final_watermark": {
+                            "last_watermark": "2024-01-04T10:00:00",
+                            "last_record_key": 6,
+                            "last_successful_run_id": 15
+                        },
+                        "watermark_advanced": true,
+                        "execution_time_seconds": 0.0098
+                    }
+                },
+                "synthetic_snapshot_before_final_rollback": {
+                    "customers": 5,
+                    "staged": 10,
+                    "cleaned": 10,
+                    "issues": 1,
+                    "rejected": 1,
+                    "runs": 5,
+                    "batches": 4,
+                    "watermark": [
+                        "2024-01-04T10:00:00",
+                        6,
+                        15
+                    ]
+                },
+                "checked_empty_tables": [
+                    "audit.cleaning_audit",
+                    "audit.incremental_watermarks",
+                    "audit.ingestion_batches",
+                    "audit.pipeline_runs",
+                    "audit.quality_scores",
+                    "audit.reconciliation",
+                    "audit.rejected_records",
+                    "core.customers",
+                    "core.order_items",
+                    "core.orders",
+                    "core.payments",
+                    "core.products",
+                    "staging.cleaned_records",
+                    "staging.cleaning_checkpoints",
+                    "staging.customers",
+                    "staging.order_items",
+                    "staging.orders",
+                    "staging.payments",
+                    "staging.products",
+                    "staging.validation_issues"
+                ],
+                "checks": [
+                    {
+                        "check": "Isolated schema starts empty",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Initial load outcomes",
+                        "actual": [
+                            2,
+                            0,
+                            0,
+                            1
+                        ],
+                        "expected": [
+                            2,
+                            0,
+                            0,
+                            1
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Initial load watermark advancement",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Initial load processed accounting",
+                        "actual": 3,
+                        "expected": 3,
+                        "passed": true
+                    },
+                    {
+                        "check": "Initial duplicate rejected",
+                        "actual": 2,
+                        "expected": 2,
+                        "passed": true
+                    },
+                    {
+                        "check": "Initial watermark includes rejected input boundary",
+                        "actual": 3,
+                        "expected": 3,
+                        "passed": true
+                    },
+                    {
+                        "check": "Repeated non-replay source",
+                        "actual": "No Changes",
+                        "expected": "No Changes",
+                        "passed": true
+                    },
+                    {
+                        "check": "Repeated non-replay source outcomes",
+                        "actual": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "expected": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Repeated non-replay source watermark advancement",
+                        "actual": false,
+                        "expected": false,
+                        "passed": true
+                    },
+                    {
+                        "check": "Repeated non-replay source processed accounting",
+                        "actual": 0,
+                        "expected": 0,
+                        "passed": true
+                    },
+                    {
+                        "check": "No-change run keeps watermark",
+                        "actual": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "expected": {
+                            "last_watermark": "2024-01-02T10:00:00",
+                            "last_record_key": 3,
+                            "last_successful_run_id": 11
+                        },
+                        "passed": true
+                    },
+                    {
+                        "check": "Incremental update outcomes",
+                        "actual": [
+                            1,
+                            1,
+                            0,
+                            0
+                        ],
+                        "expected": [
+                            1,
+                            1,
+                            0,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Incremental update watermark advancement",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Incremental update processed accounting",
+                        "actual": 2,
+                        "expected": 2,
+                        "passed": true
+                    },
+                    {
+                        "check": "Incremental update watermark",
+                        "actual": 4,
+                        "expected": 4,
+                        "passed": true
+                    },
+                    {
+                        "check": "Idempotent replay outcomes",
+                        "actual": [
+                            0,
+                            0,
+                            3,
+                            0
+                        ],
+                        "expected": [
+                            0,
+                            0,
+                            3,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Idempotent replay watermark advancement",
+                        "actual": false,
+                        "expected": false,
+                        "passed": true
+                    },
+                    {
+                        "check": "Idempotent replay processed accounting",
+                        "actual": 3,
+                        "expected": 3,
+                        "passed": true
+                    },
+                    {
+                        "check": "Replay does not advance watermark",
+                        "actual": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "expected": {
+                            "last_watermark": "2024-01-03T10:00:00",
+                            "last_record_key": 4,
+                            "last_successful_run_id": 12
+                        },
+                        "passed": true
+                    },
+                    {
+                        "check": "Intentional failure reached",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Real record processed before failure",
+                        "actual": [
+                            "Inserted"
+                        ],
+                        "expected": [
+                            "Inserted"
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Failed stage rolled back all table changes and watermark",
+                        "actual": {
+                            "customers": 3,
+                            "staged": 8,
+                            "cleaned": 8,
+                            "issues": 1,
+                            "rejected": 1,
+                            "runs": 4,
+                            "batches": 3,
+                            "watermark": [
+                                "2024-01-03T10:00:00",
+                                4,
+                                12
+                            ]
+                        },
+                        "expected": {
+                            "customers": 3,
+                            "staged": 8,
+                            "cleaned": 8,
+                            "issues": 1,
+                            "rejected": 1,
+                            "runs": 4,
+                            "batches": 3,
+                            "watermark": [
+                                "2024-01-03T10:00:00",
+                                4,
+                                12
+                            ]
+                        },
+                        "passed": true
+                    },
+                    {
+                        "check": "Retry after rollback outcomes",
+                        "actual": [
+                            2,
+                            0,
+                            0,
+                            0
+                        ],
+                        "expected": [
+                            2,
+                            0,
+                            0,
+                            0
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Retry after rollback watermark advancement",
+                        "actual": true,
+                        "expected": true,
+                        "passed": true
+                    },
+                    {
+                        "check": "Retry after rollback processed accounting",
+                        "actual": 2,
+                        "expected": 2,
+                        "passed": true
+                    },
+                    {
+                        "check": "Retry watermark",
+                        "actual": 6,
+                        "expected": 6,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: customers",
+                        "actual": 5,
+                        "expected": 5,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: staged",
+                        "actual": 10,
+                        "expected": 10,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: cleaned",
+                        "actual": 10,
+                        "expected": 10,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: issues",
+                        "actual": 1,
+                        "expected": 1,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: rejected",
+                        "actual": 1,
+                        "expected": 1,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: runs",
+                        "actual": 5,
+                        "expected": 5,
+                        "passed": true
+                    },
+                    {
+                        "check": "Smoke table accounting: batches",
+                        "actual": 4,
+                        "expected": 4,
+                        "passed": true
+                    },
+                    {
+                        "check": "Final synthetic watermark",
+                        "actual": [
+                            "2024-01-04T10:00:00",
+                            6
+                        ],
+                        "expected": [
+                            "2024-01-04T10:00:00",
+                            6
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Final synthetic watermark belongs to retry",
+                        "actual": 15,
+                        "expected": 15,
+                        "passed": true
+                    },
+                    {
+                        "check": "Core customer identity and updated status",
+                        "actual": [
+                            [
+                                1,
+                                "Inactive"
+                            ],
+                            [
+                                2,
+                                "Active"
+                            ],
+                            [
+                                4,
+                                "Active"
+                            ],
+                            [
+                                5,
+                                "Active"
+                            ],
+                            [
+                                6,
+                                "Active"
+                            ]
+                        ],
+                        "expected": [
+                            [
+                                1,
+                                "Inactive"
+                            ],
+                            [
+                                2,
+                                "Active"
+                            ],
+                            [
+                                4,
+                                "Active"
+                            ],
+                            [
+                                5,
+                                "Active"
+                            ],
+                            [
+                                6,
+                                "Active"
+                            ]
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "Successful incremental run accounting",
+                        "actual": [
+                            4,
+                            "10",
+                            "9",
+                            "1",
+                            "5",
+                            "1",
+                            "3"
+                        ],
+                        "expected": [
+                            4,
+                            10,
+                            9,
+                            1,
+                            5,
+                            1,
+                            3
+                        ],
+                        "passed": true
+                    },
+                    {
+                        "check": "All stage checkpoints completed",
+                        "actual": 4,
+                        "expected": 4,
+                        "passed": true
+                    },
+                    {
+                        "check": "Independent connection confirms test schema restored",
+                        "actual": {
+                            "audit.cleaning_audit": false,
+                            "audit.incremental_watermarks": false,
+                            "audit.ingestion_batches": false,
+                            "audit.pipeline_runs": false,
+                            "audit.quality_scores": false,
+                            "audit.reconciliation": false,
+                            "audit.rejected_records": false,
+                            "core.customers": false,
+                            "core.order_items": false,
+                            "core.orders": false,
+                            "core.payments": false,
+                            "core.products": false,
+                            "staging.cleaned_records": false,
+                            "staging.cleaning_checkpoints": false,
+                            "staging.customers": false,
+                            "staging.order_items": false,
+                            "staging.orders": false,
+                            "staging.payments": false,
+                            "staging.products": false,
+                            "staging.validation_issues": false
+                        },
+                        "expected": {
+                            "audit.cleaning_audit": false,
+                            "audit.incremental_watermarks": false,
+                            "audit.ingestion_batches": false,
+                            "audit.pipeline_runs": false,
+                            "audit.quality_scores": false,
+                            "audit.reconciliation": false,
+                            "audit.rejected_records": false,
+                            "core.customers": false,
+                            "core.order_items": false,
+                            "core.orders": false,
+                            "core.payments": false,
+                            "core.products": false,
+                            "staging.cleaned_records": false,
+                            "staging.cleaning_checkpoints": false,
+                            "staging.customers": false,
+                            "staging.order_items": false,
+                            "staging.orders": false,
+                            "staging.payments": false,
+                            "staging.products": false,
+                            "staging.validation_issues": false
+                        },
+                        "passed": true
+                    }
+                ],
+                "passed_checks": 39,
+                "total_checks": 39
+            },
+            "execution_seconds": 0.3929
+        }
+    ]
+}

@@ -85,3 +85,16 @@ desktop.ini
 # Blind data quality assessment
 /data/injection_work/
 /scripts/data_generation/inject_data_quality_issues.py
+
+# Automated testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+reports/testing/coverage_html/
+
+# Temporary source review
+package_10a_source_review.txt
+
+# Temporary backup files
+*.bak
