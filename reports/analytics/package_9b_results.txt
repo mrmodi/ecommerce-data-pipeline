@@ -1,0 +1,342 @@
+ total_payment_attempts | successful_payments | failed_payments | pending_payments | cancelled_payments | success_rate_percentage | failure_rate_percentage | resolved_failure_rate_percentage | failed_attempt_amount 
+------------------------+---------------------+-----------------+------------------+--------------------+-------------------------+-------------------------+----------------------------------+-----------------------
+                2156771 |             1797344 |          213813 |            67885 |              77729 |                   83.33 |                    9.91 |                            10.63 |        20402707491.19
+(1 row)
+
+ payment_method | total_attempts | successful_payments | failed_payments | pending_payments | cancelled_payments | failure_rate_percentage | successful_payment_amount | failed_attempt_amount 
+----------------+----------------+---------------------+-----------------+------------------+--------------------+-------------------------+---------------------------+-----------------------
+ UPI            |         388251 |              322237 |           42883 |             7632 |              15499 |                   11.05 |            30799317904.88 |         4131232415.98
+ Debit Card     |         388082 |              321899 |           42854 |             7837 |              15492 |                   11.04 |            30720694974.36 |         4072375937.05
+ Net Banking    |         387586 |              321667 |           42708 |             7709 |              15502 |                   11.02 |            30775129500.77 |         4072009782.07
+ Wallet         |         388564 |              322311 |           42836 |             7765 |              15652 |                   11.02 |            30785567404.40 |         4071138014.81
+ Credit Card    |         387865 |              321815 |           42532 |             7934 |              15584 |                   10.97 |            30848953604.36 |         4055951341.28
+ COD            |         216423 |              187415 |               0 |            29008 |                  0 |                    0.00 |            17995477653.11 |                  0.00
+(6 rows)
+
+ payment_gateway | total_attempts | successful_payments | failed_payments | success_rate_percentage | failure_rate_percentage | failed_attempt_amount 
+-----------------+----------------+---------------------+-----------------+-------------------------+-------------------------+-----------------------
+ Cashfree        |         485368 |              402483 |           53656 |                   82.92 |                   11.05 |         5112760132.56
+ Stripe          |         484619 |              402076 |           53546 |                   82.97 |                   11.05 |         5099736423.49
+ Razorpay        |         485842 |              403006 |           53575 |                   82.95 |                   11.03 |         5150741791.61
+ PayU            |         484519 |              402364 |           53036 |                   83.04 |                   10.95 |         5039469143.53
+ Internal        |         216423 |              187415 |               0 |                   86.60 |                    0.00 |                  0.00
+(5 rows)
+
+   failure_reason   | failed_attempts | affected_orders | failed_attempt_amount | failure_contribution_percentage 
+--------------------+-----------------+-----------------+-----------------------+---------------------------------
+ Gateway timeout    |           71424 |           71424 |         6743143301.67 |                           33.40
+ Insufficient funds |           71347 |           71347 |         6855516230.08 |                           33.37
+ Bank declined      |           71042 |           71042 |         6804047959.44 |                           33.23
+(3 rows)
+
+ payment_month | total_attempts | successful_payments | failed_payments | failure_rate_percentage | change_percentage_points 
+---------------+----------------+---------------------+-----------------+-------------------------+--------------------------
+ 2020-01-01    |          23218 |               19506 |            2762 |                   11.90 |                         
+ 2020-02-01    |          22267 |               18949 |            2412 |                   10.83 |                    -1.06
+ 2020-03-01    |          23674 |               20176 |            2603 |                   11.00 |                     0.16
+ 2020-04-01    |          22960 |               19518 |            2508 |                   10.92 |                    -0.07
+ 2020-05-01    |          23831 |               20181 |            2680 |                   11.25 |                     0.32
+ 2020-06-01    |          22870 |               19348 |            2614 |                   11.43 |                     0.18
+ 2020-07-01    |          23975 |               20354 |            2656 |                   11.08 |                    -0.35
+ 2020-08-01    |          23758 |               20190 |            2619 |                   11.02 |                    -0.05
+ 2020-09-01    |          22926 |               19519 |            2479 |                   10.81 |                    -0.21
+ 2020-10-01    |          23906 |               20305 |            2650 |                   11.09 |                     0.27
+ 2020-11-01    |          22809 |               19277 |            2577 |                   11.30 |                     0.21
+ 2020-12-01    |          23819 |               20202 |            2660 |                   11.17 |                    -0.13
+ 2021-01-01    |          23661 |               20151 |            2618 |                   11.06 |                    -0.10
+ 2021-02-01    |          21621 |               18454 |            2332 |                   10.79 |                    -0.28
+ 2021-03-01    |          23723 |               20089 |            2672 |                   11.26 |                     0.48
+ 2021-04-01    |          22795 |               19408 |            2497 |                   10.95 |                    -0.31
+ 2021-05-01    |          23766 |               20242 |            2621 |                   11.03 |                     0.07
+ 2021-06-01    |          23012 |               19532 |            2549 |                   11.08 |                     0.05
+ 2021-07-01    |          23830 |               20178 |            2641 |                   11.08 |                     0.01
+ 2021-08-01    |          23632 |               20050 |            2625 |                   11.11 |                     0.03
+ 2021-09-01    |          22972 |               19459 |            2538 |                   11.05 |                    -0.06
+ 2021-10-01    |          23595 |               20030 |            2610 |                   11.06 |                     0.01
+ 2021-11-01    |          22810 |               19377 |            2507 |                   10.99 |                    -0.07
+ 2021-12-01    |          23577 |               19944 |            2658 |                   11.27 |                     0.28
+ 2022-01-01    |          23927 |               20256 |            2675 |                   11.18 |                    -0.09
+ 2022-02-01    |          21360 |               18181 |            2315 |                   10.84 |                    -0.34
+ 2022-03-01    |          23742 |               20098 |            2687 |                   11.32 |                     0.48
+ 2022-04-01    |          23091 |               19740 |            2509 |                   10.87 |                    -0.45
+ 2022-05-01    |          23767 |               20164 |            2635 |                   11.09 |                     0.22
+ 2022-06-01    |          23155 |               19627 |            2617 |                   11.30 |                     0.22
+ 2022-07-01    |          23762 |               20149 |            2641 |                   11.11 |                    -0.19
+ 2022-08-01    |          23547 |               19995 |            2643 |                   11.22 |                     0.11
+ 2022-09-01    |          22831 |               19363 |            2551 |                   11.17 |                    -0.05
+ 2022-10-01    |          23572 |               19940 |            2638 |                   11.19 |                     0.02
+ 2022-11-01    |          22998 |               19493 |            2573 |                   11.19 |                     0.00
+ 2022-12-01    |          23426 |               19856 |            2656 |                   11.34 |                     0.15
+ 2023-01-01    |          23712 |               20108 |            2625 |                   11.07 |                    -0.27
+ 2023-02-01    |          21541 |               18258 |            2394 |                   11.11 |                     0.04
+ 2023-03-01    |          23825 |               20206 |            2689 |                   11.29 |                     0.17
+ 2023-04-01    |          22932 |               19480 |            2549 |                   11.12 |                    -0.17
+ 2023-05-01    |          23505 |               19914 |            2600 |                   11.06 |                    -0.05
+ 2023-06-01    |          22726 |               19205 |            2584 |                   11.37 |                     0.31
+ 2023-07-01    |          23488 |               19922 |            2624 |                   11.17 |                    -0.20
+ 2023-08-01    |          23873 |               20367 |            2616 |                   10.96 |                    -0.21
+ 2023-09-01    |          22901 |               19429 |            2580 |                   11.27 |                     0.31
+ 2023-10-01    |          23617 |               19979 |            2655 |                   11.24 |                    -0.02
+ 2023-11-01    |          22988 |               19526 |            2526 |                   10.99 |                    -0.25
+ 2023-12-01    |          23895 |               20342 |            2606 |                   10.91 |                    -0.08
+ 2024-01-01    |          23668 |               20014 |            2679 |                   11.32 |                     0.41
+ 2024-02-01    |          21996 |               18741 |            2370 |                   10.77 |                    -0.54
+ 2024-03-01    |          23631 |               20016 |            2618 |                   11.08 |                     0.30
+ 2024-04-01    |          22935 |               19463 |            2511 |                   10.95 |                    -0.13
+ 2024-05-01    |          23535 |               19908 |            2620 |                   11.13 |                     0.18
+ 2024-06-01    |          23048 |               19507 |            2648 |                   11.49 |                     0.36
+ 2024-07-01    |          23542 |               20065 |            2572 |                   10.93 |                    -0.56
+ 2024-08-01    |          23439 |               19949 |            2558 |                   10.91 |                    -0.01
+ 2024-09-01    |          23079 |               19466 |            2656 |                   11.51 |                     0.59
+ 2024-10-01    |          23302 |               19762 |            2603 |                   11.17 |                    -0.34
+ 2024-11-01    |          23173 |               19634 |            2574 |                   11.11 |                    -0.06
+ 2024-12-01    |          23640 |               20096 |            2594 |                   10.97 |                    -0.13
+ 2025-01-01    |          23483 |               19935 |            2580 |                   10.99 |                     0.01
+ 2025-02-01    |          21637 |               18398 |            2404 |                   11.11 |                     0.12
+ 2025-03-01    |          23357 |               19709 |            2659 |                   11.38 |                     0.27
+ 2025-04-01    |          22945 |               19405 |            2557 |                   11.14 |                    -0.24
+ 2025-05-01    |          23658 |               20125 |            2599 |                   10.99 |                    -0.16
+ 2025-06-01    |          23001 |               19494 |            2543 |                   11.06 |                     0.07
+ 2025-07-01    |          23758 |               20168 |            2642 |                   11.12 |                     0.06
+ 2025-08-01    |          23523 |               19980 |            2579 |                   10.96 |                    -0.16
+ 2025-09-01    |          23184 |               19690 |            2593 |                   11.18 |                     0.22
+ 2025-10-01    |          23914 |               20313 |            2690 |                   11.25 |                     0.06
+ 2025-11-01    |          23121 |               19596 |            2611 |                   11.29 |                     0.04
+ 2025-12-01    |          23527 |               20059 |            2548 |                   10.83 |                    -0.46
+ 2026-01-01    |          23504 |               19948 |            2585 |                   11.00 |                     0.17
+ 2026-02-01    |          21124 |               17940 |            2354 |                   11.14 |                     0.15
+ 2026-03-01    |          23725 |               20081 |            2697 |                   11.37 |                     0.22
+ 2026-04-01    |          22838 |               19306 |            2583 |                   11.31 |                    -0.06
+ 2026-05-01    |          23677 |               20079 |            2597 |                   10.97 |                    -0.34
+ 2026-06-01    |          22847 |               19412 |            2529 |                   11.07 |                     0.10
+ 2026-07-01    |          23408 |               19875 |            2603 |                   11.12 |                     0.05
+ 2026-08-01    |          23733 |               20165 |            2643 |                   11.14 |                     0.02
+ 2026-09-01    |          22792 |               19386 |            2459 |                   10.79 |                    -0.35
+ 2026-10-01    |          24003 |               20362 |            2707 |                   11.28 |                     0.49
+ 2026-11-01    |         192460 |              146973 |            1772 |                    0.92 |                   -10.36
+ 2026-12-01    |          57376 |               32287 |               0 |                    0.00 |                    -0.92
+(84 rows)
+
+ successful_payments | total_refund_attempts | successful_refunds | failed_refunds | pending_refunds | cancelled_refunds | successful_payment_amount | successful_refund_amount | refunded_original_payments | refunded_payment_rate_percentage | refund_success_rate_percentage | refund_amount_rate_percentage | net_payment_collections 
+---------------------+-----------------------+--------------------+----------------+-----------------+-------------------+---------------------------+--------------------------+----------------------------+----------------------------------+--------------------------------+-------------------------------+-------------------------
+             1797344 |                172848 |             172848 |              0 |               0 |                 0 |           171925141041.88 |           16467767252.86 |                     172848 |                             9.62 |                         100.00 |                          9.58 |         155457373789.02
+(1 row)
+
+ order_status | total_orders | refunded_orders | successful_refund_transactions | refunded_order_rate_percentage | successful_payment_amount | successful_refund_amount | refund_amount_rate_percentage 
+--------------+--------------+-----------------+--------------------------------+--------------------------------+---------------------------+--------------------------+-------------------------------
+ Returned     |        98375 |           96014 |                          96014 |                          97.60 |             9254866069.15 |            9133540978.05 |                         98.69
+ Cancelled    |       157262 |           76834 |                          76834 |                          48.86 |             7419385719.48 |            7334226274.81 |                         98.85
+ Delivered    |      1474896 |               0 |                              0 |                           0.00 |           139348593607.56 |                     0.00 |                          0.00
+ Processing   |        58984 |               0 |                              0 |                           0.00 |             4797350368.85 |                     0.00 |                          0.00
+ Shipped      |        78620 |               0 |                              0 |                           0.00 |             6314587623.94 |                     0.00 |                          0.00
+ Pending      |        39372 |               0 |                              0 |                           0.00 |                      0.00 |                     0.00 |                              
+ Confirmed    |        58948 |               0 |                              0 |                           0.00 |             4790357652.90 |                     0.00 |                          0.00
+(7 rows)
+
+ refund_type | original_payments | refund_transactions | original_payment_amount | total_refunded_amount | excess_refund_amount 
+-------------+-------------------+---------------------+-------------------------+-----------------------+----------------------
+ Full Refund |            172848 |              172848 |          16467767252.86 |        16467767252.86 |                 0.00
+(1 row)
+
+ linked_refunds | refunds_before_original_payment | valid_timing_refunds | average_elapsed_days | median_elapsed_days | minimum_elapsed_days | maximum_elapsed_days | refunds_within_seven_days | refunds_after_thirty_days 
+----------------+---------------------------------+----------------------+----------------------+---------------------+----------------------+----------------------+---------------------------+---------------------------
+         172848 |                               0 |               172848 |                 8.18 |                7.50 |                 0.04 |                24.87 |                     84320 |                         0
+(1 row)
+
+ relationship_status | refund_transactions | refund_amount  | transaction_percentage 
+---------------------+---------------------+----------------+------------------------
+ Valid Relationship  |              172848 | 16467767252.86 |                 100.00
+(1 row)
+
+ customer_id |    customer_name    |     state      | net_spending | row_number_rank | spending_rank | dense_spending_rank 
+-------------+---------------------+----------------+--------------+-----------------+---------------+---------------------
+      316800 | Lavanya Tailor      | Tamil Nadu     |  17238166.45 |               1 |             1 |                   1
+       81243 | Upadhriti Kuruvilla | Gujarat        |  15849527.43 |               2 |             2 |                   2
+      338910 | Nidhi Gola          | Haryana        |  15611223.50 |               3 |             3 |                   3
+      497238 | Jagat Banik         | Telangana      |  15433293.37 |               4 |             4 |                   4
+      241170 | Saanvi Balakrishnan | Bihar          |  13610616.91 |               5 |             5 |                   5
+      295042 | Faqid Chakrabarti   | Kerala         |  13200924.03 |               6 |             6 |                   6
+       34050 | Hemang Baral        | Tamil Nadu     |  13128200.84 |               7 |             7 |                   7
+      142792 | Pranav Andra        | Gujarat        |  13072355.83 |               8 |             8 |                   8
+       17904 | Aayush Jaggi        | Kerala         |  13004882.45 |               9 |             9 |                   9
+       86874 | Anika Dhaliwal      | Delhi          |  12963935.62 |              10 |            10 |                  10
+      224416 | Ishita Ghose        | Madhya Pradesh |  12933900.42 |              11 |            11 |                  11
+      406922 | Bachittar Nazareth  | Punjab         |  12822824.19 |              12 |            12 |                  12
+      162648 | Saumya Buch         | Kerala         |  12809863.62 |              13 |            13 |                  13
+      499929 | Manya Chatterjee    | Odisha         |  12785631.57 |              14 |            14 |                  14
+      202393 | Chavvi Sibal        | Madhya Pradesh |  12716379.26 |              15 |            15 |                  15
+      191095 | Vasana Bakshi       | Gujarat        |  12584641.66 |              16 |            16 |                  16
+      465716 | Rachana Chhabra     | Maharashtra    |  12524136.88 |              17 |            17 |                  17
+      472875 | Adya Chakraborty    | Maharashtra    |  12423587.53 |              18 |            18 |                  18
+      203809 | Rudra Yogi          | Rajasthan      |  11795093.69 |              19 |            19 |                  19
+      131405 | Peter Trivedi       | Karnataka      |  11785338.01 |              20 |            20 |                  20
+(20 rows)
+
+ customer_state | state_rank | customer_id |    customer_name     | lifetime_net_spending 
+----------------+------------+-------------+----------------------+-----------------------
+ Bihar          |          1 |      241170 | Saanvi Balakrishnan  |           13610616.91
+ Bihar          |          2 |      451881 | Bhavna Barman        |           10857782.80
+ Bihar          |          3 |      380650 | Jagvi Ganguly        |           10316874.96
+ Bihar          |          4 |      447321 | Advika Varma         |           10271914.52
+ Bihar          |          5 |       82975 | Devika Sani          |            9442947.75
+ Delhi          |          1 |       86874 | Anika Dhaliwal       |           12963935.62
+ Delhi          |          2 |        2596 | Chaaya Ahuja         |           10844137.73
+ Delhi          |          3 |      152321 | Zehaan Mittal        |           10326350.79
+ Delhi          |          4 |      264112 | Jyoti Choudhary      |            9666985.05
+ Delhi          |          5 |      251212 | Qabil Badami         |            9587114.71
+ Gujarat        |          1 |       81243 | Upadhriti Kuruvilla  |           15849527.43
+ Gujarat        |          2 |      142792 | Pranav Andra         |           13072355.83
+ Gujarat        |          3 |      191095 | Vasana Bakshi        |           12584641.66
+ Gujarat        |          4 |      237707 | Qushi More           |           10981549.63
+ Gujarat        |          5 |      228414 | Yashodhara Narayanan |           10544880.81
+ Haryana        |          1 |      338910 | Nidhi Gola           |           15611223.50
+ Haryana        |          2 |      422068 | Daksha Narain        |           10170362.56
+ Haryana        |          3 |      265836 | Darsh Chaudhari      |            9956453.90
+ Haryana        |          4 |      269926 | Sneha Kulkarni       |            9912968.02
+ Haryana        |          5 |      438485 | Imaran Mangal        |            9454759.52
+ Karnataka      |          1 |      131405 | Peter Trivedi        |           11785338.01
+ Karnataka      |          2 |       72049 | Girish Arya          |           10901521.07
+ Karnataka      |          3 |      115068 | Chaaya Doctor        |           10545937.46
+ Karnataka      |          4 |        2133 | Lekha Kapadia        |           10106799.70
+ Karnataka      |          5 |      169566 | Deepa Sehgal         |           10065375.44
+ Kerala         |          1 |      295042 | Faqid Chakrabarti    |           13200924.03
+ Kerala         |          2 |       17904 | Aayush Jaggi         |           13004882.45
+ Kerala         |          3 |      162648 | Saumya Buch          |           12809863.62
+ Kerala         |          4 |      474938 | Zashil Raja          |           11016075.06
+ Kerala         |          5 |      179273 | Harini Gour          |           10954285.61
+ Madhya Pradesh |          1 |      224416 | Ishita Ghose         |           12933900.42
+ Madhya Pradesh |          2 |      202393 | Chavvi Sibal         |           12716379.26
+ Madhya Pradesh |          3 |       28456 | Eshana Setty         |           11246650.22
+ Madhya Pradesh |          4 |       64427 | Anjali Trivedi       |            9850670.76
+ Madhya Pradesh |          5 |      213491 | Indali Varkey        |            9336205.92
+ Maharashtra    |          1 |      465716 | Rachana Chhabra      |           12524136.88
+ Maharashtra    |          2 |      472875 | Adya Chakraborty     |           12423587.53
+ Maharashtra    |          3 |      394631 | Abhimanyu Krish      |           11430874.32
+ Maharashtra    |          4 |      333493 | Ria Dhawan           |           11180589.63
+ Maharashtra    |          5 |      497376 | Maanas Chandran      |           11073343.50
+ Odisha         |          1 |      499929 | Manya Chatterjee     |           12785631.57
+ Odisha         |          2 |      494992 | Owen Devan           |           11765944.83
+ Odisha         |          3 |       25834 | Noah Bava            |           10155531.46
+ Odisha         |          4 |      129982 | Daniel Bedi          |            9831213.03
+ Odisha         |          5 |      485837 | Sara Kakar           |            9709505.43
+ Punjab         |          1 |      406922 | Bachittar Nazareth   |           12822824.19
+ Punjab         |          2 |        7444 | Isha Gole            |           10496597.54
+ Punjab         |          3 |       53468 | Benjamin Ranganathan |           10041745.61
+ Punjab         |          4 |       14800 | Ayush Savant         |            9512304.46
+ Punjab         |          5 |        6256 | Vyanjana Shetty      |            9226039.56
+ Rajasthan      |          1 |      203809 | Rudra Yogi           |           11795093.69
+ Rajasthan      |          2 |      442663 | Orinder Singhal      |           11491968.31
+ Rajasthan      |          3 |      464033 | Nimrat Kunda         |           11433916.89
+ Rajasthan      |          4 |      154522 | Anay Sahota          |           11170755.08
+ Rajasthan      |          5 |      473830 | Lohit Rajagopal      |           10468246.24
+ Tamil Nadu     |          1 |      316800 | Lavanya Tailor       |           17238166.45
+ Tamil Nadu     |          2 |       34050 | Hemang Baral         |           13128200.84
+ Tamil Nadu     |          3 |      217308 | Tanish Raman         |           11373762.48
+ Tamil Nadu     |          4 |      123248 | Geetika Nayak        |           10216225.75
+ Tamil Nadu     |          5 |      431634 | Aryan Manne          |           10147089.99
+ Telangana      |          1 |      497238 | Jagat Banik          |           15433293.37
+ Telangana      |          2 |      470881 | Umang Acharya        |           10653289.43
+ Telangana      |          3 |      307892 | Aahana Tella         |            9860151.08
+ Telangana      |          4 |      396190 | Omya Tella           |            9721022.31
+ Telangana      |          5 |      331395 | Oni Sarkar           |            9470028.90
+ Uttar Pradesh  |          1 |      154193 | Saksham Dhingra      |           11528997.34
+ Uttar Pradesh  |          2 |      143789 | Kai Ranganathan      |           11076455.14
+ Uttar Pradesh  |          3 |      451061 | Ayushman Sura        |           10245196.87
+ Uttar Pradesh  |          4 |      196022 | Hardik Radhakrishnan |            9856471.36
+ Uttar Pradesh  |          5 |      176343 | Aishani Mallick      |            9583436.54
+ West Bengal    |          1 |       92229 | Naksh Arora          |           11477330.58
+ West Bengal    |          2 |      287784 | Zayan Chokshi        |           11182141.75
+ West Bengal    |          3 |       11364 | Jason Ahuja          |           10467109.35
+ West Bengal    |          4 |      162360 | Azaan Sarma          |            9671041.13
+ West Bengal    |          5 |      242305 | Ryan Sura            |            9458851.56
+(75 rows)
+
+ spending_decile | total_customers | minimum_spending | maximum_spending | average_spending | total_net_spending | spending_contribution_percentage 
+-----------------+-----------------+------------------+------------------+------------------+--------------------+----------------------------------
+               1 |           31581 |       1221872.80 |      17238166.45 |       2299032.66 |     72605750384.35 |                            46.70
+               2 |           31581 |        727879.31 |       1221866.37 |        936856.41 |     29586862240.49 |                            19.03
+               3 |           31581 |        487420.51 |        727875.81 |        596583.81 |     18840713234.13 |                            12.12
+               4 |           31581 |        336331.02 |        487419.03 |        406888.05 |     12849931559.13 |                             8.27
+               5 |           31581 |        230452.23 |        336329.57 |        280459.58 |      8857194095.45 |                             5.70
+               6 |           31581 |        152381.74 |        230451.12 |        189763.40 |      5992917849.48 |                             3.86
+               7 |           31581 |         89600.13 |        152379.24 |        119887.06 |      3786153346.24 |                             2.44
+               8 |           31581 |         39840.76 |         89599.53 |         63256.76 |      1997711819.60 |                             1.29
+               9 |           31581 |         12194.13 |         39839.05 |         24304.69 |       767566292.26 |                             0.49
+              10 |           31580 |            20.86 |         12193.67 |          5464.63 |       172572967.89 |                             0.11
+(10 rows)
+
+ customer_id |    customer_name    | lifetime_net_spending | spending_percentile | cumulative_distribution_percentage 
+-------------+---------------------+-----------------------+---------------------+------------------------------------
+      316800 | Lavanya Tailor      |           17238166.45 |            100.0000 |                           100.0000
+       81243 | Upadhriti Kuruvilla |           15849527.43 |             99.9997 |                            99.9997
+      338910 | Nidhi Gola          |           15611223.50 |             99.9994 |                            99.9994
+      497238 | Jagat Banik         |           15433293.37 |             99.9991 |                            99.9991
+      241170 | Saanvi Balakrishnan |           13610616.91 |             99.9987 |                            99.9987
+      295042 | Faqid Chakrabarti   |           13200924.03 |             99.9984 |                            99.9984
+       34050 | Hemang Baral        |           13128200.84 |             99.9981 |                            99.9981
+      142792 | Pranav Andra        |           13072355.83 |             99.9978 |                            99.9978
+       17904 | Aayush Jaggi        |           13004882.45 |             99.9975 |                            99.9975
+       86874 | Anika Dhaliwal      |           12963935.62 |             99.9972 |                            99.9972
+      224416 | Ishita Ghose        |           12933900.42 |             99.9968 |                            99.9968
+      406922 | Bachittar Nazareth  |           12822824.19 |             99.9965 |                            99.9965
+      162648 | Saumya Buch         |           12809863.62 |             99.9962 |                            99.9962
+      499929 | Manya Chatterjee    |           12785631.57 |             99.9959 |                            99.9959
+      202393 | Chavvi Sibal        |           12716379.26 |             99.9956 |                            99.9956
+      191095 | Vasana Bakshi       |           12584641.66 |             99.9953 |                            99.9953
+      465716 | Rachana Chhabra     |           12524136.88 |             99.9949 |                            99.9949
+      472875 | Adya Chakraborty    |           12423587.53 |             99.9946 |                            99.9946
+      203809 | Rudra Yogi          |           11795093.69 |             99.9943 |                            99.9943
+      131405 | Peter Trivedi       |           11785338.01 |             99.9940 |                            99.9940
+(20 rows)
+
+ top_percentage | total_positive_spending_customers | customers_in_group | group_net_spending | total_positive_spending | spending_contribution_percentage 
+----------------+-----------------------------------+--------------------+--------------------+-------------------------+----------------------------------
+              1 |                            315809 |               3159 |     16993154645.91 |         155457373789.02 |                            10.93
+              5 |                            315809 |              15791 |     49102064321.83 |         155457373789.02 |                            31.59
+             10 |                            315809 |              31581 |     72605750384.35 |         155457373789.02 |                            46.70
+             20 |                            315809 |              63162 |    102192612624.84 |         155457373789.02 |                            65.74
+(4 rows)
+
+ check_id |                check_name                 | verification_status | passed_checks | total_checks 
+----------+-------------------------------------------+---------------------+---------------+--------------
+        1 | Core order count preserved                | PASS                |            15 |           15
+        2 | Delivered order count verified            | PASS                |            15 |           15
+        3 | Order financial formulas valid            | PASS                |            15 |           15
+        4 | Core customer count preserved             | PASS                |            15 |           15
+        5 | Customer frequency accounting valid       | PASS                |            15 |           15
+        6 | Customer delivered order totals match     | PASS                |            15 |           15
+        7 | Core product count preserved              | PASS                |            15 |           15
+        8 | Product sales coverage accounting valid   | PASS                |            15 |           15
+        9 | Core order item count preserved           | PASS                |            15 |           15
+       10 | Order item financial formulas valid       | PASS                |            15 |           15
+       11 | Product and category sales totals match   | PASS                |            15 |           15
+       12 | Core payment count preserved              | PASS                |            15 |           15
+       13 | Customer spending matches net collections | PASS                |            15 |           15
+       14 | Monthly delivered order totals match      | PASS                |            15 |           15
+       15 | Monthly merchandise sales totals match    | PASS                |            15 |           15
+(15 rows)
+
+ check_id |                 check_name                  | verification_status | passed_checks | total_checks 
+----------+---------------------------------------------+---------------------+---------------+--------------
+       16 | Payment transaction count preserved         | PASS                |            20 |           20
+       17 | Payment and refund transaction accounting   | PASS                |            20 |           20
+       18 | Payment status accounting valid             | PASS                |            20 |           20
+       19 | Refund status accounting valid              | PASS                |            20 |           20
+       20 | Successful payment count matches Package 9A | PASS                |            20 |           20
+       21 | Successful refund count matches Package 9A  | PASS                |            20 |           20
+       22 | Payment method attempts reconcile           | PASS                |            20 |           20
+       23 | Payment method failures reconcile           | PASS                |            20 |           20
+       24 | Payment gateway attempts reconcile          | PASS                |            20 |           20
+       25 | Payment gateway failures reconcile          | PASS                |            20 |           20
+       26 | Failure reason counts reconcile             | PASS                |            20 |           20
+       27 | Failed payments have failure reasons        | PASS                |            20 |           20
+       28 | Monthly payment attempts reconcile          | PASS                |            20 |           20
+       29 | Monthly payment failures reconcile          | PASS                |            20 |           20
+       30 | Order status refund counts reconcile        | PASS                |            20 |           20
+       31 | Order status refund amounts reconcile       | PASS                |            20 |           20
+       32 | Refund relationship diagnostic reconciles   | PASS                |            20 |           20
+       33 | Customer ranking population and ranks valid | PASS                |            20 |           20
+       34 | Ranked customer spending reconciles         | PASS                |            20 |           20
+       35 | Customer decile accounting valid            | PASS                |            20 |           20
+(20 rows)
+

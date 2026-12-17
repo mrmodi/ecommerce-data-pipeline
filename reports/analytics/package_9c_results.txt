@@ -1,0 +1,244 @@
+BEGIN
+ run_id | score_scope | evaluation_stage | quality_evaluations | evaluated_scores | avg_quality_score | minimum_score | maximum_score | passed_gates | failed_gates | unevaluated_gates | evaluated_gate_pass_rate 
+--------+-------------+------------------+---------------------+------------------+-------------------+---------------+---------------+--------------+--------------+-------------------+--------------------------
+      5 | Dataset     | Cleaned          |                   5 |                5 |            100.00 |        100.00 |        100.00 |            5 |            0 |                 0 |                   100.00
+      5 | Dataset     | Raw              |                   5 |                4 |             99.39 |         99.06 |         99.68 |            0 |            0 |                 5 |                         
+(2 rows)
+
+ run_id | source_name | validation_version | scoring_version | raw_quality_score | cleaned_quality_score | cleaned_records | accepted_records | rejected_records | cleaned_gate_status | improvement_percentage_points | acceptance_rate | rejection_rate 
+--------+-------------+--------------------+-----------------+-------------------+-----------------------+-----------------+------------------+------------------+---------------------+-------------------------------+-----------------+----------------
+      5 | customers   | 1.0.0              | 1.0.0           |                   |                100.00 |          500000 |           496419 |             3581 | Passed              |                               |           99.28 |           0.72
+      5 | order_items | 1.0.0              | 1.0.0           |             99.68 |                100.00 |         5000000 |          4806314 |           193686 | Passed              |                          0.32 |           96.13 |           3.87
+      5 | orders      | 1.0.0              | 1.0.0           |             99.65 |                100.00 |         2000000 |          1966457 |            33543 | Passed              |                          0.35 |           98.32 |           1.68
+      5 | payments    | 1.0.0              | 1.0.0           |             99.18 |                100.00 |         2400000 |          2329619 |            70381 | Passed              |                          0.82 |           97.07 |           2.93
+      5 | products    | 1.0.0              | 1.0.0           |             99.06 |                100.00 |          100000 |            98752 |             1248 | Passed              |                          0.94 |           98.75 |           1.25
+(5 rows)
+
+ run_id | source_name | evaluation_stage | validation_version | scoring_version |  dimension   | evaluated_records | passed_records | failed_records | dimension_score 
+--------+-------------+------------------+--------------------+-----------------+--------------+-------------------+----------------+----------------+-----------------
+      5 | customers   | Cleaned          | 1.0.0              | 1.0.0           | Completeness |            496419 |         496419 |              0 |          100.00
+      5 | customers   | Cleaned          | 1.0.0              | 1.0.0           | Consistency  |            496419 |         496419 |              0 |          100.00
+      5 | customers   | Cleaned          | 1.0.0              | 1.0.0           | Uniqueness   |            496419 |         496419 |              0 |          100.00
+      5 | customers   | Cleaned          | 1.0.0              | 1.0.0           | Validity     |            496419 |         496419 |              0 |          100.00
+      5 | customers   | Raw              | 1.0.0              | 1.0.0           | Completeness |            500000 |         500000 |              0 |          100.00
+      5 | customers   | Raw              | 1.0.0              | 1.0.0           | Consistency  |                 0 |              0 |              0 |                
+      5 | customers   | Raw              | 1.0.0              | 1.0.0           | Uniqueness   |            500000 |         497642 |           2358 |           99.53
+      5 | customers   | Raw              | 1.0.0              | 1.0.0           | Validity     |            500000 |         495174 |           4826 |           99.03
+      5 | order_items | Cleaned          | 1.0.0              | 1.0.0           | Completeness |           4806314 |        4806314 |              0 |          100.00
+      5 | order_items | Cleaned          | 1.0.0              | 1.0.0           | Consistency  |           4806314 |        4806314 |              0 |          100.00
+      5 | order_items | Cleaned          | 1.0.0              | 1.0.0           | Uniqueness   |           4806314 |        4806314 |              0 |          100.00
+      5 | order_items | Cleaned          | 1.0.0              | 1.0.0           | Validity     |           4806314 |        4806314 |              0 |          100.00
+      5 | order_items | Raw              | 1.0.0              | 1.0.0           | Completeness |           5000000 |        5000000 |              0 |          100.00
+      5 | order_items | Raw              | 1.0.0              | 1.0.0           | Consistency  |           5000000 |        4979946 |          20054 |           99.60
+      5 | order_items | Raw              | 1.0.0              | 1.0.0           | Uniqueness   |           5000000 |        4989863 |          10137 |           99.80
+      5 | order_items | Raw              | 1.0.0              | 1.0.0           | Validity     |           5000000 |        4969998 |          30002 |           99.40
+      5 | orders      | Cleaned          | 1.0.0              | 1.0.0           | Completeness |           1966457 |        1966457 |              0 |          100.00
+      5 | orders      | Cleaned          | 1.0.0              | 1.0.0           | Consistency  |           1966457 |        1966457 |              0 |          100.00
+      5 | orders      | Cleaned          | 1.0.0              | 1.0.0           | Uniqueness   |           1966457 |        1966457 |              0 |          100.00
+      5 | orders      | Cleaned          | 1.0.0              | 1.0.0           | Validity     |           1966457 |        1966457 |              0 |          100.00
+      5 | orders      | Raw              | 1.0.0              | 1.0.0           | Completeness |           2000000 |        2000000 |              0 |          100.00
+      5 | orders      | Raw              | 1.0.0              | 1.0.0           | Consistency  |           2000000 |        1996049 |           3951 |           99.80
+      5 | orders      | Raw              | 1.0.0              | 1.0.0           | Uniqueness   |           2000000 |        2000000 |              0 |          100.00
+      5 | orders      | Raw              | 1.0.0              | 1.0.0           | Validity     |           2000000 |        1980056 |          19944 |           99.00
+      5 | payments    | Cleaned          | 1.0.0              | 1.0.0           | Completeness |           2329619 |        2329619 |              0 |          100.00
+      5 | payments    | Cleaned          | 1.0.0              | 1.0.0           | Consistency  |           2329619 |        2329619 |              0 |          100.00
+      5 | payments    | Cleaned          | 1.0.0              | 1.0.0           | Uniqueness   |           2329619 |        2329619 |              0 |          100.00
+      5 | payments    | Cleaned          | 1.0.0              | 1.0.0           | Validity     |           2329619 |        2329619 |              0 |          100.00
+      5 | payments    | Raw              | 1.0.0              | 1.0.0           | Completeness |           2400000 |        2350176 |          49824 |           97.92
+      5 | payments    | Raw              | 1.0.0              | 1.0.0           | Consistency  |           2400000 |        2399609 |            391 |           99.98
+      5 | payments    | Raw              | 1.0.0              | 1.0.0           | Uniqueness   |           2400000 |        2396006 |           3994 |           99.83
+      5 | payments    | Raw              | 1.0.0              | 1.0.0           | Validity     |           2400000 |        2379379 |          20621 |           99.14
+      5 | products    | Cleaned          | 1.0.0              | 1.0.0           | Completeness |             98752 |          98752 |              0 |          100.00
+      5 | products    | Cleaned          | 1.0.0              | 1.0.0           | Consistency  |             98752 |          98752 |              0 |          100.00
+      5 | products    | Cleaned          | 1.0.0              | 1.0.0           | Uniqueness   |             98752 |          98752 |              0 |          100.00
+      5 | products    | Cleaned          | 1.0.0              | 1.0.0           | Validity     |             98752 |          98752 |              0 |          100.00
+      5 | products    | Raw              | 1.0.0              | 1.0.0           | Completeness |            100000 |          99792 |            208 |           99.79
+      5 | products    | Raw              | 1.0.0              | 1.0.0           | Consistency  |            100000 |          97862 |           2138 |           97.86
+      5 | products    | Raw              | 1.0.0              | 1.0.0           | Uniqueness   |            100000 |          99795 |            205 |           99.80
+      5 | products    | Raw              | 1.0.0              | 1.0.0           | Validity     |            100000 |          98954 |           1046 |           98.95
+(40 rows)
+
+ source_name | source_type | rejection_entries | pending_records | corrected_records | reprocessing_records | resolved_records | failed_records | ignored_records | open_rejections | critical_rejections | resolution_rate 
+-------------+-------------+-------------------+-----------------+-------------------+----------------------+------------------+----------------+-----------------+-----------------+---------------------+-----------------
+ order_items | CSV         |            193686 |          193686 |                 0 |                    0 |                0 |              0 |               0 |          193686 |              173754 |            0.00
+ payments    | JSONL       |             70381 |           70381 |                 0 |                    0 |                0 |              0 |               0 |           70381 |               49760 |            0.00
+ orders      | JSON        |             33543 |           33543 |                 0 |                    0 |                0 |              0 |               0 |           33543 |               17550 |            0.00
+ customers   | CSV         |              3731 |            3581 |                 0 |                    0 |               50 |              0 |             100 |            3581 |                1161 |            1.34
+ products    | API         |              1248 |            1248 |                 0 |                    0 |                0 |              0 |               0 |            1248 |                 205 |            0.00
+(5 rows)
+
+ source_name |  rejection_category   | severity | rejection_entries | recorded_reasons | open_rejections | source_rejection_share 
+-------------+-----------------------+----------+-------------------+------------------+-----------------+------------------------
+ customers   | Business Rule         | Error    |              2570 |             2570 |            2420 |                  68.88
+ customers   | Duplicate             | Critical |              1161 |             1161 |            1161 |                  31.12
+ order_items | Referential Integrity | Critical |            162319 |           162319 |          162319 |                  83.81
+ order_items | Multiple              | Error    |             19932 |            39864 |           19932 |                  10.29
+ order_items | Duplicate             | Critical |             10137 |            10137 |           10137 |                   5.23
+ order_items | Multiple              | Critical |              1298 |             2596 |            1298 |                   0.67
+ orders      | Referential Integrity | Critical |             17550 |            17550 |           17550 |                  52.32
+ orders      | Business Rule         | Error    |             15993 |            15993 |           15993 |                  47.68
+ payments    | Referential Integrity | Critical |             45766 |            45766 |           45766 |                  65.03
+ payments    | Business Rule         | Error    |             16469 |            16469 |           16469 |                  23.40
+ payments    | Parsing Error         | Error    |              4152 |             4152 |            4152 |                   5.90
+ payments    | Duplicate             | Critical |              3994 |             3994 |            3994 |                   5.67
+ products    | Business Rule         | Error    |              1043 |             1043 |            1043 |                  83.57
+ products    | Duplicate             | Critical |               205 |              205 |             205 |                  16.43
+(14 rows)
+
+ source_name | total_rejection_entries | ever_corrected | attempted_reprocessing | total_reprocess_attempts | resolved_records | ignored_records | currently_failed | attempted_record_resolution_rate | avg_resolution_hours 
+-------------+-------------------------+----------------+------------------------+--------------------------+------------------+-----------------+------------------+----------------------------------+----------------------
+ customers   |                    3731 |             50 |                     50 |                       50 |               50 |             100 |                0 |                           100.00 |                 0.20
+ order_items |                  193686 |              0 |                      0 |                        0 |                0 |               0 |                0 |                                  |                     
+ orders      |                   33543 |              0 |                      0 |                        0 |                0 |               0 |                0 |                                  |                     
+ payments    |                   70381 |              0 |                      0 |                        0 |                0 |               0 |                0 |                                  |                     
+ products    |                    1248 |              0 |                      0 |                        0 |                0 |               0 |                0 |                                  |                     
+(5 rows)
+
+ source_name |      rule_category      | total_operations | successful_operations | failed_operations | skipped_operations | no_change_operations | value_changes | data_type_changes | attempted_operation_success_rate 
+-------------+-------------------------+------------------+-----------------------+-------------------+--------------------+----------------------+---------------+-------------------+----------------------------------
+ customers   | Missing Value Treatment |             2406 |                  2406 |                 0 |                  0 |                    0 |          2406 |              2406 |                           100.00
+ order_items | Derived Correction      |            10070 |                 10070 |                 0 |                  0 |                    0 |         10070 |             10070 |                           100.00
+ orders      | Derived Correction      |             3951 |                  3951 |                 0 |                  0 |                    0 |          3951 |              3951 |                           100.00
+(3 rows)
+
+ run_id | reconciliation_version | order_status | reconciliation_entries | distinct_orders | matched_orders | mismatched_orders | pending_orders | unevaluated_orders | critical_orders | item_coverage | payment_coverage | refund_validation_coverage | recorded_overdue_settlements | total_discrepancies | absolute_order_difference | absolute_payment_difference | excess_refund_amount | overall_match_rate 
+--------+------------------------+--------------+------------------------+-----------------+----------------+-------------------+----------------+--------------------+-----------------+---------------+------------------+----------------------------+------------------------------+---------------------+---------------------------+-----------------------------+----------------------+--------------------
+      5 | 1.0.0                  | Cancelled    |                 157262 |          157262 |         147842 |              9420 |              0 |                  0 |               0 |        157262 |           157262 |                     157262 |                          890 |               28777 |              353481966.95 |                 85159444.67 |                 0.00 |              94.01
+      5 | 1.0.0                  | Confirmed    |                  58948 |           58948 |          46727 |             12221 |              0 |                  0 |               0 |         58948 |            58948 |                      58948 |                         9498 |               20077 |              129959835.73 |                916403774.65 |                 0.00 |              79.27
+      5 | 1.0.0                  | Delivered    |                1474896 |         1474896 |        1377449 |             97447 |              0 |                  0 |               0 |       1474896 |          1474896 |                    1474896 |                        17590 |              280325 |             3326547467.30 |               1664854919.11 |                 0.00 |              93.39
+      5 | 1.0.0                  | Pending      |                  39372 |           39372 |              0 |             39372 |              0 |                  0 |               0 |         39372 |            39372 |                      39372 |                        39372 |               46290 |               82276780.80 |               3785630006.71 |                 0.00 |               0.00
+      5 | 1.0.0                  | Processing   |                  58984 |           58984 |          46751 |             12233 |              0 |                  0 |               0 |         58984 |            58984 |                      58984 |                         9518 |               20028 |              124680969.26 |                903656385.75 |                 0.00 |              79.26
+      5 | 1.0.0                  | Returned     |                  98375 |           98375 |          91903 |              6472 |              0 |                  0 |               0 |         98375 |            98375 |                      98375 |                         1197 |               18586 |              224648211.58 |                121325091.10 |                 0.00 |              93.42
+      5 | 1.0.0                  | Shipped      |                  78620 |           78620 |          62661 |             15959 |              0 |                  0 |               0 |         78620 |            78620 |                      78620 |                        12433 |               26221 |              167438278.14 |               1200407798.68 |                 0.00 |              79.70
+(7 rows)
+
+COMMIT
+BEGIN
+ run_id |            pipeline_name             |  load_type  | status  |            started_at            |           completed_at           | duration_seconds | elapsed_minutes | records_extracted | records_staged | records_processed | records_accepted | records_rejected | records_inserted | records_updated | records_unchanged | total_batches | successful_batches | failed_batches | elapsed_records_per_second |                         error_message                         
+--------+--------------------------------------+-------------+---------+----------------------------------+----------------------------------+------------------+-----------------+-------------------+----------------+-------------------+------------------+------------------+------------------+-----------------+-------------------+---------------+--------------------+----------------+----------------------------+---------------------------------------------------------------
+      5 | E-commerce Data Engineering Pipeline | Full        | Success | 2026-12-17 00:23:34.760142+05:30 | 2026-12-17 18:52:29.040388+05:30 |        66534.280 |       1108.9047 |          10000000 |       10000000 |          10000000 |          9697561 |           302439 |          9697561 |               0 |                 0 |          1090 |               1090 |              0 |                   150.2985 | 
+      7 | E-commerce Data Engineering Pipeline | Incremental | Success | 2026-12-17 19:08:32.852565+05:30 | 2026-12-17 19:08:35.297154+05:30 |            2.445 |          0.0408 |               850 |            850 |               850 |              800 |               50 |              500 |             300 |                 0 |             1 |                  1 |              0 |                   347.6483 | 
+      8 | E-commerce Data Engineering Pipeline | Incremental | Success | 2026-12-17 19:09:33.836946+05:30 | 2026-12-17 19:09:35.504883+05:30 |            1.668 |          0.0278 |              1000 |           1000 |              1000 |              950 |               50 |                0 |               0 |               950 |             1 |                  1 |              0 |                   599.5204 | 
+      9 | E-commerce Data Engineering Pipeline | Incremental | Failed  | 2026-12-17 19:14:19.341736+05:30 | 2026-12-17 19:14:19.883547+05:30 |            0.542 |          0.0090 |                 0 |              0 |                 0 |                0 |                0 |                0 |               0 |                 0 |             1 |                  0 |              1 |                            | SimulatedPipelineFailure: Simulated failure after 100 records
+     10 | E-commerce Data Engineering Pipeline | Incremental | Success | 2026-12-17 19:15:15.449825+05:30 | 2026-12-17 19:15:17.349586+05:30 |            1.900 |          0.0317 |              1000 |           1000 |              1000 |              950 |               50 |                0 |               0 |               950 |             1 |                  1 |              0 |                   526.3158 | 
+     11 | E-commerce Data Engineering Pipeline | Reprocess   | Success | 2026-12-17 19:20:41.81211+05:30  | 2026-12-17 19:20:42.382589+05:30 |            0.571 |          0.0095 |                50 |             50 |                50 |               50 |                0 |               50 |               0 |                 0 |             1 |                  1 |              0 |                    87.5657 | 
+(6 rows)
+
+  load_type  | total_runs | successful_runs | failed_runs | partial_runs | running_runs | completed_run_success_rate | completed_run_failure_rate 
+-------------+------------+-----------------+-------------+--------------+--------------+----------------------------+----------------------------
+ Full        |          1 |               1 |           0 |            0 |            0 |                     100.00 |                       0.00
+ Incremental |          4 |               3 |           1 |            0 |            0 |                      75.00 |                      25.00
+ Reprocess   |          1 |               1 |           0 |            0 |            0 |                     100.00 |                       0.00
+(3 rows)
+
+  load_type  | successful_runs | processed_records | accepted_records | rejected_records | inserted_records | updated_records | unchanged_records | cumulative_run_elapsed_seconds | avg_run_elapsed_seconds | minimum_elapsed_seconds | maximum_elapsed_seconds | records_per_cumulative_run_second | acceptance_rate 
+-------------+-----------------+-------------------+------------------+------------------+------------------+-----------------+-------------------+--------------------------------+-------------------------+-------------------------+-------------------------+-----------------------------------+-----------------
+ Full        |               1 |          10000000 |          9697561 |           302439 |          9697561 |               0 |                 0 |                     66534.2800 |              66534.2800 |               66534.280 |               66534.280 |                          150.2985 |           96.98
+ Incremental |               3 |              2850 |             2700 |              150 |              500 |             300 |              1900 |                         6.0130 |                  2.0043 |                   1.668 |                   2.445 |                          473.9731 |           94.74
+ Reprocess   |               1 |                50 |               50 |                0 |               50 |               0 |                 0 |                         0.5710 |                  0.5710 |                   0.571 |                   0.571 |                           87.5657 |          100.00
+(3 rows)
+
+ run_id |  load_type  | source_name | source_type | batch_attempts | successful_batches | failed_batches | partial_batches | unfinished_batches | processed_attempt_records | accepted_attempt_records | rejected_attempt_records | timed_batches | cumulative_batch_lifecycle_seconds | distinct_completion_timestamps |       earliest_batch_start       |     latest_batch_completion      |         timing_interpretation          | active_processing_throughput | batch_attempt_success_rate 
+--------+-------------+-------------+-------------+----------------+--------------------+----------------+-----------------+--------------------+---------------------------+--------------------------+--------------------------+---------------+------------------------------------+--------------------------------+----------------------------------+----------------------------------+----------------------------------------+------------------------------+----------------------------
+      5 | Full        | customers   | CSV         |             50 |                 50 |              0 |               0 |                  0 |                    500000 |                   496419 |                     3581 |            50 |                       3326209.5890 |                              1 | 2026-12-17 00:23:35.014125+05:30 | 2026-12-17 18:52:29.040388+05:30 | Shared completion timestamp            |                              |                     100.00
+      5 | Full        | order_items | CSV         |            500 |                500 |              0 |               0 |                  0 |                   5000000 |                  4806314 |                   193686 |           500 |                      33130568.5780 |                              1 | 2026-12-17 00:26:21.902766+05:30 | 2026-12-17 18:52:29.040388+05:30 | Shared completion timestamp            |                              |                     100.00
+      5 | Full        | orders      | JSON        |            200 |                200 |              0 |               0 |                  0 |                   2000000 |                  1966457 |                    33543 |           200 |                      13285333.7940 |                              1 | 2026-12-17 00:24:23.918658+05:30 | 2026-12-17 18:52:29.040388+05:30 | Shared completion timestamp            |                              |                     100.00
+      5 | Full        | payments    | JSONL       |            240 |                240 |              0 |               0 |                  0 |                   2400000 |                  2329619 |                    70381 |           240 |                      15857040.0370 |                              1 | 2026-12-17 00:29:54.034866+05:30 | 2026-12-17 18:52:29.040388+05:30 | Shared completion timestamp            |                              |                     100.00
+      5 | Full        | products    | API         |            100 |                100 |              0 |               0 |                  0 |                    100000 |                    98752 |                     1248 |           100 |                       6649982.3540 |                              1 | 2026-12-17 00:23:55.324034+05:30 | 2026-12-17 18:52:29.040388+05:30 | Shared completion timestamp            |                              |                     100.00
+      7 | Incremental | customers   | CSV         |              1 |                  1 |              0 |               0 |                  0 |                       850 |                      800 |                       50 |             1 |                             2.2620 |                              1 | 2026-12-17 19:08:33.033261+05:30 | 2026-12-17 19:08:35.295664+05:30 | Active processing time not established |                              |                     100.00
+      8 | Incremental | customers   | CSV         |              1 |                  1 |              0 |               0 |                  0 |                      1000 |                      950 |                       50 |             1 |                             1.4930 |                              1 | 2026-12-17 19:09:34.010011+05:30 | 2026-12-17 19:09:35.503135+05:30 | Active processing time not established |                              |                     100.00
+      9 | Incremental | customers   | CSV         |              1 |                  0 |              1 |               0 |                  0 |                         0 |                        0 |                        0 |             1 |                             0.5350 |                              1 | 2026-12-17 19:14:19.345146+05:30 | 2026-12-17 19:14:19.879936+05:30 | Active processing time not established |                              |                       0.00
+     10 | Incremental | customers   | CSV         |              1 |                  1 |              0 |               0 |                  0 |                      1000 |                      950 |                       50 |             1 |                             1.8860 |                              1 | 2026-12-17 19:15:15.45942+05:30  | 2026-12-17 19:15:17.345586+05:30 | Active processing time not established |                              |                     100.00
+     11 | Reprocess   | customers   | CSV         |              1 |                  1 |              0 |               0 |                  0 |                        50 |                       50 |                        0 |             1 |                             0.4830 |                              1 | 2026-12-17 19:20:41.898493+05:30 | 2026-12-17 19:20:42.380973+05:30 | Active processing time not established |                              |                     100.00
+(10 rows)
+
+ run_id | batch_id | batch_number | source_name | status  | attempt_number | retry_of_batch_id | duration_seconds | records_processed | records_inserted | records_updated |                         error_message                         | direct_retry_attempts | successful_direct_retries |     latest_successful_retry      |      recovery_status      
+--------+----------+--------------+-------------+---------+----------------+-------------------+------------------+-------------------+------------------+-----------------+---------------------------------------------------------------+-----------------------+---------------------------+----------------------------------+---------------------------
+      9 |     1104 |            1 | customers   | Failed  |              1 |                   |            0.535 |                 0 |                0 |               0 | SimulatedPipelineFailure: Simulated failure after 100 records |                     1 |                         1 | 2026-12-17 19:15:17.345586+05:30 | Recovered by direct retry
+     10 |     1105 |            1 | customers   | Success |              2 |              1104 |            1.886 |              1000 |                0 |               0 |                                                               |                     0 |                         0 |                                  | Successful linked retry
+(2 rows)
+
+ run_id |  load_type  | status  | records_processed | records_accepted | records_rejected | records_inserted | records_updated | records_unchanged | changed_core_records | unchanged_record_rate |  observed_load_behavior   | duration_seconds 
+--------+-------------+---------+-------------------+------------------+------------------+------------------+-----------------+-------------------+----------------------+-----------------------+---------------------------+------------------
+      7 | Incremental | Success |               850 |              800 |               50 |              500 |             300 |                 0 |                  800 |                  0.00 | Data changes recorded     |            2.445
+      8 | Incremental | Success |              1000 |              950 |               50 |                0 |               0 |               950 |                    0 |                100.00 | No-change replay observed |            1.668
+      9 | Incremental | Failed  |                 0 |                0 |                0 |                0 |               0 |                 0 |                    0 |                       | Execution unsuccessful    |            0.542
+     10 | Incremental | Success |              1000 |              950 |               50 |                0 |               0 |               950 |                    0 |                100.00 | No-change replay observed |            1.900
+     11 | Reprocess   | Success |                50 |               50 |                0 |               50 |               0 |                 0 |                   50 |                  0.00 | Data changes recorded     |            0.571
+(5 rows)
+
+           monitored_at           | total_runs | successful_runs | failed_runs | partial_runs | running_runs |       last_successful_run        | total_batch_attempts | successful_batch_attempts | failed_batch_attempts | partial_batch_attempts | unfinished_batch_attempts | open_rejections | resolved_rejections | ignored_rejections | open_critical_rejections | configured_watermarks | watermarks_linked_to_success |     latest_watermark_update      | database_size_gib |          monitoring_alert          
+----------------------------------+------------+-----------------+-------------+--------------+--------------+----------------------------------+----------------------+---------------------------+-----------------------+------------------------+---------------------------+-----------------+---------------------+--------------------+--------------------------+-----------------------+------------------------------+----------------------------------+-------------------+------------------------------------
+ 2026-12-17 21:28:08.980704+05:30 |          6 |               5 |           1 |            0 |            0 | 2026-12-17 19:20:42.382589+05:30 |                 1095 |                      1094 |                     1 |                      0 |                         0 |          302439 |                  50 |                100 |                   242430 |                     1 |                            1 | 2026-12-17 19:08:32.852565+05:30 |           15.3403 | Critical rejection review required
+(1 row)
+
+COMMIT
+ check_id |                check_name                 | verification_status | passed_checks | total_checks 
+----------+-------------------------------------------+---------------------+---------------+--------------
+        1 | Core order count preserved                | PASS                |            15 |           15
+        2 | Delivered order count verified            | PASS                |            15 |           15
+        3 | Order financial formulas valid            | PASS                |            15 |           15
+        4 | Core customer count preserved             | PASS                |            15 |           15
+        5 | Customer frequency accounting valid       | PASS                |            15 |           15
+        6 | Customer delivered order totals match     | PASS                |            15 |           15
+        7 | Core product count preserved              | PASS                |            15 |           15
+        8 | Product sales coverage accounting valid   | PASS                |            15 |           15
+        9 | Core order item count preserved           | PASS                |            15 |           15
+       10 | Order item financial formulas valid       | PASS                |            15 |           15
+       11 | Product and category sales totals match   | PASS                |            15 |           15
+       12 | Core payment count preserved              | PASS                |            15 |           15
+       13 | Customer spending matches net collections | PASS                |            15 |           15
+       14 | Monthly delivered order totals match      | PASS                |            15 |           15
+       15 | Monthly merchandise sales totals match    | PASS                |            15 |           15
+(15 rows)
+
+ check_id |                 check_name                  | verification_status | passed_checks | total_checks 
+----------+---------------------------------------------+---------------------+---------------+--------------
+       16 | Payment transaction count preserved         | PASS                |            20 |           20
+       17 | Payment and refund transaction accounting   | PASS                |            20 |           20
+       18 | Payment status accounting valid             | PASS                |            20 |           20
+       19 | Refund status accounting valid              | PASS                |            20 |           20
+       20 | Successful payment count matches Package 9A | PASS                |            20 |           20
+       21 | Successful refund count matches Package 9A  | PASS                |            20 |           20
+       22 | Payment method attempts reconcile           | PASS                |            20 |           20
+       23 | Payment method failures reconcile           | PASS                |            20 |           20
+       24 | Payment gateway attempts reconcile          | PASS                |            20 |           20
+       25 | Payment gateway failures reconcile          | PASS                |            20 |           20
+       26 | Failure reason counts reconcile             | PASS                |            20 |           20
+       27 | Failed payments have failure reasons        | PASS                |            20 |           20
+       28 | Monthly payment attempts reconcile          | PASS                |            20 |           20
+       29 | Monthly payment failures reconcile          | PASS                |            20 |           20
+       30 | Order status refund counts reconcile        | PASS                |            20 |           20
+       31 | Order status refund amounts reconcile       | PASS                |            20 |           20
+       32 | Refund relationship diagnostic reconciles   | PASS                |            20 |           20
+       33 | Customer ranking population and ranks valid | PASS                |            20 |           20
+       34 | Ranked customer spending reconciles         | PASS                |            20 |           20
+       35 | Customer decile accounting valid            | PASS                |            20 |           20
+(20 rows)
+
+BEGIN
+ check_id |              check_name               | verification_status | passed_checks | total_checks 
+----------+---------------------------------------+---------------------+---------------+--------------
+       36 | Quality completeness accounting       | PASS                |            20 |           20
+       37 | Quality uniqueness accounting         | PASS                |            20 |           20
+       38 | Quality validity accounting           | PASS                |            20 |           20
+       39 | Quality consistency accounting        | PASS                |            20 |           20
+       40 | Quality dimension weights             | PASS                |            20 |           20
+       41 | Cleaned quality record balance        | PASS                |            20 |           20
+       42 | Quality gate classification           | PASS                |            20 |           20
+       43 | Rejection lifecycle accounting        | PASS                |            20 |           20
+       44 | Rejection reason accounting           | PASS                |            20 |           20
+       45 | Resolved rejection integrity          | PASS                |            20 |           20
+       46 | Cleaning operation accounting         | PASS                |            20 |           20
+       47 | Successful cleaning integrity         | PASS                |            20 |           20
+       48 | Reconciliation discrepancy accounting | PASS                |            20 |           20
+       49 | Reconciliation status consistency     | PASS                |            20 |           20
+       50 | Pipeline processed record balance     | PASS                |            20 |           20
+       51 | Successful pipeline run accounting    | PASS                |            20 |           20
+       52 | Batch processed record balance        | PASS                |            20 |           20
+       53 | Successful batch accounting           | PASS                |            20 |           20
+       54 | Batch retry relationship integrity    | PASS                |            20 |           20
+       55 | Incremental watermark integrity       | PASS                |            20 |           20
+(20 rows)
+
+COMMIT
