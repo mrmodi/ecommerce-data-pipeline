@@ -1,0 +1,408 @@
+{
+    "run_id": 5,
+    "total_records": 10000000,
+    "accepted_records": 9697561,
+    "rejected_records": 302439,
+    "acceptance_rate": 96.97561,
+    "quality_gate_status": "Passed",
+    "quality_gate_scope": "Release to core layer",
+    "datasets": [
+        {
+            "source_name": "customers",
+            "source_type": "CSV",
+            "evaluation_stage": "Raw",
+            "total_records": 500000,
+            "records_accepted": null,
+            "records_rejected": null,
+            "critical_issue_count": null,
+            "completeness_score": 100.0,
+            "uniqueness_score": 99.53,
+            "validity_score": 99.03,
+            "consistency_score": null,
+            "overall_quality_score": null,
+            "quality_level": "Not Evaluated",
+            "quality_gate_status": "Not Evaluated",
+            "quality_gate_reasons": [
+                "Overall score not evaluated",
+                "consistency not evaluated",
+                "Critical issue count not evaluated"
+            ],
+            "metadata": {
+                "limitations": [
+                    "Not all cross-table rules evaluated",
+                    "Critical issue count not established",
+                    "Raw gate is diagnostic only"
+                ],
+                "profiling_summary": {
+                    "total_records": 500000,
+                    "row_issue_records": 4826,
+                    "unaffected_records": 494013,
+                    "affected_percentage": 1.1974,
+                    "overlapping_records": 2406,
+                    "unaffected_percentage": 98.8026,
+                    "unique_affected_records": 5987,
+                    "duplicate_affected_records": 3567
+                },
+                "measurement_method": "Conservative profiling estimates",
+                "evaluation_population": "All raw records",
+                "overlapping_failure_counts": "May overestimate unique failures"
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "customers",
+            "source_type": "CSV",
+            "evaluation_stage": "Cleaned",
+            "total_records": 500000,
+            "records_accepted": 496419,
+            "records_rejected": 3581,
+            "critical_issue_count": 0,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 100.0,
+            "consistency_score": 100.0,
+            "overall_quality_score": 100.0,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Passed",
+            "quality_gate_reasons": [],
+            "metadata": {
+                "limitations": [
+                    "Scores cover implemented validation rules",
+                    "Quarantined records are excluded",
+                    "No external accuracy ground truth",
+                    "Order-level reconciliation is pending"
+                ],
+                "acceptance_rate": 99.2838,
+                "rejection_reasons": 3581,
+                "verification_scripts": [
+                    "09 - Uniqueness validation",
+                    "11 - Foreign key validation",
+                    "12 - Financial validation",
+                    "15 - Completeness and type verification"
+                ],
+                "evaluation_population": "Eligible records only",
+                "required_field_checks": 2482095,
+                "required_field_failures": 0,
+                "type_compatibility_failures": 0,
+                "critical_quarantined_records": 1161
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "order_items",
+            "source_type": "CSV",
+            "evaluation_stage": "Raw",
+            "total_records": 5000000,
+            "records_accepted": null,
+            "records_rejected": null,
+            "critical_issue_count": null,
+            "completeness_score": 100.0,
+            "uniqueness_score": 99.8,
+            "validity_score": 99.4,
+            "consistency_score": 99.6,
+            "overall_quality_score": 99.68,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Not Evaluated",
+            "quality_gate_reasons": [
+                "Critical issue count not evaluated"
+            ],
+            "metadata": {
+                "limitations": [
+                    "Not all cross-table rules evaluated",
+                    "Critical issue count not established",
+                    "Raw gate is diagnostic only"
+                ],
+                "profiling_summary": {
+                    "total_records": 5000000,
+                    "row_issue_records": 30002,
+                    "unaffected_records": 4959861,
+                    "affected_percentage": 0.8028,
+                    "overlapping_records": 0,
+                    "unaffected_percentage": 99.1972,
+                    "unique_affected_records": 40139,
+                    "duplicate_affected_records": 10137
+                },
+                "measurement_method": "Conservative profiling estimates",
+                "evaluation_population": "All raw records",
+                "overlapping_failure_counts": "May overestimate unique failures"
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "order_items",
+            "source_type": "CSV",
+            "evaluation_stage": "Cleaned",
+            "total_records": 5000000,
+            "records_accepted": 4806314,
+            "records_rejected": 193686,
+            "critical_issue_count": 0,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 100.0,
+            "consistency_score": 100.0,
+            "overall_quality_score": 100.0,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Passed",
+            "quality_gate_reasons": [],
+            "metadata": {
+                "limitations": [
+                    "Scores cover implemented validation rules",
+                    "Quarantined records are excluded",
+                    "No external accuracy ground truth",
+                    "Order-level reconciliation is pending"
+                ],
+                "acceptance_rate": 96.12628,
+                "rejection_reasons": 214916,
+                "verification_scripts": [
+                    "09 - Uniqueness validation",
+                    "11 - Foreign key validation",
+                    "12 - Financial validation",
+                    "15 - Completeness and type verification"
+                ],
+                "evaluation_population": "Eligible records only",
+                "required_field_checks": 57675768,
+                "required_field_failures": 0,
+                "type_compatibility_failures": 0,
+                "critical_quarantined_records": 173754
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "orders",
+            "source_type": "JSON",
+            "evaluation_stage": "Raw",
+            "total_records": 2000000,
+            "records_accepted": null,
+            "records_rejected": null,
+            "critical_issue_count": null,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 99.0,
+            "consistency_score": 99.8,
+            "overall_quality_score": 99.65,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Not Evaluated",
+            "quality_gate_reasons": [
+                "Critical issue count not evaluated"
+            ],
+            "metadata": {
+                "limitations": [
+                    "Not all cross-table rules evaluated",
+                    "Critical issue count not established",
+                    "Raw gate is diagnostic only"
+                ],
+                "profiling_summary": {
+                    "total_records": 2000000,
+                    "row_issue_records": 19944,
+                    "unaffected_records": 1980056,
+                    "affected_percentage": 0.9972,
+                    "overlapping_records": 0,
+                    "unaffected_percentage": 99.0028,
+                    "unique_affected_records": 19944,
+                    "duplicate_affected_records": 0
+                },
+                "measurement_method": "Conservative profiling estimates",
+                "evaluation_population": "All raw records",
+                "overlapping_failure_counts": "May overestimate unique failures"
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "orders",
+            "source_type": "JSON",
+            "evaluation_stage": "Cleaned",
+            "total_records": 2000000,
+            "records_accepted": 1966457,
+            "records_rejected": 33543,
+            "critical_issue_count": 0,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 100.0,
+            "consistency_score": 100.0,
+            "overall_quality_score": 100.0,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Passed",
+            "quality_gate_reasons": [],
+            "metadata": {
+                "limitations": [
+                    "Scores cover implemented validation rules",
+                    "Quarantined records are excluded",
+                    "No external accuracy ground truth",
+                    "Order-level reconciliation is pending"
+                ],
+                "acceptance_rate": 98.32285,
+                "rejection_reasons": 33543,
+                "verification_scripts": [
+                    "09 - Uniqueness validation",
+                    "11 - Foreign key validation",
+                    "12 - Financial validation",
+                    "15 - Completeness and type verification"
+                ],
+                "evaluation_population": "Eligible records only",
+                "required_field_checks": 27530398,
+                "required_field_failures": 0,
+                "type_compatibility_failures": 0,
+                "critical_quarantined_records": 17550
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "payments",
+            "source_type": "JSONL",
+            "evaluation_stage": "Raw",
+            "total_records": 2400000,
+            "records_accepted": null,
+            "records_rejected": null,
+            "critical_issue_count": null,
+            "completeness_score": 97.92,
+            "uniqueness_score": 99.83,
+            "validity_score": 99.14,
+            "consistency_score": 99.98,
+            "overall_quality_score": 99.18,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Not Evaluated",
+            "quality_gate_reasons": [
+                "Critical issue count not evaluated"
+            ],
+            "metadata": {
+                "limitations": [
+                    "Not all cross-table rules evaluated",
+                    "Critical issue count not established",
+                    "Raw gate is diagnostic only"
+                ],
+                "profiling_summary": {
+                    "total_records": 2400000,
+                    "row_issue_records": 20621,
+                    "unaffected_records": 2375385,
+                    "affected_percentage": 1.0256,
+                    "overlapping_records": 0,
+                    "unaffected_percentage": 98.9744,
+                    "unique_affected_records": 24615,
+                    "duplicate_affected_records": 3994
+                },
+                "measurement_method": "Conservative profiling estimates",
+                "evaluation_population": "All raw records",
+                "overlapping_failure_counts": "May overestimate unique failures"
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "payments",
+            "source_type": "JSONL",
+            "evaluation_stage": "Cleaned",
+            "total_records": 2400000,
+            "records_accepted": 2329619,
+            "records_rejected": 70381,
+            "critical_issue_count": 0,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 100.0,
+            "consistency_score": 100.0,
+            "overall_quality_score": 100.0,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Passed",
+            "quality_gate_reasons": [],
+            "metadata": {
+                "limitations": [
+                    "Scores cover implemented validation rules",
+                    "Quarantined records are excluded",
+                    "No external accuracy ground truth",
+                    "Order-level reconciliation is pending"
+                ],
+                "acceptance_rate": 97.06746,
+                "rejection_reasons": 70381,
+                "verification_scripts": [
+                    "09 - Uniqueness validation",
+                    "11 - Foreign key validation",
+                    "12 - Financial validation",
+                    "15 - Completeness and type verification"
+                ],
+                "evaluation_population": "Eligible records only",
+                "required_field_checks": 27955428,
+                "required_field_failures": 0,
+                "type_compatibility_failures": 0,
+                "critical_quarantined_records": 49760
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "products",
+            "source_type": "API",
+            "evaluation_stage": "Raw",
+            "total_records": 100000,
+            "records_accepted": null,
+            "records_rejected": null,
+            "critical_issue_count": null,
+            "completeness_score": 99.79,
+            "uniqueness_score": 99.8,
+            "validity_score": 98.95,
+            "consistency_score": 97.86,
+            "overall_quality_score": 99.06,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Not Evaluated",
+            "quality_gate_reasons": [
+                "Critical issue count not evaluated"
+            ],
+            "metadata": {
+                "limitations": [
+                    "Not all cross-table rules evaluated",
+                    "Critical issue count not established",
+                    "Raw gate is diagnostic only"
+                ],
+                "profiling_summary": {
+                    "total_records": 100000,
+                    "row_issue_records": 2969,
+                    "unaffected_records": 96827,
+                    "affected_percentage": 3.173,
+                    "overlapping_records": 1,
+                    "unaffected_percentage": 96.827,
+                    "unique_affected_records": 3173,
+                    "duplicate_affected_records": 205
+                },
+                "measurement_method": "Conservative profiling estimates",
+                "evaluation_population": "All raw records",
+                "overlapping_failure_counts": "May overestimate unique failures"
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        },
+        {
+            "source_name": "products",
+            "source_type": "API",
+            "evaluation_stage": "Cleaned",
+            "total_records": 100000,
+            "records_accepted": 98752,
+            "records_rejected": 1248,
+            "critical_issue_count": 0,
+            "completeness_score": 100.0,
+            "uniqueness_score": 100.0,
+            "validity_score": 100.0,
+            "consistency_score": 100.0,
+            "overall_quality_score": 100.0,
+            "quality_level": "Excellent",
+            "quality_gate_status": "Passed",
+            "quality_gate_reasons": [],
+            "metadata": {
+                "limitations": [
+                    "Scores cover implemented validation rules",
+                    "Quarantined records are excluded",
+                    "No external accuracy ground truth",
+                    "Order-level reconciliation is pending"
+                ],
+                "acceptance_rate": 98.752,
+                "rejection_reasons": 1248,
+                "verification_scripts": [
+                    "09 - Uniqueness validation",
+                    "11 - Foreign key validation",
+                    "12 - Financial validation",
+                    "15 - Completeness and type verification"
+                ],
+                "evaluation_population": "Eligible records only",
+                "required_field_checks": 1283776,
+                "required_field_failures": 0,
+                "type_compatibility_failures": 0,
+                "critical_quarantined_records": 205
+            },
+            "evaluated_at": "2026-12-17T17:33:24.410703+05:30"
+        }
+    ]
+}
