@@ -1,0 +1,879 @@
+{
+    "table_name": "orders",
+    "run_id": 5,
+    "table_structure": [
+        {
+            "ordinal_position": 1,
+            "column_name": "order_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 2,
+            "column_name": "customer_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 3,
+            "column_name": "order_date",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 4,
+            "column_name": "order_status",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 5,
+            "column_name": "subtotal",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 6,
+            "column_name": "discount_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 7,
+            "column_name": "tax_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 8,
+            "column_name": "shipping_charge",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 9,
+            "column_name": "total_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 10,
+            "column_name": "currency",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 11,
+            "column_name": "shipping_city",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 12,
+            "column_name": "shipping_state",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 13,
+            "column_name": "shipping_pincode",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 14,
+            "column_name": "shipped_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 15,
+            "column_name": "delivered_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 16,
+            "column_name": "updated_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 17,
+            "column_name": "staging_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 18,
+            "column_name": "batch_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 19,
+            "column_name": "source_file",
+            "data_type": "text",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 20,
+            "column_name": "source_row_number",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 21,
+            "column_name": "ingested_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "NO"
+        }
+    ],
+    "total_records": 2000000,
+    "missing_values": {
+        "order_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "customer_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "order_date": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "order_status": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "subtotal": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "discount_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "tax_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "shipping_charge": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "total_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "currency": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "shipping_city": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "shipping_state": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "shipping_pincode": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "shipped_at": {
+            "null_count": 320000,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 320000,
+            "missing_percentage": 16.0
+        },
+        "delivered_at": {
+            "null_count": 400000,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 400000,
+            "missing_percentage": 20.0
+        },
+        "updated_at": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        }
+    },
+    "duplicates": {
+        "order_id": {
+            "column": "order_id",
+            "duplicate_groups": 0,
+            "affected_records": 0,
+            "extra_duplicates": 0
+        }
+    },
+    "normalized_duplicates": {
+        "order_id": {
+            "column": "order_id",
+            "duplicate_groups": 0,
+            "affected_records": 0,
+            "extra_duplicates": 0
+        }
+    },
+    "category_distributions": {
+        "order_status": [
+            {
+                "value": "Delivered",
+                "record_count": 1496926
+            },
+            {
+                "value": "Cancelled",
+                "record_count": 159686
+            },
+            {
+                "value": "Returned",
+                "record_count": 99795
+            },
+            {
+                "value": "Shipped",
+                "record_count": 79853
+            },
+            {
+                "value": "Processing",
+                "record_count": 59875
+            },
+            {
+                "value": "Confirmed",
+                "record_count": 59861
+            },
+            {
+                "value": "Pending",
+                "record_count": 39932
+            },
+            {
+                "value": "Unknown",
+                "record_count": 4072
+            }
+        ],
+        "currency": [
+            {
+                "value": "INR",
+                "record_count": 1995949
+            },
+            {
+                "value": "USD",
+                "record_count": 4051
+            }
+        ],
+        "shipping_city": [
+            {
+                "value": "New Delhi",
+                "record_count": 66894
+            },
+            {
+                "value": "Delhi",
+                "record_count": 66534
+            },
+            {
+                "value": "Amritsar",
+                "record_count": 45673
+            },
+            {
+                "value": "Kolkata",
+                "record_count": 45144
+            },
+            {
+                "value": "Warangal",
+                "record_count": 44945
+            },
+            {
+                "value": "Muzaffarpur",
+                "record_count": 44801
+            },
+            {
+                "value": "Faridabad",
+                "record_count": 44779
+            },
+            {
+                "value": "Gaya",
+                "record_count": 44613
+            },
+            {
+                "value": "Durgapur",
+                "record_count": 44575
+            },
+            {
+                "value": "Kozhikode",
+                "record_count": 44478
+            },
+            {
+                "value": "Jalandhar",
+                "record_count": 44432
+            },
+            {
+                "value": "Patna",
+                "record_count": 44428
+            },
+            {
+                "value": "Panipat",
+                "record_count": 44377
+            },
+            {
+                "value": "Rourkela",
+                "record_count": 44191
+            },
+            {
+                "value": "Hyderabad",
+                "record_count": 44172
+            },
+            {
+                "value": "Bhubaneswar",
+                "record_count": 44163
+            },
+            {
+                "value": "Ludhiana",
+                "record_count": 44143
+            },
+            {
+                "value": "Thiruvananthapuram",
+                "record_count": 44059
+            },
+            {
+                "value": "Kochi",
+                "record_count": 43980
+            },
+            {
+                "value": "Gurugram",
+                "record_count": 43748
+            },
+            {
+                "value": "Karimnagar",
+                "record_count": 43667
+            },
+            {
+                "value": "Siliguri",
+                "record_count": 43652
+            },
+            {
+                "value": "Cuttack",
+                "record_count": 43471
+            },
+            {
+                "value": "Bengaluru",
+                "record_count": 35596
+            },
+            {
+                "value": "Gwalior",
+                "record_count": 34748
+            },
+            {
+                "value": "Salem",
+                "record_count": 33943
+            },
+            {
+                "value": "Jabalpur",
+                "record_count": 33450
+            },
+            {
+                "value": "Hubballi",
+                "record_count": 33304
+            },
+            {
+                "value": "Indore",
+                "record_count": 33170
+            },
+            {
+                "value": "Bhopal",
+                "record_count": 33111
+            },
+            {
+                "value": "Mangaluru",
+                "record_count": 32976
+            },
+            {
+                "value": "Madurai",
+                "record_count": 32923
+            },
+            {
+                "value": "Coimbatore",
+                "record_count": 32914
+            },
+            {
+                "value": "Mysuru",
+                "record_count": 32677
+            },
+            {
+                "value": "Chennai",
+                "record_count": 32605
+            },
+            {
+                "value": "Thane",
+                "record_count": 27873
+            },
+            {
+                "value": "Nashik",
+                "record_count": 27389
+            },
+            {
+                "value": "Rajkot",
+                "record_count": 27174
+            },
+            {
+                "value": "Agra",
+                "record_count": 27158
+            },
+            {
+                "value": "Kota",
+                "record_count": 26981
+            },
+            {
+                "value": "Vadodara",
+                "record_count": 26925
+            },
+            {
+                "value": "Gandhinagar",
+                "record_count": 26864
+            },
+            {
+                "value": "Jaipur",
+                "record_count": 26828
+            },
+            {
+                "value": "Ajmer",
+                "record_count": 26687
+            },
+            {
+                "value": "Ahmedabad",
+                "record_count": 26682
+            },
+            {
+                "value": "Noida",
+                "record_count": 26648
+            },
+            {
+                "value": "Mumbai",
+                "record_count": 26612
+            },
+            {
+                "value": "Surat",
+                "record_count": 26580
+            },
+            {
+                "value": "Udaipur",
+                "record_count": 26537
+            },
+            {
+                "value": "Pune",
+                "record_count": 26352
+            },
+            {
+                "value": "Lucknow",
+                "record_count": 26298
+            },
+            {
+                "value": "Nagpur",
+                "record_count": 26282
+            },
+            {
+                "value": "Varanasi",
+                "record_count": 26130
+            },
+            {
+                "value": "Jodhpur",
+                "record_count": 26017
+            },
+            {
+                "value": "Kanpur",
+                "record_count": 25647
+            }
+        ],
+        "shipping_state": [
+            {
+                "value": "Karnataka",
+                "record_count": 134553
+            },
+            {
+                "value": "Maharashtra",
+                "record_count": 134508
+            },
+            {
+                "value": "Madhya Pradesh",
+                "record_count": 134479
+            },
+            {
+                "value": "Punjab",
+                "record_count": 134248
+            },
+            {
+                "value": "Gujarat",
+                "record_count": 134225
+            },
+            {
+                "value": "Bihar",
+                "record_count": 133842
+            },
+            {
+                "value": "Delhi",
+                "record_count": 133428
+            },
+            {
+                "value": "West Bengal",
+                "record_count": 133371
+            },
+            {
+                "value": "Rajasthan",
+                "record_count": 133050
+            },
+            {
+                "value": "Haryana",
+                "record_count": 132904
+            },
+            {
+                "value": "Telangana",
+                "record_count": 132784
+            },
+            {
+                "value": "Kerala",
+                "record_count": 132517
+            },
+            {
+                "value": "Tamil Nadu",
+                "record_count": 132385
+            },
+            {
+                "value": "Uttar Pradesh",
+                "record_count": 131881
+            },
+            {
+                "value": "Odisha",
+                "record_count": 131825
+            }
+        ]
+    },
+    "numeric_ranges": {
+        "order_id": {
+            "numeric_records": 2000000,
+            "minimum": 1,
+            "maximum": 2000000,
+            "average": "1000000.5000"
+        },
+        "customer_id": {
+            "numeric_records": 2000000,
+            "minimum": 1,
+            "maximum": 999999999,
+            "average": "2179987.0246"
+        },
+        "subtotal": {
+            "numeric_records": 2000000,
+            "minimum": "18.77",
+            "maximum": "1803798.74",
+            "average": "84587.3018"
+        },
+        "discount_amount": {
+            "numeric_records": 2000000,
+            "minimum": "0.00",
+            "maximum": "299064.82",
+            "average": "5748.0828"
+        },
+        "tax_amount": {
+            "numeric_records": 2000000,
+            "minimum": "0.00",
+            "maximum": "417172.34",
+            "average": "16763.3797"
+        },
+        "shipping_charge": {
+            "numeric_records": 2000000,
+            "minimum": "0.00",
+            "maximum": "299.00",
+            "average": "50.4510"
+        },
+        "total_amount": {
+            "numeric_records": 2000000,
+            "minimum": "-1.00",
+            "maximum": "2098385.96",
+            "average": "95464.3621"
+        }
+    },
+    "advanced_profiling": {
+        "total_records": 2000000,
+        "rules": {
+            "missing_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_order_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_order_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_order_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_order_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_shipping_charge": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_shipping_charge": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_total_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_total_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_shipping_city": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_shipping_city": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_shipping_state": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_shipping_state": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_shipping_pincode": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_shipping_pincode": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_shipped_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_delivered_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_shipping_charge": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_total_amount": {
+                "affected_records": 3951,
+                "issue_percentage": 0.1975
+            },
+            "invalid_timestamp_order_date": {
+                "affected_records": 3994,
+                "issue_percentage": 0.1997
+            },
+            "invalid_timestamp_shipped_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_timestamp_delivered_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_timestamp_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_order_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_shipping_city": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_shipping_state": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_shipping_pincode": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_category_order_status": {
+                "affected_records": 4072,
+                "issue_percentage": 0.2036
+            },
+            "invalid_category_currency": {
+                "affected_records": 4051,
+                "issue_percentage": 0.2026
+            },
+            "invalid_shipping_pincode": {
+                "affected_records": 3876,
+                "issue_percentage": 0.1938
+            },
+            "discount_exceeds_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_total_formula": {
+                "affected_records": 3951,
+                "issue_percentage": 0.1975
+            },
+            "shipped_before_order": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "delivered_before_shipped": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "delivery_without_shipping": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "updated_before_order": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "delivered_status_missing_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            }
+        },
+        "total_issue_occurrences": 23895,
+        "unique_affected_records": 19944,
+        "unique_affected_percentage": 0.9972
+    },
+    "consolidated_profiling": {
+        "total_records": 2000000,
+        "row_issue_records": 19944,
+        "duplicate_affected_records": 0,
+        "overlapping_records": 0,
+        "unique_affected_records": 19944,
+        "unaffected_records": 1980056,
+        "affected_percentage": 0.9972,
+        "unaffected_percentage": 99.0028
+    }
+}

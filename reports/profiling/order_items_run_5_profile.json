@@ -1,0 +1,505 @@
+{
+    "table_name": "order_items",
+    "run_id": 5,
+    "table_structure": [
+        {
+            "ordinal_position": 1,
+            "column_name": "item_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 2,
+            "column_name": "order_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 3,
+            "column_name": "product_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 4,
+            "column_name": "quantity",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 5,
+            "column_name": "unit_price",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 6,
+            "column_name": "subtotal",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 7,
+            "column_name": "discount_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 8,
+            "column_name": "tax_rate",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 9,
+            "column_name": "tax_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 10,
+            "column_name": "total_amount",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 11,
+            "column_name": "created_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 12,
+            "column_name": "updated_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 13,
+            "column_name": "staging_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 14,
+            "column_name": "batch_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 15,
+            "column_name": "source_file",
+            "data_type": "text",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 16,
+            "column_name": "source_row_number",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 17,
+            "column_name": "ingested_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "NO"
+        }
+    ],
+    "total_records": 5000000,
+    "missing_values": {
+        "item_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "order_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "product_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "quantity": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "unit_price": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "subtotal": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "discount_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "tax_rate": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "tax_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "total_amount": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "created_at": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "updated_at": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        }
+    },
+    "duplicates": {
+        "item_id": {
+            "column": "item_id",
+            "duplicate_groups": 1,
+            "affected_records": 10137,
+            "extra_duplicates": 10136
+        }
+    },
+    "normalized_duplicates": {
+        "item_id": {
+            "column": "item_id",
+            "duplicate_groups": 1,
+            "affected_records": 10137,
+            "extra_duplicates": 10136
+        }
+    },
+    "category_distributions": {
+        "tax_rate": [
+            {
+                "value": "18.00",
+                "record_count": 1838774
+            },
+            {
+                "value": "12.00",
+                "record_count": 1506290
+            },
+            {
+                "value": "5.00",
+                "record_count": 778968
+            },
+            {
+                "value": "28.00",
+                "record_count": 723432
+            },
+            {
+                "value": "0.00",
+                "record_count": 152536
+            }
+        ],
+        "quantity": [
+            {
+                "value": "1",
+                "record_count": 3244348
+            },
+            {
+                "value": "2",
+                "record_count": 997290
+            },
+            {
+                "value": "3",
+                "record_count": 498678
+            },
+            {
+                "value": "4",
+                "record_count": 199742
+            },
+            {
+                "value": "5",
+                "record_count": 49958
+            },
+            {
+                "value": "0",
+                "record_count": 9984
+            }
+        ]
+    },
+    "numeric_ranges": {
+        "item_id": {
+            "numeric_records": 5000000,
+            "minimum": 1,
+            "maximum": 5000000,
+            "average": "2494890.8633"
+        },
+        "order_id": {
+            "numeric_records": 5000000,
+            "minimum": 1,
+            "maximum": 999999999,
+            "average": "2996831.8821"
+        },
+        "product_id": {
+            "numeric_records": 5000000,
+            "minimum": 1,
+            "maximum": 999999999,
+            "average": "2040439.4862"
+        },
+        "quantity": {
+            "numeric_records": 5000000,
+            "minimum": 0,
+            "maximum": 5,
+            "average": "1.5567"
+        },
+        "unit_price": {
+            "numeric_records": 4990052,
+            "minimum": "17.35",
+            "maximum": "229997.00",
+            "average": "21682.5794"
+        },
+        "subtotal": {
+            "numeric_records": 5000000,
+            "minimum": "17.55",
+            "maximum": "1126509.00",
+            "average": "33834.9207"
+        },
+        "discount_amount": {
+            "numeric_records": 5000000,
+            "minimum": "0.00",
+            "maximum": "294808.32",
+            "average": "2299.2331"
+        },
+        "tax_rate": {
+            "numeric_records": 5000000,
+            "minimum": "0.00",
+            "maximum": "28.00",
+            "average": "15.0649"
+        },
+        "tax_amount": {
+            "numeric_records": 5000000,
+            "minimum": "0.00",
+            "maximum": "315422.52",
+            "average": "6705.3519"
+        },
+        "total_amount": {
+            "numeric_records": 5000000,
+            "minimum": "-1.00",
+            "maximum": "1441931.52",
+            "average": "38164.5789"
+        }
+    },
+    "advanced_profiling": {
+        "total_records": 5000000,
+        "rules": {
+            "missing_item_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_item_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_product_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_product_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_quantity": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_quantity": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_unit_price": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_unit_price": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_tax_rate": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_tax_rate": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_total_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_total_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_item_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_product_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_quantity": {
+                "affected_records": 9984,
+                "issue_percentage": 0.1997
+            },
+            "invalid_numeric_unit_price": {
+                "affected_records": 9948,
+                "issue_percentage": 0.199
+            },
+            "invalid_numeric_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_discount_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_tax_rate": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_tax_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_total_amount": {
+                "affected_records": 10070,
+                "issue_percentage": 0.2014
+            },
+            "invalid_timestamp_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_timestamp_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_subtotal_formula": {
+                "affected_records": 9984,
+                "issue_percentage": 0.1997
+            },
+            "discount_exceeds_subtotal": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_tax_formula": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_total_formula": {
+                "affected_records": 10070,
+                "issue_percentage": 0.2014
+            },
+            "updated_before_created": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            }
+        },
+        "total_issue_occurrences": 50056,
+        "unique_affected_records": 30002,
+        "unique_affected_percentage": 0.6
+    },
+    "consolidated_profiling": {
+        "total_records": 5000000,
+        "row_issue_records": 30002,
+        "duplicate_affected_records": 10137,
+        "overlapping_records": 0,
+        "unique_affected_records": 40139,
+        "unaffected_records": 4959861,
+        "affected_percentage": 0.8028,
+        "unaffected_percentage": 99.1972
+    }
+}

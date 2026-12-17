@@ -1,0 +1,890 @@
+{
+    "table_name": "customers",
+    "run_id": 5,
+    "table_structure": [
+        {
+            "ordinal_position": 1,
+            "column_name": "customer_id",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 2,
+            "column_name": "first_name",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 3,
+            "column_name": "last_name",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 4,
+            "column_name": "email",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 5,
+            "column_name": "phone",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 6,
+            "column_name": "gender",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 7,
+            "column_name": "date_of_birth",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 8,
+            "column_name": "city",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 9,
+            "column_name": "state",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 10,
+            "column_name": "country",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 11,
+            "column_name": "registration_date",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 12,
+            "column_name": "status",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 13,
+            "column_name": "updated_at",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 14,
+            "column_name": "staging_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 15,
+            "column_name": "batch_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 16,
+            "column_name": "source_file",
+            "data_type": "text",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 17,
+            "column_name": "source_row_number",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 18,
+            "column_name": "ingested_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "NO"
+        }
+    ],
+    "total_records": 500000,
+    "missing_values": {
+        "customer_id": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "first_name": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "last_name": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "email": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "phone": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "gender": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "date_of_birth": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "city": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "state": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "country": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "registration_date": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "status": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        },
+        "updated_at": {
+            "null_count": 0,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 0,
+            "missing_percentage": 0.0
+        }
+    },
+    "duplicates": {
+        "customer_id": {
+            "column": "customer_id",
+            "duplicate_groups": 1,
+            "affected_records": 1161,
+            "extra_duplicates": 1160
+        },
+        "email": {
+            "column": "email",
+            "duplicate_groups": 1,
+            "affected_records": 1197,
+            "extra_duplicates": 1196
+        },
+        "phone": {
+            "column": "phone",
+            "duplicate_groups": 1,
+            "affected_records": 1209,
+            "extra_duplicates": 1208
+        }
+    },
+    "category_distributions": {
+        "gender": [
+            {
+                "value": "Male",
+                "record_count": 245262
+            },
+            {
+                "value": "Female",
+                "record_count": 244670
+            },
+            {
+                "value": "Other",
+                "record_count": 10068
+            }
+        ],
+        "city": [
+            {
+                "value": "Delhi",
+                "record_count": 16875
+            },
+            {
+                "value": "New Delhi",
+                "record_count": 16674
+            },
+            {
+                "value": "Durgapur",
+                "record_count": 11243
+            },
+            {
+                "value": "Kolkata",
+                "record_count": 11219
+            },
+            {
+                "value": "Amritsar",
+                "record_count": 11207
+            },
+            {
+                "value": "Rourkela",
+                "record_count": 11159
+            },
+            {
+                "value": "Ludhiana",
+                "record_count": 11138
+            },
+            {
+                "value": "Thiruvananthapuram",
+                "record_count": 11138
+            },
+            {
+                "value": "Kozhikode",
+                "record_count": 11135
+            },
+            {
+                "value": "Kochi",
+                "record_count": 11133
+            },
+            {
+                "value": "Karimnagar",
+                "record_count": 11119
+            },
+            {
+                "value": "Gaya",
+                "record_count": 11117
+            },
+            {
+                "value": "Muzaffarpur",
+                "record_count": 11114
+            },
+            {
+                "value": "Jalandhar",
+                "record_count": 11105
+            },
+            {
+                "value": "Patna",
+                "record_count": 11088
+            },
+            {
+                "value": "Warangal",
+                "record_count": 11077
+            },
+            {
+                "value": "Panipat",
+                "record_count": 11074
+            },
+            {
+                "value": "Faridabad",
+                "record_count": 11071
+            },
+            {
+                "value": "Bhubaneswar",
+                "record_count": 11051
+            },
+            {
+                "value": "Siliguri",
+                "record_count": 11043
+            },
+            {
+                "value": "Cuttack",
+                "record_count": 11013
+            },
+            {
+                "value": "Gurugram",
+                "record_count": 11003
+            },
+            {
+                "value": "Hyderabad",
+                "record_count": 10993
+            },
+            {
+                "value": "Bengaluru",
+                "record_count": 8536
+            },
+            {
+                "value": "Gwalior",
+                "record_count": 8505
+            },
+            {
+                "value": "Indore",
+                "record_count": 8447
+            },
+            {
+                "value": "Jabalpur",
+                "record_count": 8421
+            },
+            {
+                "value": "Mangaluru",
+                "record_count": 8420
+            },
+            {
+                "value": "Chennai",
+                "record_count": 8383
+            },
+            {
+                "value": "Bhopal",
+                "record_count": 8367
+            }
+        ],
+        "state": [
+            {
+                "value": "Madhya Pradesh",
+                "record_count": 33740
+            },
+            {
+                "value": "Delhi",
+                "record_count": 33549
+            },
+            {
+                "value": "West Bengal",
+                "record_count": 33505
+            },
+            {
+                "value": "Punjab",
+                "record_count": 33450
+            },
+            {
+                "value": "Karnataka",
+                "record_count": 33408
+            },
+            {
+                "value": "Kerala",
+                "record_count": 33406
+            },
+            {
+                "value": "Maharashtra",
+                "record_count": 33375
+            },
+            {
+                "value": "Bihar",
+                "record_count": 33319
+            },
+            {
+                "value": "Tamil Nadu",
+                "record_count": 33291
+            },
+            {
+                "value": "Gujarat",
+                "record_count": 33236
+            },
+            {
+                "value": "Odisha",
+                "record_count": 33223
+            },
+            {
+                "value": "Telangana",
+                "record_count": 33189
+            },
+            {
+                "value": "Haryana",
+                "record_count": 33148
+            },
+            {
+                "value": "Rajasthan",
+                "record_count": 33126
+            },
+            {
+                "value": "Uttar Pradesh",
+                "record_count": 33035
+            }
+        ],
+        "country": [
+            {
+                "value": "India",
+                "record_count": 500000
+            }
+        ],
+        "status": [
+            {
+                "value": "Active",
+                "record_count": 424235
+            },
+            {
+                "value": "Inactive",
+                "record_count": 59572
+            },
+            {
+                "value": "Suspended",
+                "record_count": 15009
+            },
+            {
+                "value": "unknown",
+                "record_count": 1184
+            }
+        ]
+    },
+    "advanced_profiling": {
+        "total_records": 500000,
+        "rules": {
+            "invalid_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "non_positive_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "placeholder_first_name": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "placeholder_last_name": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_email_format": {
+                "affected_records": 1197,
+                "issue_percentage": 0.2394
+            },
+            "invalid_phone_format": {
+                "affected_records": 1209,
+                "issue_percentage": 0.2418
+            },
+            "invalid_gender": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_country": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_status": {
+                "affected_records": 1184,
+                "issue_percentage": 0.2368
+            },
+            "invalid_date_of_birth": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_registration_date": {
+                "affected_records": 1236,
+                "issue_percentage": 0.2472
+            },
+            "invalid_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "future_date_of_birth": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "future_registration_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "unusual_customer_age": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "birth_registration_conflict": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "updated_registration_conflict": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_customer_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_first_name": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_last_name": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_email": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_phone": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_gender": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_date_of_birth": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_city": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_state": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_country": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_registration_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            }
+        },
+        "total_issue_occurrences": 4826,
+        "unique_affected_records": 4826,
+        "unique_affected_percentage": 0.9652
+    },
+    "normalized_duplicates": {
+        "customer_id": {
+            "column": "customer_id",
+            "duplicate_groups": 1,
+            "affected_records": 1161,
+            "extra_duplicates": 1160
+        },
+        "email": {
+            "column": "email",
+            "duplicate_groups": 1,
+            "affected_records": 1197,
+            "extra_duplicates": 1196
+        },
+        "phone": {
+            "column": "phone",
+            "duplicate_groups": 1,
+            "affected_records": 1209,
+            "extra_duplicates": 1208
+        }
+    },
+    "geographical_profiling": {
+        "city_state_distribution": [
+            {
+                "city": "Agra",
+                "state": "Uttar Pradesh",
+                "record_count": 6678
+            },
+            {
+                "city": "Ahmedabad",
+                "state": "Gujarat",
+                "record_count": 6520
+            },
+            {
+                "city": "Ajmer",
+                "state": "Rajasthan",
+                "record_count": 6716
+            },
+            {
+                "city": "Amritsar",
+                "state": "Punjab",
+                "record_count": 11207
+            },
+            {
+                "city": "Bengaluru",
+                "state": "Karnataka",
+                "record_count": 8536
+            },
+            {
+                "city": "Bhopal",
+                "state": "Madhya Pradesh",
+                "record_count": 8367
+            },
+            {
+                "city": "Bhubaneswar",
+                "state": "Odisha",
+                "record_count": 11051
+            },
+            {
+                "city": "Chennai",
+                "state": "Tamil Nadu",
+                "record_count": 8383
+            },
+            {
+                "city": "Coimbatore",
+                "state": "Tamil Nadu",
+                "record_count": 8299
+            },
+            {
+                "city": "Cuttack",
+                "state": "Odisha",
+                "record_count": 11013
+            },
+            {
+                "city": "Delhi",
+                "state": "Delhi",
+                "record_count": 16875
+            },
+            {
+                "city": "Durgapur",
+                "state": "West Bengal",
+                "record_count": 11243
+            },
+            {
+                "city": "Faridabad",
+                "state": "Haryana",
+                "record_count": 11071
+            },
+            {
+                "city": "Gandhinagar",
+                "state": "Gujarat",
+                "record_count": 6739
+            },
+            {
+                "city": "Gaya",
+                "state": "Bihar",
+                "record_count": 11117
+            },
+            {
+                "city": "Gurugram",
+                "state": "Haryana",
+                "record_count": 11003
+            },
+            {
+                "city": "Gwalior",
+                "state": "Madhya Pradesh",
+                "record_count": 8505
+            },
+            {
+                "city": "Hubballi",
+                "state": "Karnataka",
+                "record_count": 8179
+            },
+            {
+                "city": "Hyderabad",
+                "state": "Telangana",
+                "record_count": 10993
+            },
+            {
+                "city": "Indore",
+                "state": "Madhya Pradesh",
+                "record_count": 8447
+            },
+            {
+                "city": "Jabalpur",
+                "state": "Madhya Pradesh",
+                "record_count": 8421
+            },
+            {
+                "city": "Jaipur",
+                "state": "Rajasthan",
+                "record_count": 6611
+            },
+            {
+                "city": "Jalandhar",
+                "state": "Punjab",
+                "record_count": 11105
+            },
+            {
+                "city": "Jodhpur",
+                "state": "Rajasthan",
+                "record_count": 6539
+            },
+            {
+                "city": "Kanpur",
+                "state": "Uttar Pradesh",
+                "record_count": 6569
+            },
+            {
+                "city": "Karimnagar",
+                "state": "Telangana",
+                "record_count": 11119
+            },
+            {
+                "city": "Kochi",
+                "state": "Kerala",
+                "record_count": 11133
+            },
+            {
+                "city": "Kolkata",
+                "state": "West Bengal",
+                "record_count": 11219
+            },
+            {
+                "city": "Kota",
+                "state": "Rajasthan",
+                "record_count": 6573
+            },
+            {
+                "city": "Kozhikode",
+                "state": "Kerala",
+                "record_count": 11135
+            },
+            {
+                "city": "Lucknow",
+                "state": "Uttar Pradesh",
+                "record_count": 6610
+            },
+            {
+                "city": "Ludhiana",
+                "state": "Punjab",
+                "record_count": 11138
+            },
+            {
+                "city": "Madurai",
+                "state": "Tamil Nadu",
+                "record_count": 8268
+            },
+            {
+                "city": "Mangaluru",
+                "state": "Karnataka",
+                "record_count": 8420
+            },
+            {
+                "city": "Mumbai",
+                "state": "Maharashtra",
+                "record_count": 6692
+            },
+            {
+                "city": "Muzaffarpur",
+                "state": "Bihar",
+                "record_count": 11114
+            },
+            {
+                "city": "Mysuru",
+                "state": "Karnataka",
+                "record_count": 8273
+            },
+            {
+                "city": "Nagpur",
+                "state": "Maharashtra",
+                "record_count": 6572
+            },
+            {
+                "city": "Nashik",
+                "state": "Maharashtra",
+                "record_count": 6748
+            },
+            {
+                "city": "New Delhi",
+                "state": "Delhi",
+                "record_count": 16674
+            },
+            {
+                "city": "Noida",
+                "state": "Uttar Pradesh",
+                "record_count": 6610
+            },
+            {
+                "city": "Panipat",
+                "state": "Haryana",
+                "record_count": 11074
+            },
+            {
+                "city": "Patna",
+                "state": "Bihar",
+                "record_count": 11088
+            },
+            {
+                "city": "Pune",
+                "state": "Maharashtra",
+                "record_count": 6670
+            },
+            {
+                "city": "Rajkot",
+                "state": "Gujarat",
+                "record_count": 6760
+            },
+            {
+                "city": "Rourkela",
+                "state": "Odisha",
+                "record_count": 11159
+            },
+            {
+                "city": "Salem",
+                "state": "Tamil Nadu",
+                "record_count": 8341
+            },
+            {
+                "city": "Siliguri",
+                "state": "West Bengal",
+                "record_count": 11043
+            },
+            {
+                "city": "Surat",
+                "state": "Gujarat",
+                "record_count": 6633
+            },
+            {
+                "city": "Thane",
+                "state": "Maharashtra",
+                "record_count": 6693
+            },
+            {
+                "city": "Thiruvananthapuram",
+                "state": "Kerala",
+                "record_count": 11138
+            },
+            {
+                "city": "Udaipur",
+                "state": "Rajasthan",
+                "record_count": 6687
+            },
+            {
+                "city": "Vadodara",
+                "state": "Gujarat",
+                "record_count": 6584
+            },
+            {
+                "city": "Varanasi",
+                "state": "Uttar Pradesh",
+                "record_count": 6568
+            },
+            {
+                "city": "Warangal",
+                "state": "Telangana",
+                "record_count": 11077
+            }
+        ],
+        "city_state_conflicts": []
+    },
+    "consolidated_profiling": {
+        "total_records": 500000,
+        "row_issue_records": 4826,
+        "duplicate_affected_records": 3567,
+        "overlapping_records": 2406,
+        "unique_affected_records": 5987,
+        "unaffected_records": 494013,
+        "affected_percentage": 1.1974,
+        "unaffected_percentage": 98.8026
+    }
+}

@@ -1,0 +1,61 @@
+{
+    "run_id": 5,
+    "datasets": {
+        "customers": {
+            "total_records": 500000,
+            "affected_records": 5987,
+            "unaffected_records": 494013,
+            "affected_percentage": 1.1974,
+            "execution_time_seconds": null,
+            "records_per_second": null,
+            "reused_existing_report": true,
+            "report_path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\profiling\\customers_run_5_profile.json"
+        },
+        "products": {
+            "total_records": 100000,
+            "affected_records": 3173,
+            "unaffected_records": 96827,
+            "affected_percentage": 3.173,
+            "execution_time_seconds": null,
+            "records_per_second": null,
+            "reused_existing_report": true,
+            "report_path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\profiling\\products_run_5_profile.json"
+        },
+        "orders": {
+            "total_records": 2000000,
+            "affected_records": 19944,
+            "unaffected_records": 1980056,
+            "affected_percentage": 0.9972,
+            "execution_time_seconds": 243.6,
+            "records_per_second": 8210.18,
+            "reused_existing_report": false,
+            "report_path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\profiling\\orders_run_5_profile.json"
+        },
+        "order_items": {
+            "total_records": 5000000,
+            "affected_records": 40139,
+            "unaffected_records": 4959861,
+            "affected_percentage": 0.8028,
+            "execution_time_seconds": 471.25,
+            "records_per_second": 10610.02,
+            "reused_existing_report": false,
+            "report_path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\profiling\\order_items_run_5_profile.json"
+        },
+        "payments": {
+            "total_records": 2400000,
+            "affected_records": 24615,
+            "unaffected_records": 2375385,
+            "affected_percentage": 1.0256,
+            "execution_time_seconds": 338.73,
+            "records_per_second": 7085.39,
+            "reused_existing_report": false,
+            "report_path": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\reports\\profiling\\payments_run_5_profile.json"
+        }
+    },
+    "total_records": 10000000,
+    "total_affected_records": 93858,
+    "total_unaffected_records": 9906142,
+    "affected_percentage": 0.9386,
+    "unaffected_percentage": 99.0614,
+    "manager_execution_time_seconds": 1053.59
+}

@@ -1,0 +1,65 @@
+{
+    "run_id": 5,
+    "datasets": {
+        "customers": {
+            "completed_batches": 50,
+            "records_processed": 500000,
+            "candidate_records": 497580,
+            "rejected_records": 2420,
+            "routine_conversions": 1990320,
+            "substantive_changes": 2406,
+            "skipped_changes": 10864,
+            "execution_time_seconds": 104.4873
+        },
+        "order_items": {
+            "completed_batches": 500,
+            "records_processed": 5000000,
+            "candidate_records": 4980068,
+            "rejected_records": 19932,
+            "routine_conversions": 59750746,
+            "substantive_changes": 10070,
+            "skipped_changes": 239184,
+            "execution_time_seconds": 1011.4238
+        },
+        "orders": {
+            "completed_batches": 200,
+            "records_processed": 2000000,
+            "candidate_records": 1984007,
+            "rejected_records": 15993,
+            "routine_conversions": 21105862,
+            "substantive_changes": 3951,
+            "skipped_changes": 182186,
+            "execution_time_seconds": 2559.7906
+        },
+        "payments": {
+            "completed_batches": 240,
+            "records_processed": 2400000,
+            "candidate_records": 2379379,
+            "rejected_records": 20621,
+            "routine_conversions": 9422041,
+            "substantive_changes": 0,
+            "skipped_changes": 73626,
+            "execution_time_seconds": 451.0801
+        },
+        "products": {
+            "completed_batches": 100,
+            "records_processed": 100000,
+            "candidate_records": 98957,
+            "rejected_records": 1043,
+            "routine_conversions": 569061,
+            "substantive_changes": 0,
+            "skipped_changes": 6648,
+            "execution_time_seconds": 33.8599
+        }
+    },
+    "totals": {
+        "completed_batches": 1090,
+        "records_processed": 10000000,
+        "candidate_records": 9939991,
+        "rejected_records": 60009,
+        "routine_conversions": 92838030,
+        "substantive_changes": 16427,
+        "skipped_changes": 512508
+    },
+    "cleaning_complete": true
+}

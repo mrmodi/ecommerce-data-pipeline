@@ -1,0 +1,709 @@
+{
+    "table_name": "payments",
+    "run_id": 5,
+    "table_structure": [
+        {
+            "ordinal_position": 1,
+            "column_name": "raw_payload",
+            "data_type": "text",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 2,
+            "column_name": "parsed_payload",
+            "data_type": "jsonb",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 3,
+            "column_name": "is_valid_json",
+            "data_type": "boolean",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 4,
+            "column_name": "parse_error",
+            "data_type": "text",
+            "is_nullable": "YES"
+        },
+        {
+            "ordinal_position": 5,
+            "column_name": "staging_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 6,
+            "column_name": "batch_id",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 7,
+            "column_name": "source_file",
+            "data_type": "text",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 8,
+            "column_name": "source_row_number",
+            "data_type": "bigint",
+            "is_nullable": "NO"
+        },
+        {
+            "ordinal_position": 9,
+            "column_name": "ingested_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "NO"
+        }
+    ],
+    "total_records": 2400000,
+    "missing_values": {
+        "payment_id": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "order_id": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "transaction_id": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "payment_amount": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "currency": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "payment_method": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "payment_status": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "transaction_type": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "payment_gateway": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "payment_date": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "failure_reason": {
+            "null_count": 2180381,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 2180381,
+            "missing_percentage": 90.8492
+        },
+        "original_payment_id": {
+            "null_count": 2220298,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 2220298,
+            "missing_percentage": 92.5124
+        },
+        "created_at": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        },
+        "updated_at": {
+            "null_count": 4152,
+            "empty_count": 0,
+            "whitespace_count": 0,
+            "total_missing": 4152,
+            "missing_percentage": 0.173
+        }
+    },
+    "duplicates": {
+        "payment_id": {
+            "column": "payment_id",
+            "duplicate_groups": 0,
+            "affected_records": 0,
+            "extra_duplicates": 0
+        },
+        "transaction_id": {
+            "column": "transaction_id",
+            "duplicate_groups": 1,
+            "affected_records": 3994,
+            "extra_duplicates": 3993
+        }
+    },
+    "normalized_duplicates": {
+        "payment_id": {
+            "column": "payment_id",
+            "duplicate_groups": 0,
+            "affected_records": 0,
+            "extra_duplicates": 0
+        },
+        "transaction_id": {
+            "column": "transaction_id",
+            "duplicate_groups": 1,
+            "affected_records": 3994,
+            "extra_duplicates": 3993
+        }
+    },
+    "category_distributions": {
+        "payment_method": [
+            {
+                "value": "Wallet",
+                "record_count": 434996
+            },
+            {
+                "value": "Debit Card",
+                "record_count": 434785
+            },
+            {
+                "value": "UPI",
+                "record_count": 434687
+            },
+            {
+                "value": "Credit Card",
+                "record_count": 434605
+            },
+            {
+                "value": "Net Banking",
+                "record_count": 434309
+            },
+            {
+                "value": "COD",
+                "record_count": 222466
+            },
+            {
+                "value": null,
+                "record_count": 4152
+            }
+        ],
+        "payment_status": [
+            {
+                "value": "Success",
+                "record_count": 2023139
+            },
+            {
+                "value": "Failed",
+                "record_count": 219228
+            },
+            {
+                "value": "Cancelled",
+                "record_count": 79747
+            },
+            {
+                "value": "Pending",
+                "record_count": 69632
+            },
+            {
+                "value": null,
+                "record_count": 4152
+            },
+            {
+                "value": "Unknown",
+                "record_count": 4102
+            }
+        ],
+        "transaction_type": [
+            {
+                "value": "Payment",
+                "record_count": 2216146
+            },
+            {
+                "value": "Refund",
+                "record_count": 179702
+            },
+            {
+                "value": null,
+                "record_count": 4152
+            }
+        ],
+        "payment_gateway": [
+            {
+                "value": "Razorpay",
+                "record_count": 543990
+            },
+            {
+                "value": "Cashfree",
+                "record_count": 543732
+            },
+            {
+                "value": "Stripe",
+                "record_count": 542918
+            },
+            {
+                "value": "PayU",
+                "record_count": 542742
+            },
+            {
+                "value": "Internal",
+                "record_count": 222466
+            },
+            {
+                "value": null,
+                "record_count": 4152
+            }
+        ],
+        "currency": [
+            {
+                "value": "INR",
+                "record_count": 2391661
+            },
+            {
+                "value": "USD",
+                "record_count": 4187
+            },
+            {
+                "value": null,
+                "record_count": 4152
+            }
+        ]
+    },
+    "numeric_ranges": {
+        "payment_id": {
+            "numeric_records": 2395848,
+            "minimum": 1,
+            "maximum": 2400000,
+            "average": "1199971.5433"
+        },
+        "order_id": {
+            "numeric_records": 2395848,
+            "minimum": 1,
+            "maximum": 999999999,
+            "average": "2591496.9384"
+        },
+        "payment_amount": {
+            "numeric_records": 2395848,
+            "minimum": "-1.00",
+            "maximum": "2098385.96",
+            "average": "95449.3514"
+        },
+        "original_payment_id": {
+            "numeric_records": 179702,
+            "minimum": 3,
+            "maximum": 2399952,
+            "average": "1064548.3825"
+        }
+    },
+    "advanced_profiling": {
+        "total_records": 2400000,
+        "rules": {
+            "missing_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_transaction_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_transaction_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_payment_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_payment_method": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_method": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_payment_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_transaction_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_transaction_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_payment_gateway": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_gateway": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_payment_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_payment_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_failure_reason": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_original_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "missing_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "whitespace_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_numeric_payment_amount": {
+                "affected_records": 4088,
+                "issue_percentage": 0.1703
+            },
+            "invalid_numeric_original_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_timestamp_payment_date": {
+                "affected_records": 4092,
+                "issue_percentage": 0.1705
+            },
+            "invalid_timestamp_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_timestamp_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_transaction_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_payment_method": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_payment_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_transaction_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_payment_gateway": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_length_failure_reason": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_category_currency": {
+                "affected_records": 4187,
+                "issue_percentage": 0.1745
+            },
+            "invalid_category_payment_method": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_category_payment_status": {
+                "affected_records": 4102,
+                "issue_percentage": 0.1709
+            },
+            "invalid_category_transaction_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_category_payment_gateway": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "failed_without_reason": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "non_failed_with_reason": {
+                "affected_records": 391,
+                "issue_percentage": 0.0163
+            },
+            "payment_with_original_reference": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "refund_without_original_reference": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "self_referencing_payment": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "updated_before_created": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_order_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_transaction_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_amount": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_currency": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_method": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_status": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_transaction_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_gateway": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_payment_date": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_failure_reason": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_original_payment_id": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_created_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "invalid_json_type_updated_at": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            },
+            "malformed_json": {
+                "affected_records": 4152,
+                "issue_percentage": 0.173
+            },
+            "invalid_payload_type": {
+                "affected_records": 0,
+                "issue_percentage": 0.0
+            }
+        },
+        "total_issue_occurrences": 21012,
+        "unique_affected_records": 20621,
+        "unique_affected_percentage": 0.8592
+    },
+    "consolidated_profiling": {
+        "total_records": 2400000,
+        "row_issue_records": 20621,
+        "duplicate_affected_records": 3994,
+        "overlapping_records": 0,
+        "unique_affected_records": 24615,
+        "unaffected_records": 2375385,
+        "affected_percentage": 1.0256,
+        "unaffected_percentage": 98.9744
+    },
+    "json_structure": {
+        "payload_types": [
+            {
+                "is_valid_json": true,
+                "payload_type": "object",
+                "record_count": 2395848
+            },
+            {
+                "is_valid_json": false,
+                "payload_type": null,
+                "record_count": 4152
+            }
+        ],
+        "field_types": [
+            {
+                "field_name": "created_at",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "currency",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "failure_reason",
+                "json_type": "null",
+                "record_count": 2176229
+            },
+            {
+                "field_name": "failure_reason",
+                "json_type": "string",
+                "record_count": 219619
+            },
+            {
+                "field_name": "order_id",
+                "json_type": "number",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "original_payment_id",
+                "json_type": "null",
+                "record_count": 2216146
+            },
+            {
+                "field_name": "original_payment_id",
+                "json_type": "number",
+                "record_count": 179702
+            },
+            {
+                "field_name": "payment_amount",
+                "json_type": "number",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "payment_date",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "payment_gateway",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "payment_id",
+                "json_type": "number",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "payment_method",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "payment_status",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "transaction_id",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "transaction_type",
+                "json_type": "string",
+                "record_count": 2395848
+            },
+            {
+                "field_name": "updated_at",
+                "json_type": "string",
+                "record_count": 2395848
+            }
+        ]
+    }
+}

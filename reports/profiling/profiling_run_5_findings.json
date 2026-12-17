@@ -1,0 +1,2642 @@
+{
+    "run_id": 5,
+    "datasets": {
+        "customers": {
+            "total_records": 500000,
+            "detected_rules": {
+                "invalid_email_format": {
+                    "affected_records": 1197,
+                    "issue_percentage": 0.2394
+                },
+                "invalid_phone_format": {
+                    "affected_records": 1209,
+                    "issue_percentage": 0.2418
+                },
+                "invalid_status": {
+                    "affected_records": 1184,
+                    "issue_percentage": 0.2368
+                },
+                "invalid_registration_date": {
+                    "affected_records": 1236,
+                    "issue_percentage": 0.2472
+                }
+            },
+            "missing_values": {
+                "customer_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "first_name": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "last_name": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "email": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "phone": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "gender": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "date_of_birth": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "city": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "state": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "country": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "registration_date": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "status": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "updated_at": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                }
+            },
+            "duplicates": {
+                "customer_id": {
+                    "column": "customer_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 1161,
+                    "extra_duplicates": 1160
+                },
+                "email": {
+                    "column": "email",
+                    "duplicate_groups": 1,
+                    "affected_records": 1197,
+                    "extra_duplicates": 1196
+                },
+                "phone": {
+                    "column": "phone",
+                    "duplicate_groups": 1,
+                    "affected_records": 1209,
+                    "extra_duplicates": 1208
+                }
+            },
+            "normalized_duplicates": {
+                "customer_id": {
+                    "column": "customer_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 1161,
+                    "extra_duplicates": 1160
+                },
+                "email": {
+                    "column": "email",
+                    "duplicate_groups": 1,
+                    "affected_records": 1197,
+                    "extra_duplicates": 1196
+                },
+                "phone": {
+                    "column": "phone",
+                    "duplicate_groups": 1,
+                    "affected_records": 1209,
+                    "extra_duplicates": 1208
+                }
+            },
+            "numeric_ranges": {},
+            "category_distributions": {
+                "gender": [
+                    {
+                        "value": "Male",
+                        "record_count": 245262
+                    },
+                    {
+                        "value": "Female",
+                        "record_count": 244670
+                    },
+                    {
+                        "value": "Other",
+                        "record_count": 10068
+                    }
+                ],
+                "city": [
+                    {
+                        "value": "Delhi",
+                        "record_count": 16875
+                    },
+                    {
+                        "value": "New Delhi",
+                        "record_count": 16674
+                    },
+                    {
+                        "value": "Durgapur",
+                        "record_count": 11243
+                    },
+                    {
+                        "value": "Kolkata",
+                        "record_count": 11219
+                    },
+                    {
+                        "value": "Amritsar",
+                        "record_count": 11207
+                    },
+                    {
+                        "value": "Rourkela",
+                        "record_count": 11159
+                    },
+                    {
+                        "value": "Ludhiana",
+                        "record_count": 11138
+                    },
+                    {
+                        "value": "Thiruvananthapuram",
+                        "record_count": 11138
+                    },
+                    {
+                        "value": "Kozhikode",
+                        "record_count": 11135
+                    },
+                    {
+                        "value": "Kochi",
+                        "record_count": 11133
+                    },
+                    {
+                        "value": "Karimnagar",
+                        "record_count": 11119
+                    },
+                    {
+                        "value": "Gaya",
+                        "record_count": 11117
+                    },
+                    {
+                        "value": "Muzaffarpur",
+                        "record_count": 11114
+                    },
+                    {
+                        "value": "Jalandhar",
+                        "record_count": 11105
+                    },
+                    {
+                        "value": "Patna",
+                        "record_count": 11088
+                    },
+                    {
+                        "value": "Warangal",
+                        "record_count": 11077
+                    },
+                    {
+                        "value": "Panipat",
+                        "record_count": 11074
+                    },
+                    {
+                        "value": "Faridabad",
+                        "record_count": 11071
+                    },
+                    {
+                        "value": "Bhubaneswar",
+                        "record_count": 11051
+                    },
+                    {
+                        "value": "Siliguri",
+                        "record_count": 11043
+                    },
+                    {
+                        "value": "Cuttack",
+                        "record_count": 11013
+                    },
+                    {
+                        "value": "Gurugram",
+                        "record_count": 11003
+                    },
+                    {
+                        "value": "Hyderabad",
+                        "record_count": 10993
+                    },
+                    {
+                        "value": "Bengaluru",
+                        "record_count": 8536
+                    },
+                    {
+                        "value": "Gwalior",
+                        "record_count": 8505
+                    },
+                    {
+                        "value": "Indore",
+                        "record_count": 8447
+                    },
+                    {
+                        "value": "Jabalpur",
+                        "record_count": 8421
+                    },
+                    {
+                        "value": "Mangaluru",
+                        "record_count": 8420
+                    },
+                    {
+                        "value": "Chennai",
+                        "record_count": 8383
+                    },
+                    {
+                        "value": "Bhopal",
+                        "record_count": 8367
+                    }
+                ],
+                "state": [
+                    {
+                        "value": "Madhya Pradesh",
+                        "record_count": 33740
+                    },
+                    {
+                        "value": "Delhi",
+                        "record_count": 33549
+                    },
+                    {
+                        "value": "West Bengal",
+                        "record_count": 33505
+                    },
+                    {
+                        "value": "Punjab",
+                        "record_count": 33450
+                    },
+                    {
+                        "value": "Karnataka",
+                        "record_count": 33408
+                    },
+                    {
+                        "value": "Kerala",
+                        "record_count": 33406
+                    },
+                    {
+                        "value": "Maharashtra",
+                        "record_count": 33375
+                    },
+                    {
+                        "value": "Bihar",
+                        "record_count": 33319
+                    },
+                    {
+                        "value": "Tamil Nadu",
+                        "record_count": 33291
+                    },
+                    {
+                        "value": "Gujarat",
+                        "record_count": 33236
+                    },
+                    {
+                        "value": "Odisha",
+                        "record_count": 33223
+                    },
+                    {
+                        "value": "Telangana",
+                        "record_count": 33189
+                    },
+                    {
+                        "value": "Haryana",
+                        "record_count": 33148
+                    },
+                    {
+                        "value": "Rajasthan",
+                        "record_count": 33126
+                    },
+                    {
+                        "value": "Uttar Pradesh",
+                        "record_count": 33035
+                    }
+                ],
+                "country": [
+                    {
+                        "value": "India",
+                        "record_count": 500000
+                    }
+                ],
+                "status": [
+                    {
+                        "value": "Active",
+                        "record_count": 424235
+                    },
+                    {
+                        "value": "Inactive",
+                        "record_count": 59572
+                    },
+                    {
+                        "value": "Suspended",
+                        "record_count": 15009
+                    },
+                    {
+                        "value": "unknown",
+                        "record_count": 1184
+                    }
+                ]
+            },
+            "json_structure": {},
+            "consolidated_profiling": {
+                "total_records": 500000,
+                "row_issue_records": 4826,
+                "duplicate_affected_records": 3567,
+                "overlapping_records": 2406,
+                "unique_affected_records": 5987,
+                "unaffected_records": 494013,
+                "affected_percentage": 1.1974,
+                "unaffected_percentage": 98.8026
+            }
+        },
+        "products": {
+            "total_records": 100000,
+            "detected_rules": {
+                "missing_sku": {
+                    "affected_records": 208,
+                    "issue_percentage": 0.208
+                },
+                "invalid_type_selling_price": {
+                    "affected_records": 211,
+                    "issue_percentage": 0.211
+                },
+                "invalid_numeric_selling_price": {
+                    "affected_records": 408,
+                    "issue_percentage": 0.408
+                },
+                "invalid_numeric_stock_quantity": {
+                    "affected_records": 209,
+                    "issue_percentage": 0.209
+                },
+                "invalid_numeric_tax_rate": {
+                    "affected_records": 218,
+                    "issue_percentage": 0.218
+                },
+                "selling_price_below_cost": {
+                    "affected_records": 2138,
+                    "issue_percentage": 2.138
+                }
+            },
+            "missing_values": [
+                {
+                    "field_name": "brand",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 5085,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "category",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "cost_price",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "created_at",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "currency",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "description",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 3053,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "is_active",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "product_id",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "product_name",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "rating",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 10010,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "reorder_level",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "selling_price",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "sku",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 208,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "stock_quantity",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "subcategory",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "tax_rate",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "updated_at",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 0,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                },
+                {
+                    "field_name": "weight_kg",
+                    "total_objects": 100000,
+                    "missing_keys": 0,
+                    "json_nulls": 2043,
+                    "empty_strings": 0,
+                    "whitespace_only": 0
+                }
+            ],
+            "duplicates": {
+                "product_id": {
+                    "column": "product_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 205,
+                    "extra_duplicates": 204
+                },
+                "sku": {
+                    "column": "sku",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                }
+            },
+            "normalized_duplicates": {
+                "product_id": {
+                    "column": "product_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 205,
+                    "extra_duplicates": 204
+                },
+                "sku": {
+                    "column": "sku",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                }
+            },
+            "numeric_ranges": {
+                "product_id": {
+                    "numeric_records": 100000,
+                    "minimum": "1",
+                    "maximum": "100000",
+                    "average": "49901.5474"
+                },
+                "cost_price": {
+                    "numeric_records": 100000,
+                    "minimum": "9.4",
+                    "maximum": "219510.74",
+                    "average": "16480.3005"
+                },
+                "selling_price": {
+                    "numeric_records": 99789,
+                    "minimum": "-10",
+                    "maximum": "199997.39",
+                    "average": "21951.6011"
+                },
+                "stock_quantity": {
+                    "numeric_records": 100000,
+                    "minimum": "-5",
+                    "maximum": "5000",
+                    "average": "1779.0931"
+                },
+                "reorder_level": {
+                    "numeric_records": 100000,
+                    "minimum": "5",
+                    "maximum": "100",
+                    "average": "52.3842"
+                },
+                "tax_rate": {
+                    "numeric_records": 100000,
+                    "minimum": "0.0",
+                    "maximum": "150",
+                    "average": "15.3801"
+                },
+                "weight_kg": {
+                    "numeric_records": 97957,
+                    "minimum": "0.01",
+                    "maximum": "199.966",
+                    "average": "8.7313"
+                },
+                "rating": {
+                    "numeric_records": 89990,
+                    "minimum": "1.0",
+                    "maximum": "5.0",
+                    "average": "4.0752"
+                }
+            },
+            "category_distributions": {
+                "category": [
+                    {
+                        "value": "Electronics",
+                        "record_count": 20099
+                    },
+                    {
+                        "value": "Clothing",
+                        "record_count": 18024
+                    },
+                    {
+                        "value": "Home & Kitchen",
+                        "record_count": 12158
+                    },
+                    {
+                        "value": "Footwear",
+                        "record_count": 9847
+                    },
+                    {
+                        "value": "Beauty & Personal Care",
+                        "record_count": 8138
+                    },
+                    {
+                        "value": "Sports & Fitness",
+                        "record_count": 6889
+                    },
+                    {
+                        "value": "Home Appliances",
+                        "record_count": 5755
+                    },
+                    {
+                        "value": "Books & Stationery",
+                        "record_count": 5103
+                    },
+                    {
+                        "value": "Grocery",
+                        "record_count": 4021
+                    },
+                    {
+                        "value": "Furniture",
+                        "record_count": 3997
+                    },
+                    {
+                        "value": "Automotive",
+                        "record_count": 2987
+                    },
+                    {
+                        "value": "Toys & Games",
+                        "record_count": 2982
+                    }
+                ],
+                "subcategory": [
+                    {
+                        "value": "Headphones",
+                        "record_count": 4069
+                    },
+                    {
+                        "value": "Smartphones",
+                        "record_count": 4042
+                    },
+                    {
+                        "value": "Laptops",
+                        "record_count": 4027
+                    },
+                    {
+                        "value": "Tablets",
+                        "record_count": 4016
+                    },
+                    {
+                        "value": "Televisions",
+                        "record_count": 3945
+                    },
+                    {
+                        "value": "Jackets",
+                        "record_count": 3656
+                    },
+                    {
+                        "value": "Dresses",
+                        "record_count": 3650
+                    },
+                    {
+                        "value": "T-Shirts",
+                        "record_count": 3605
+                    },
+                    {
+                        "value": "Shirts",
+                        "record_count": 3579
+                    },
+                    {
+                        "value": "Jeans",
+                        "record_count": 3534
+                    },
+                    {
+                        "value": "Storage",
+                        "record_count": 3109
+                    },
+                    {
+                        "value": "Kitchen Tools",
+                        "record_count": 3046
+                    },
+                    {
+                        "value": "Cookware",
+                        "record_count": 3009
+                    },
+                    {
+                        "value": "Dinnerware",
+                        "record_count": 2994
+                    },
+                    {
+                        "value": "Running Shoes",
+                        "record_count": 2523
+                    },
+                    {
+                        "value": "Sandals",
+                        "record_count": 2471
+                    },
+                    {
+                        "value": "Formal Shoes",
+                        "record_count": 2434
+                    },
+                    {
+                        "value": "Casual Shoes",
+                        "record_count": 2419
+                    },
+                    {
+                        "value": "Cosmetics",
+                        "record_count": 2071
+                    },
+                    {
+                        "value": "Fragrances",
+                        "record_count": 2068
+                    },
+                    {
+                        "value": "Haircare",
+                        "record_count": 2039
+                    },
+                    {
+                        "value": "Skincare",
+                        "record_count": 1960
+                    },
+                    {
+                        "value": "Fitness Equipment",
+                        "record_count": 1743
+                    },
+                    {
+                        "value": "Cricket",
+                        "record_count": 1730
+                    },
+                    {
+                        "value": "Yoga Mats",
+                        "record_count": 1725
+                    },
+                    {
+                        "value": "Dumbbells",
+                        "record_count": 1691
+                    },
+                    {
+                        "value": "Refrigerators",
+                        "record_count": 1490
+                    },
+                    {
+                        "value": "Mixer Grinders",
+                        "record_count": 1484
+                    },
+                    {
+                        "value": "Washing Machines",
+                        "record_count": 1440
+                    },
+                    {
+                        "value": "Air Conditioners",
+                        "record_count": 1341
+                    },
+                    {
+                        "value": "Fiction",
+                        "record_count": 1310
+                    },
+                    {
+                        "value": "Non-fiction",
+                        "record_count": 1276
+                    },
+                    {
+                        "value": "Notebooks",
+                        "record_count": 1268
+                    },
+                    {
+                        "value": "Pens",
+                        "record_count": 1249
+                    },
+                    {
+                        "value": "Beverages",
+                        "record_count": 1030
+                    },
+                    {
+                        "value": "Bike Accessories",
+                        "record_count": 1020
+                    },
+                    {
+                        "value": "Board Games",
+                        "record_count": 1017
+                    },
+                    {
+                        "value": "Rice",
+                        "record_count": 1014
+                    },
+                    {
+                        "value": "Chairs",
+                        "record_count": 1011
+                    },
+                    {
+                        "value": "Tables",
+                        "record_count": 1006
+                    },
+                    {
+                        "value": "Beds",
+                        "record_count": 999
+                    },
+                    {
+                        "value": "Cooking Oil",
+                        "record_count": 995
+                    },
+                    {
+                        "value": "Action Figures",
+                        "record_count": 988
+                    },
+                    {
+                        "value": "Car Accessories",
+                        "record_count": 987
+                    },
+                    {
+                        "value": "Snacks",
+                        "record_count": 982
+                    },
+                    {
+                        "value": "Sofas",
+                        "record_count": 981
+                    },
+                    {
+                        "value": "Cleaning Products",
+                        "record_count": 980
+                    },
+                    {
+                        "value": "Puzzles",
+                        "record_count": 977
+                    }
+                ],
+                "brand": [
+                    {
+                        "value": "Generic",
+                        "record_count": 6850
+                    },
+                    {
+                        "value": null,
+                        "record_count": 5085
+                    },
+                    {
+                        "value": "Samsung",
+                        "record_count": 3938
+                    },
+                    {
+                        "value": "Puma",
+                        "record_count": 2987
+                    },
+                    {
+                        "value": "Apple",
+                        "record_count": 2957
+                    },
+                    {
+                        "value": "Prestige",
+                        "record_count": 2418
+                    },
+                    {
+                        "value": "Allen Solly",
+                        "record_count": 2341
+                    },
+                    {
+                        "value": "Bata",
+                        "record_count": 2335
+                    },
+                    {
+                        "value": "Cello",
+                        "record_count": 2331
+                    },
+                    {
+                        "value": "LG",
+                        "record_count": 2064
+                    },
+                    {
+                        "value": "Lenovo",
+                        "record_count": 2033
+                    },
+                    {
+                        "value": "Sony",
+                        "record_count": 1898
+                    },
+                    {
+                        "value": "Adidas",
+                        "record_count": 1775
+                    },
+                    {
+                        "value": "Nike",
+                        "record_count": 1684
+                    },
+                    {
+                        "value": "Decathlon",
+                        "record_count": 1601
+                    },
+                    {
+                        "value": "Skechers",
+                        "record_count": 1427
+                    },
+                    {
+                        "value": "Godrej Interio",
+                        "record_count": 1235
+                    },
+                    {
+                        "value": "Roadster",
+                        "record_count": 1186
+                    },
+                    {
+                        "value": "Lee",
+                        "record_count": 1164
+                    },
+                    {
+                        "value": "Biba",
+                        "record_count": 1160
+                    },
+                    {
+                        "value": "W",
+                        "record_count": 1141
+                    },
+                    {
+                        "value": "Peter England",
+                        "record_count": 1114
+                    },
+                    {
+                        "value": "Van Heusen",
+                        "record_count": 1112
+                    },
+                    {
+                        "value": "Wrangler",
+                        "record_count": 1111
+                    },
+                    {
+                        "value": "Levi's",
+                        "record_count": 1103
+                    },
+                    {
+                        "value": "boAt",
+                        "record_count": 1003
+                    },
+                    {
+                        "value": "Bose",
+                        "record_count": 987
+                    },
+                    {
+                        "value": "Bosch",
+                        "record_count": 986
+                    },
+                    {
+                        "value": "Pigeon",
+                        "record_count": 984
+                    },
+                    {
+                        "value": "OnePlus",
+                        "record_count": 983
+                    },
+                    {
+                        "value": "Tupperware",
+                        "record_count": 977
+                    },
+                    {
+                        "value": "Milton",
+                        "record_count": 972
+                    },
+                    {
+                        "value": "Wonderchef",
+                        "record_count": 972
+                    },
+                    {
+                        "value": "Xiaomi",
+                        "record_count": 971
+                    },
+                    {
+                        "value": "Borosil",
+                        "record_count": 965
+                    },
+                    {
+                        "value": "Corelle",
+                        "record_count": 954
+                    },
+                    {
+                        "value": "TCL",
+                        "record_count": 951
+                    },
+                    {
+                        "value": "Hawkins",
+                        "record_count": 944
+                    },
+                    {
+                        "value": "JBL",
+                        "record_count": 919
+                    },
+                    {
+                        "value": "HarperCollins",
+                        "record_count": 871
+                    },
+                    {
+                        "value": "Sparx",
+                        "record_count": 798
+                    },
+                    {
+                        "value": "Penguin",
+                        "record_count": 790
+                    },
+                    {
+                        "value": "HP",
+                        "record_count": 786
+                    },
+                    {
+                        "value": "Red Tape",
+                        "record_count": 771
+                    },
+                    {
+                        "value": "Dell",
+                        "record_count": 767
+                    },
+                    {
+                        "value": "Relaxo",
+                        "record_count": 759
+                    },
+                    {
+                        "value": "Asus",
+                        "record_count": 757
+                    },
+                    {
+                        "value": "Clarks",
+                        "record_count": 739
+                    },
+                    {
+                        "value": "Sugar",
+                        "record_count": 692
+                    },
+                    {
+                        "value": "Fortune",
+                        "record_count": 679
+                    },
+                    {
+                        "value": "Tresemme",
+                        "record_count": 677
+                    },
+                    {
+                        "value": "Wakefit",
+                        "record_count": 662
+                    },
+                    {
+                        "value": "Lakme",
+                        "record_count": 656
+                    },
+                    {
+                        "value": "Wild Stone",
+                        "record_count": 654
+                    },
+                    {
+                        "value": "Fogg",
+                        "record_count": 653
+                    },
+                    {
+                        "value": "Mattel",
+                        "record_count": 643
+                    },
+                    {
+                        "value": "Nilkamal",
+                        "record_count": 634
+                    },
+                    {
+                        "value": "Cetaphil",
+                        "record_count": 632
+                    },
+                    {
+                        "value": "Hasbro",
+                        "record_count": 631
+                    },
+                    {
+                        "value": "Funskool",
+                        "record_count": 627
+                    },
+                    {
+                        "value": "Dove",
+                        "record_count": 626
+                    },
+                    {
+                        "value": "Maybelline",
+                        "record_count": 626
+                    },
+                    {
+                        "value": "L'Oreal",
+                        "record_count": 623
+                    },
+                    {
+                        "value": "Nivea",
+                        "record_count": 622
+                    },
+                    {
+                        "value": "Asics",
+                        "record_count": 605
+                    },
+                    {
+                        "value": "Himalaya",
+                        "record_count": 604
+                    },
+                    {
+                        "value": "3M",
+                        "record_count": 593
+                    },
+                    {
+                        "value": "PowerMax",
+                        "record_count": 570
+                    },
+                    {
+                        "value": "Kore",
+                        "record_count": 546
+                    },
+                    {
+                        "value": "Boldfit",
+                        "record_count": 518
+                    },
+                    {
+                        "value": "Whirlpool",
+                        "record_count": 496
+                    },
+                    {
+                        "value": "Philips",
+                        "record_count": 486
+                    },
+                    {
+                        "value": "Bajaj",
+                        "record_count": 471
+                    },
+                    {
+                        "value": "Nivia",
+                        "record_count": 435
+                    },
+                    {
+                        "value": "SG",
+                        "record_count": 421
+                    },
+                    {
+                        "value": "Navneet",
+                        "record_count": 418
+                    },
+                    {
+                        "value": "Classmate",
+                        "record_count": 409
+                    },
+                    {
+                        "value": "SS",
+                        "record_count": 407
+                    },
+                    {
+                        "value": "Reynolds",
+                        "record_count": 406
+                    },
+                    {
+                        "value": "Hachette",
+                        "record_count": 402
+                    },
+                    {
+                        "value": "Cosco",
+                        "record_count": 384
+                    },
+                    {
+                        "value": "Camlin",
+                        "record_count": 382
+                    },
+                    {
+                        "value": "Parker",
+                        "record_count": 382
+                    },
+                    {
+                        "value": "Rupa",
+                        "record_count": 382
+                    },
+                    {
+                        "value": "Tata",
+                        "record_count": 349
+                    },
+                    {
+                        "value": "Parle",
+                        "record_count": 335
+                    },
+                    {
+                        "value": "Daawat",
+                        "record_count": 332
+                    },
+                    {
+                        "value": "IFB",
+                        "record_count": 332
+                    },
+                    {
+                        "value": "Studds",
+                        "record_count": 332
+                    },
+                    {
+                        "value": "Nestle",
+                        "record_count": 329
+                    },
+                    {
+                        "value": "Daikin",
+                        "record_count": 328
+                    },
+                    {
+                        "value": "Haldiram's",
+                        "record_count": 319
+                    },
+                    {
+                        "value": "Frank",
+                        "record_count": 316
+                    },
+                    {
+                        "value": "Formula 1",
+                        "record_count": 315
+                    },
+                    {
+                        "value": "LEGO",
+                        "record_count": 315
+                    },
+                    {
+                        "value": "Blue Star",
+                        "record_count": 306
+                    },
+                    {
+                        "value": "Saffola",
+                        "record_count": 304
+                    },
+                    {
+                        "value": "India Gate",
+                        "record_count": 303
+                    },
+                    {
+                        "value": "Amul",
+                        "record_count": 301
+                    },
+                    {
+                        "value": "Voltas",
+                        "record_count": 294
+                    }
+                ],
+                "currency": [
+                    {
+                        "value": "INR",
+                        "record_count": 100000
+                    }
+                ],
+                "is_active": [
+                    {
+                        "value": "true",
+                        "record_count": 91969
+                    },
+                    {
+                        "value": "false",
+                        "record_count": 8031
+                    }
+                ]
+            },
+            "json_structure": {
+                "payload_types": [
+                    {
+                        "payload_type": "object",
+                        "record_count": 100000
+                    }
+                ],
+                "field_types": [
+                    {
+                        "field_name": "brand",
+                        "json_type": "string",
+                        "record_count": 94915
+                    },
+                    {
+                        "field_name": "brand",
+                        "json_type": "null",
+                        "record_count": 5085
+                    },
+                    {
+                        "field_name": "category",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "cost_price",
+                        "json_type": "number",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "created_at",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "currency",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "description",
+                        "json_type": "string",
+                        "record_count": 96947
+                    },
+                    {
+                        "field_name": "description",
+                        "json_type": "null",
+                        "record_count": 3053
+                    },
+                    {
+                        "field_name": "is_active",
+                        "json_type": "boolean",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "product_id",
+                        "json_type": "number",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "product_name",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "rating",
+                        "json_type": "number",
+                        "record_count": 89990
+                    },
+                    {
+                        "field_name": "rating",
+                        "json_type": "null",
+                        "record_count": 10010
+                    },
+                    {
+                        "field_name": "reorder_level",
+                        "json_type": "number",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "selling_price",
+                        "json_type": "number",
+                        "record_count": 99789
+                    },
+                    {
+                        "field_name": "selling_price",
+                        "json_type": "string",
+                        "record_count": 211
+                    },
+                    {
+                        "field_name": "sku",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "stock_quantity",
+                        "json_type": "number",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "subcategory",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "tax_rate",
+                        "json_type": "number",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "updated_at",
+                        "json_type": "string",
+                        "record_count": 100000
+                    },
+                    {
+                        "field_name": "weight_kg",
+                        "json_type": "number",
+                        "record_count": 97957
+                    },
+                    {
+                        "field_name": "weight_kg",
+                        "json_type": "null",
+                        "record_count": 2043
+                    }
+                ]
+            },
+            "consolidated_profiling": {
+                "total_records": 100000,
+                "row_issue_records": 2969,
+                "duplicate_affected_records": 205,
+                "overlapping_records": 1,
+                "unique_affected_records": 3173,
+                "unaffected_records": 96827,
+                "affected_percentage": 3.173,
+                "unaffected_percentage": 96.827
+            }
+        },
+        "orders": {
+            "total_records": 2000000,
+            "detected_rules": {
+                "invalid_numeric_total_amount": {
+                    "affected_records": 3951,
+                    "issue_percentage": 0.1975
+                },
+                "invalid_timestamp_order_date": {
+                    "affected_records": 3994,
+                    "issue_percentage": 0.1997
+                },
+                "invalid_category_order_status": {
+                    "affected_records": 4072,
+                    "issue_percentage": 0.2036
+                },
+                "invalid_category_currency": {
+                    "affected_records": 4051,
+                    "issue_percentage": 0.2026
+                },
+                "invalid_shipping_pincode": {
+                    "affected_records": 3876,
+                    "issue_percentage": 0.1938
+                },
+                "invalid_total_formula": {
+                    "affected_records": 3951,
+                    "issue_percentage": 0.1975
+                }
+            },
+            "missing_values": {
+                "order_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "customer_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "order_date": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "order_status": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "subtotal": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "discount_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "tax_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "shipping_charge": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "total_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "currency": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "shipping_city": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "shipping_state": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "shipping_pincode": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "shipped_at": {
+                    "null_count": 320000,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 320000,
+                    "missing_percentage": 16.0
+                },
+                "delivered_at": {
+                    "null_count": 400000,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 400000,
+                    "missing_percentage": 20.0
+                },
+                "updated_at": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                }
+            },
+            "duplicates": {
+                "order_id": {
+                    "column": "order_id",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                }
+            },
+            "normalized_duplicates": {
+                "order_id": {
+                    "column": "order_id",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                }
+            },
+            "numeric_ranges": {
+                "order_id": {
+                    "numeric_records": 2000000,
+                    "minimum": 1,
+                    "maximum": 2000000,
+                    "average": "1000000.5000"
+                },
+                "customer_id": {
+                    "numeric_records": 2000000,
+                    "minimum": 1,
+                    "maximum": 999999999,
+                    "average": "2179987.0246"
+                },
+                "subtotal": {
+                    "numeric_records": 2000000,
+                    "minimum": "18.77",
+                    "maximum": "1803798.74",
+                    "average": "84587.3018"
+                },
+                "discount_amount": {
+                    "numeric_records": 2000000,
+                    "minimum": "0.00",
+                    "maximum": "299064.82",
+                    "average": "5748.0828"
+                },
+                "tax_amount": {
+                    "numeric_records": 2000000,
+                    "minimum": "0.00",
+                    "maximum": "417172.34",
+                    "average": "16763.3797"
+                },
+                "shipping_charge": {
+                    "numeric_records": 2000000,
+                    "minimum": "0.00",
+                    "maximum": "299.00",
+                    "average": "50.4510"
+                },
+                "total_amount": {
+                    "numeric_records": 2000000,
+                    "minimum": "-1.00",
+                    "maximum": "2098385.96",
+                    "average": "95464.3621"
+                }
+            },
+            "category_distributions": {
+                "order_status": [
+                    {
+                        "value": "Delivered",
+                        "record_count": 1496926
+                    },
+                    {
+                        "value": "Cancelled",
+                        "record_count": 159686
+                    },
+                    {
+                        "value": "Returned",
+                        "record_count": 99795
+                    },
+                    {
+                        "value": "Shipped",
+                        "record_count": 79853
+                    },
+                    {
+                        "value": "Processing",
+                        "record_count": 59875
+                    },
+                    {
+                        "value": "Confirmed",
+                        "record_count": 59861
+                    },
+                    {
+                        "value": "Pending",
+                        "record_count": 39932
+                    },
+                    {
+                        "value": "Unknown",
+                        "record_count": 4072
+                    }
+                ],
+                "currency": [
+                    {
+                        "value": "INR",
+                        "record_count": 1995949
+                    },
+                    {
+                        "value": "USD",
+                        "record_count": 4051
+                    }
+                ],
+                "shipping_city": [
+                    {
+                        "value": "New Delhi",
+                        "record_count": 66894
+                    },
+                    {
+                        "value": "Delhi",
+                        "record_count": 66534
+                    },
+                    {
+                        "value": "Amritsar",
+                        "record_count": 45673
+                    },
+                    {
+                        "value": "Kolkata",
+                        "record_count": 45144
+                    },
+                    {
+                        "value": "Warangal",
+                        "record_count": 44945
+                    },
+                    {
+                        "value": "Muzaffarpur",
+                        "record_count": 44801
+                    },
+                    {
+                        "value": "Faridabad",
+                        "record_count": 44779
+                    },
+                    {
+                        "value": "Gaya",
+                        "record_count": 44613
+                    },
+                    {
+                        "value": "Durgapur",
+                        "record_count": 44575
+                    },
+                    {
+                        "value": "Kozhikode",
+                        "record_count": 44478
+                    },
+                    {
+                        "value": "Jalandhar",
+                        "record_count": 44432
+                    },
+                    {
+                        "value": "Patna",
+                        "record_count": 44428
+                    },
+                    {
+                        "value": "Panipat",
+                        "record_count": 44377
+                    },
+                    {
+                        "value": "Rourkela",
+                        "record_count": 44191
+                    },
+                    {
+                        "value": "Hyderabad",
+                        "record_count": 44172
+                    },
+                    {
+                        "value": "Bhubaneswar",
+                        "record_count": 44163
+                    },
+                    {
+                        "value": "Ludhiana",
+                        "record_count": 44143
+                    },
+                    {
+                        "value": "Thiruvananthapuram",
+                        "record_count": 44059
+                    },
+                    {
+                        "value": "Kochi",
+                        "record_count": 43980
+                    },
+                    {
+                        "value": "Gurugram",
+                        "record_count": 43748
+                    },
+                    {
+                        "value": "Karimnagar",
+                        "record_count": 43667
+                    },
+                    {
+                        "value": "Siliguri",
+                        "record_count": 43652
+                    },
+                    {
+                        "value": "Cuttack",
+                        "record_count": 43471
+                    },
+                    {
+                        "value": "Bengaluru",
+                        "record_count": 35596
+                    },
+                    {
+                        "value": "Gwalior",
+                        "record_count": 34748
+                    },
+                    {
+                        "value": "Salem",
+                        "record_count": 33943
+                    },
+                    {
+                        "value": "Jabalpur",
+                        "record_count": 33450
+                    },
+                    {
+                        "value": "Hubballi",
+                        "record_count": 33304
+                    },
+                    {
+                        "value": "Indore",
+                        "record_count": 33170
+                    },
+                    {
+                        "value": "Bhopal",
+                        "record_count": 33111
+                    },
+                    {
+                        "value": "Mangaluru",
+                        "record_count": 32976
+                    },
+                    {
+                        "value": "Madurai",
+                        "record_count": 32923
+                    },
+                    {
+                        "value": "Coimbatore",
+                        "record_count": 32914
+                    },
+                    {
+                        "value": "Mysuru",
+                        "record_count": 32677
+                    },
+                    {
+                        "value": "Chennai",
+                        "record_count": 32605
+                    },
+                    {
+                        "value": "Thane",
+                        "record_count": 27873
+                    },
+                    {
+                        "value": "Nashik",
+                        "record_count": 27389
+                    },
+                    {
+                        "value": "Rajkot",
+                        "record_count": 27174
+                    },
+                    {
+                        "value": "Agra",
+                        "record_count": 27158
+                    },
+                    {
+                        "value": "Kota",
+                        "record_count": 26981
+                    },
+                    {
+                        "value": "Vadodara",
+                        "record_count": 26925
+                    },
+                    {
+                        "value": "Gandhinagar",
+                        "record_count": 26864
+                    },
+                    {
+                        "value": "Jaipur",
+                        "record_count": 26828
+                    },
+                    {
+                        "value": "Ajmer",
+                        "record_count": 26687
+                    },
+                    {
+                        "value": "Ahmedabad",
+                        "record_count": 26682
+                    },
+                    {
+                        "value": "Noida",
+                        "record_count": 26648
+                    },
+                    {
+                        "value": "Mumbai",
+                        "record_count": 26612
+                    },
+                    {
+                        "value": "Surat",
+                        "record_count": 26580
+                    },
+                    {
+                        "value": "Udaipur",
+                        "record_count": 26537
+                    },
+                    {
+                        "value": "Pune",
+                        "record_count": 26352
+                    },
+                    {
+                        "value": "Lucknow",
+                        "record_count": 26298
+                    },
+                    {
+                        "value": "Nagpur",
+                        "record_count": 26282
+                    },
+                    {
+                        "value": "Varanasi",
+                        "record_count": 26130
+                    },
+                    {
+                        "value": "Jodhpur",
+                        "record_count": 26017
+                    },
+                    {
+                        "value": "Kanpur",
+                        "record_count": 25647
+                    }
+                ],
+                "shipping_state": [
+                    {
+                        "value": "Karnataka",
+                        "record_count": 134553
+                    },
+                    {
+                        "value": "Maharashtra",
+                        "record_count": 134508
+                    },
+                    {
+                        "value": "Madhya Pradesh",
+                        "record_count": 134479
+                    },
+                    {
+                        "value": "Punjab",
+                        "record_count": 134248
+                    },
+                    {
+                        "value": "Gujarat",
+                        "record_count": 134225
+                    },
+                    {
+                        "value": "Bihar",
+                        "record_count": 133842
+                    },
+                    {
+                        "value": "Delhi",
+                        "record_count": 133428
+                    },
+                    {
+                        "value": "West Bengal",
+                        "record_count": 133371
+                    },
+                    {
+                        "value": "Rajasthan",
+                        "record_count": 133050
+                    },
+                    {
+                        "value": "Haryana",
+                        "record_count": 132904
+                    },
+                    {
+                        "value": "Telangana",
+                        "record_count": 132784
+                    },
+                    {
+                        "value": "Kerala",
+                        "record_count": 132517
+                    },
+                    {
+                        "value": "Tamil Nadu",
+                        "record_count": 132385
+                    },
+                    {
+                        "value": "Uttar Pradesh",
+                        "record_count": 131881
+                    },
+                    {
+                        "value": "Odisha",
+                        "record_count": 131825
+                    }
+                ]
+            },
+            "json_structure": {},
+            "consolidated_profiling": {
+                "total_records": 2000000,
+                "row_issue_records": 19944,
+                "duplicate_affected_records": 0,
+                "overlapping_records": 0,
+                "unique_affected_records": 19944,
+                "unaffected_records": 1980056,
+                "affected_percentage": 0.9972,
+                "unaffected_percentage": 99.0028
+            }
+        },
+        "order_items": {
+            "total_records": 5000000,
+            "detected_rules": {
+                "invalid_numeric_quantity": {
+                    "affected_records": 9984,
+                    "issue_percentage": 0.1997
+                },
+                "invalid_numeric_unit_price": {
+                    "affected_records": 9948,
+                    "issue_percentage": 0.199
+                },
+                "invalid_numeric_total_amount": {
+                    "affected_records": 10070,
+                    "issue_percentage": 0.2014
+                },
+                "invalid_subtotal_formula": {
+                    "affected_records": 9984,
+                    "issue_percentage": 0.1997
+                },
+                "invalid_total_formula": {
+                    "affected_records": 10070,
+                    "issue_percentage": 0.2014
+                }
+            },
+            "missing_values": {
+                "item_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "order_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "product_id": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "quantity": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "unit_price": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "subtotal": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "discount_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "tax_rate": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "tax_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "total_amount": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "created_at": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                },
+                "updated_at": {
+                    "null_count": 0,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 0,
+                    "missing_percentage": 0.0
+                }
+            },
+            "duplicates": {
+                "item_id": {
+                    "column": "item_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 10137,
+                    "extra_duplicates": 10136
+                }
+            },
+            "normalized_duplicates": {
+                "item_id": {
+                    "column": "item_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 10137,
+                    "extra_duplicates": 10136
+                }
+            },
+            "numeric_ranges": {
+                "item_id": {
+                    "numeric_records": 5000000,
+                    "minimum": 1,
+                    "maximum": 5000000,
+                    "average": "2494890.8633"
+                },
+                "order_id": {
+                    "numeric_records": 5000000,
+                    "minimum": 1,
+                    "maximum": 999999999,
+                    "average": "2996831.8821"
+                },
+                "product_id": {
+                    "numeric_records": 5000000,
+                    "minimum": 1,
+                    "maximum": 999999999,
+                    "average": "2040439.4862"
+                },
+                "quantity": {
+                    "numeric_records": 5000000,
+                    "minimum": 0,
+                    "maximum": 5,
+                    "average": "1.5567"
+                },
+                "unit_price": {
+                    "numeric_records": 4990052,
+                    "minimum": "17.35",
+                    "maximum": "229997.00",
+                    "average": "21682.5794"
+                },
+                "subtotal": {
+                    "numeric_records": 5000000,
+                    "minimum": "17.55",
+                    "maximum": "1126509.00",
+                    "average": "33834.9207"
+                },
+                "discount_amount": {
+                    "numeric_records": 5000000,
+                    "minimum": "0.00",
+                    "maximum": "294808.32",
+                    "average": "2299.2331"
+                },
+                "tax_rate": {
+                    "numeric_records": 5000000,
+                    "minimum": "0.00",
+                    "maximum": "28.00",
+                    "average": "15.0649"
+                },
+                "tax_amount": {
+                    "numeric_records": 5000000,
+                    "minimum": "0.00",
+                    "maximum": "315422.52",
+                    "average": "6705.3519"
+                },
+                "total_amount": {
+                    "numeric_records": 5000000,
+                    "minimum": "-1.00",
+                    "maximum": "1441931.52",
+                    "average": "38164.5789"
+                }
+            },
+            "category_distributions": {
+                "tax_rate": [
+                    {
+                        "value": "18.00",
+                        "record_count": 1838774
+                    },
+                    {
+                        "value": "12.00",
+                        "record_count": 1506290
+                    },
+                    {
+                        "value": "5.00",
+                        "record_count": 778968
+                    },
+                    {
+                        "value": "28.00",
+                        "record_count": 723432
+                    },
+                    {
+                        "value": "0.00",
+                        "record_count": 152536
+                    }
+                ],
+                "quantity": [
+                    {
+                        "value": "1",
+                        "record_count": 3244348
+                    },
+                    {
+                        "value": "2",
+                        "record_count": 997290
+                    },
+                    {
+                        "value": "3",
+                        "record_count": 498678
+                    },
+                    {
+                        "value": "4",
+                        "record_count": 199742
+                    },
+                    {
+                        "value": "5",
+                        "record_count": 49958
+                    },
+                    {
+                        "value": "0",
+                        "record_count": 9984
+                    }
+                ]
+            },
+            "json_structure": {},
+            "consolidated_profiling": {
+                "total_records": 5000000,
+                "row_issue_records": 30002,
+                "duplicate_affected_records": 10137,
+                "overlapping_records": 0,
+                "unique_affected_records": 40139,
+                "unaffected_records": 4959861,
+                "affected_percentage": 0.8028,
+                "unaffected_percentage": 99.1972
+            }
+        },
+        "payments": {
+            "total_records": 2400000,
+            "detected_rules": {
+                "invalid_numeric_payment_amount": {
+                    "affected_records": 4088,
+                    "issue_percentage": 0.1703
+                },
+                "invalid_timestamp_payment_date": {
+                    "affected_records": 4092,
+                    "issue_percentage": 0.1705
+                },
+                "invalid_category_currency": {
+                    "affected_records": 4187,
+                    "issue_percentage": 0.1745
+                },
+                "invalid_category_payment_status": {
+                    "affected_records": 4102,
+                    "issue_percentage": 0.1709
+                },
+                "non_failed_with_reason": {
+                    "affected_records": 391,
+                    "issue_percentage": 0.0163
+                },
+                "malformed_json": {
+                    "affected_records": 4152,
+                    "issue_percentage": 0.173
+                }
+            },
+            "missing_values": {
+                "payment_id": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "order_id": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "transaction_id": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "payment_amount": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "currency": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "payment_method": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "payment_status": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "transaction_type": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "payment_gateway": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "payment_date": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "failure_reason": {
+                    "null_count": 2180381,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 2180381,
+                    "missing_percentage": 90.8492
+                },
+                "original_payment_id": {
+                    "null_count": 2220298,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 2220298,
+                    "missing_percentage": 92.5124
+                },
+                "created_at": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                },
+                "updated_at": {
+                    "null_count": 4152,
+                    "empty_count": 0,
+                    "whitespace_count": 0,
+                    "total_missing": 4152,
+                    "missing_percentage": 0.173
+                }
+            },
+            "duplicates": {
+                "payment_id": {
+                    "column": "payment_id",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                },
+                "transaction_id": {
+                    "column": "transaction_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 3994,
+                    "extra_duplicates": 3993
+                }
+            },
+            "normalized_duplicates": {
+                "payment_id": {
+                    "column": "payment_id",
+                    "duplicate_groups": 0,
+                    "affected_records": 0,
+                    "extra_duplicates": 0
+                },
+                "transaction_id": {
+                    "column": "transaction_id",
+                    "duplicate_groups": 1,
+                    "affected_records": 3994,
+                    "extra_duplicates": 3993
+                }
+            },
+            "numeric_ranges": {
+                "payment_id": {
+                    "numeric_records": 2395848,
+                    "minimum": 1,
+                    "maximum": 2400000,
+                    "average": "1199971.5433"
+                },
+                "order_id": {
+                    "numeric_records": 2395848,
+                    "minimum": 1,
+                    "maximum": 999999999,
+                    "average": "2591496.9384"
+                },
+                "payment_amount": {
+                    "numeric_records": 2395848,
+                    "minimum": "-1.00",
+                    "maximum": "2098385.96",
+                    "average": "95449.3514"
+                },
+                "original_payment_id": {
+                    "numeric_records": 179702,
+                    "minimum": 3,
+                    "maximum": 2399952,
+                    "average": "1064548.3825"
+                }
+            },
+            "category_distributions": {
+                "payment_method": [
+                    {
+                        "value": "Wallet",
+                        "record_count": 434996
+                    },
+                    {
+                        "value": "Debit Card",
+                        "record_count": 434785
+                    },
+                    {
+                        "value": "UPI",
+                        "record_count": 434687
+                    },
+                    {
+                        "value": "Credit Card",
+                        "record_count": 434605
+                    },
+                    {
+                        "value": "Net Banking",
+                        "record_count": 434309
+                    },
+                    {
+                        "value": "COD",
+                        "record_count": 222466
+                    },
+                    {
+                        "value": null,
+                        "record_count": 4152
+                    }
+                ],
+                "payment_status": [
+                    {
+                        "value": "Success",
+                        "record_count": 2023139
+                    },
+                    {
+                        "value": "Failed",
+                        "record_count": 219228
+                    },
+                    {
+                        "value": "Cancelled",
+                        "record_count": 79747
+                    },
+                    {
+                        "value": "Pending",
+                        "record_count": 69632
+                    },
+                    {
+                        "value": null,
+                        "record_count": 4152
+                    },
+                    {
+                        "value": "Unknown",
+                        "record_count": 4102
+                    }
+                ],
+                "transaction_type": [
+                    {
+                        "value": "Payment",
+                        "record_count": 2216146
+                    },
+                    {
+                        "value": "Refund",
+                        "record_count": 179702
+                    },
+                    {
+                        "value": null,
+                        "record_count": 4152
+                    }
+                ],
+                "payment_gateway": [
+                    {
+                        "value": "Razorpay",
+                        "record_count": 543990
+                    },
+                    {
+                        "value": "Cashfree",
+                        "record_count": 543732
+                    },
+                    {
+                        "value": "Stripe",
+                        "record_count": 542918
+                    },
+                    {
+                        "value": "PayU",
+                        "record_count": 542742
+                    },
+                    {
+                        "value": "Internal",
+                        "record_count": 222466
+                    },
+                    {
+                        "value": null,
+                        "record_count": 4152
+                    }
+                ],
+                "currency": [
+                    {
+                        "value": "INR",
+                        "record_count": 2391661
+                    },
+                    {
+                        "value": "USD",
+                        "record_count": 4187
+                    },
+                    {
+                        "value": null,
+                        "record_count": 4152
+                    }
+                ]
+            },
+            "json_structure": {
+                "payload_types": [
+                    {
+                        "is_valid_json": true,
+                        "payload_type": "object",
+                        "record_count": 2395848
+                    },
+                    {
+                        "is_valid_json": false,
+                        "payload_type": null,
+                        "record_count": 4152
+                    }
+                ],
+                "field_types": [
+                    {
+                        "field_name": "created_at",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "currency",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "failure_reason",
+                        "json_type": "null",
+                        "record_count": 2176229
+                    },
+                    {
+                        "field_name": "failure_reason",
+                        "json_type": "string",
+                        "record_count": 219619
+                    },
+                    {
+                        "field_name": "order_id",
+                        "json_type": "number",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "original_payment_id",
+                        "json_type": "null",
+                        "record_count": 2216146
+                    },
+                    {
+                        "field_name": "original_payment_id",
+                        "json_type": "number",
+                        "record_count": 179702
+                    },
+                    {
+                        "field_name": "payment_amount",
+                        "json_type": "number",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "payment_date",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "payment_gateway",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "payment_id",
+                        "json_type": "number",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "payment_method",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "payment_status",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "transaction_id",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "transaction_type",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    },
+                    {
+                        "field_name": "updated_at",
+                        "json_type": "string",
+                        "record_count": 2395848
+                    }
+                ]
+            },
+            "consolidated_profiling": {
+                "total_records": 2400000,
+                "row_issue_records": 20621,
+                "duplicate_affected_records": 3994,
+                "overlapping_records": 0,
+                "unique_affected_records": 24615,
+                "unaffected_records": 2375385,
+                "affected_percentage": 1.0256,
+                "unaffected_percentage": 98.9744
+            }
+        }
+    }
+}
