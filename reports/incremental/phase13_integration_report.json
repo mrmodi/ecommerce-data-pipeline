@@ -1,0 +1,554 @@
+{
+    "phase": 13,
+    "phase_name": "Incremental Loading and Recovery",
+    "status": "Passed",
+    "total_checks": 30,
+    "passed_checks": 30,
+    "failed_checks": 0,
+    "pass_rate": 100.0,
+    "core_counts": {
+        "customers": 496969,
+        "products": 98752,
+        "orders": 1966457,
+        "order_items": 4806314,
+        "payments": 2329619
+    },
+    "total_core_records": 9698111,
+    "pipeline_runs": [
+        {
+            "run_id": 5,
+            "load_type": "Full",
+            "status": "Success",
+            "records_processed": 10000000,
+            "records_accepted": 9697561,
+            "records_rejected": 302439,
+            "records_inserted": 9697561,
+            "records_updated": 0,
+            "records_unchanged": 0,
+            "successful_batches": 1090,
+            "failed_batches": 0,
+            "duration_seconds": "66534.280"
+        },
+        {
+            "run_id": 7,
+            "load_type": "Incremental",
+            "status": "Success",
+            "records_processed": 850,
+            "records_accepted": 800,
+            "records_rejected": 50,
+            "records_inserted": 500,
+            "records_updated": 300,
+            "records_unchanged": 0,
+            "successful_batches": 1,
+            "failed_batches": 0,
+            "duration_seconds": "2.445"
+        },
+        {
+            "run_id": 8,
+            "load_type": "Incremental",
+            "status": "Success",
+            "records_processed": 1000,
+            "records_accepted": 950,
+            "records_rejected": 50,
+            "records_inserted": 0,
+            "records_updated": 0,
+            "records_unchanged": 950,
+            "successful_batches": 1,
+            "failed_batches": 0,
+            "duration_seconds": "1.668"
+        },
+        {
+            "run_id": 9,
+            "load_type": "Incremental",
+            "status": "Failed",
+            "records_processed": 0,
+            "records_accepted": 0,
+            "records_rejected": 0,
+            "records_inserted": 0,
+            "records_updated": 0,
+            "records_unchanged": 0,
+            "successful_batches": 0,
+            "failed_batches": 1,
+            "duration_seconds": "0.542"
+        },
+        {
+            "run_id": 10,
+            "load_type": "Incremental",
+            "status": "Success",
+            "records_processed": 1000,
+            "records_accepted": 950,
+            "records_rejected": 50,
+            "records_inserted": 0,
+            "records_updated": 0,
+            "records_unchanged": 950,
+            "successful_batches": 1,
+            "failed_batches": 0,
+            "duration_seconds": "1.900"
+        },
+        {
+            "run_id": 11,
+            "load_type": "Reprocess",
+            "status": "Success",
+            "records_processed": 50,
+            "records_accepted": 50,
+            "records_rejected": 0,
+            "records_inserted": 50,
+            "records_updated": 0,
+            "records_unchanged": 0,
+            "successful_batches": 1,
+            "failed_batches": 0,
+            "duration_seconds": "0.571"
+        }
+    ],
+    "watermark": {
+        "source_name": "customers",
+        "watermark_column": "updated_at",
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "recovery": {
+        "rollback_verification": {
+            "staging_records": 0,
+            "cleaned_records": 0,
+            "validation_issues": 0,
+            "rejected_records": 0
+        },
+        "failure_checkpoint": {
+            "stage": "failed",
+            "committed_records": 0,
+            "transaction_rolled_back": true,
+            "processed_before_rollback": 100
+        }
+    },
+    "rejection_lifecycle": [
+        {
+            "run_id": 7,
+            "status": "Resolved",
+            "total": 50
+        },
+        {
+            "run_id": 8,
+            "status": "Ignored",
+            "total": 50
+        },
+        {
+            "run_id": 10,
+            "status": "Ignored",
+            "total": 50
+        }
+    ],
+    "referential_integrity": {
+        "Orders without customers": 0,
+        "Order items without orders": 0,
+        "Order items without products": 0,
+        "Payments without orders": 0,
+        "Payments without original payments": 0
+    },
+    "database_modified": false,
+    "checks": [
+        {
+            "check": "Core customers count",
+            "expected": 496969,
+            "actual": 496969,
+            "passed": true
+        },
+        {
+            "check": "Core products count",
+            "expected": 98752,
+            "actual": 98752,
+            "passed": true
+        },
+        {
+            "check": "Core orders count",
+            "expected": 1966457,
+            "actual": 1966457,
+            "passed": true
+        },
+        {
+            "check": "Core order_items count",
+            "expected": 4806314,
+            "actual": 4806314,
+            "passed": true
+        },
+        {
+            "check": "Core payments count",
+            "expected": 2329619,
+            "actual": 2329619,
+            "passed": true
+        },
+        {
+            "check": "Total core records",
+            "expected": 9698111,
+            "actual": 9698111,
+            "passed": true
+        },
+        {
+            "check": "Expected pipeline run IDs",
+            "expected": [
+                5,
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "actual": [
+                5,
+                7,
+                8,
+                9,
+                10,
+                11
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 5",
+            "expected": [
+                "Full",
+                "Success",
+                10000000,
+                9697561,
+                302439,
+                9697561,
+                0,
+                0,
+                1090,
+                0
+            ],
+            "actual": [
+                "Full",
+                "Success",
+                10000000,
+                9697561,
+                302439,
+                9697561,
+                0,
+                0,
+                1090,
+                0
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 7",
+            "expected": [
+                "Incremental",
+                "Success",
+                850,
+                800,
+                50,
+                500,
+                300,
+                0,
+                1,
+                0
+            ],
+            "actual": [
+                "Incremental",
+                "Success",
+                850,
+                800,
+                50,
+                500,
+                300,
+                0,
+                1,
+                0
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 8",
+            "expected": [
+                "Incremental",
+                "Success",
+                1000,
+                950,
+                50,
+                0,
+                0,
+                950,
+                1,
+                0
+            ],
+            "actual": [
+                "Incremental",
+                "Success",
+                1000,
+                950,
+                50,
+                0,
+                0,
+                950,
+                1,
+                0
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 9",
+            "expected": [
+                "Incremental",
+                "Failed",
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "actual": [
+                "Incremental",
+                "Failed",
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 10",
+            "expected": [
+                "Incremental",
+                "Success",
+                1000,
+                950,
+                50,
+                0,
+                0,
+                950,
+                1,
+                0
+            ],
+            "actual": [
+                "Incremental",
+                "Success",
+                1000,
+                950,
+                50,
+                0,
+                0,
+                950,
+                1,
+                0
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline run 11",
+            "expected": [
+                "Reprocess",
+                "Success",
+                50,
+                50,
+                0,
+                50,
+                0,
+                0,
+                1,
+                0
+            ],
+            "actual": [
+                "Reprocess",
+                "Success",
+                50,
+                50,
+                0,
+                50,
+                0,
+                0,
+                1,
+                0
+            ],
+            "passed": true
+        },
+        {
+            "check": "Pipeline counter balance violations",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Customer watermark protection",
+            "expected": [
+                "updated_at",
+                "2026-12-17 18:57:12",
+                500550,
+                7
+            ],
+            "actual": [
+                "updated_at",
+                "2026-12-17 18:57:12",
+                500550,
+                7
+            ],
+            "passed": true
+        },
+        {
+            "check": "New incremental customers",
+            "expected": 500,
+            "actual": 500,
+            "passed": true
+        },
+        {
+            "check": "Updated existing customers",
+            "expected": 300,
+            "actual": 300,
+            "passed": true
+        },
+        {
+            "check": "Recovered active customers",
+            "expected": 50,
+            "actual": 50,
+            "passed": true
+        },
+        {
+            "check": "Duplicate core customer IDs",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Retry relationship and checksum",
+            "expected": [
+                1105,
+                2,
+                "Success",
+                1104,
+                "Failed",
+                true
+            ],
+            "actual": [
+                1105,
+                2,
+                "Success",
+                1104,
+                "Failed",
+                true
+            ],
+            "passed": true
+        },
+        {
+            "check": "Failed transaction rollback",
+            "expected": {
+                "staging_records": 0,
+                "cleaned_records": 0,
+                "validation_issues": 0,
+                "rejected_records": 0
+            },
+            "actual": {
+                "staging_records": 0,
+                "cleaned_records": 0,
+                "validation_issues": 0,
+                "rejected_records": 0
+            },
+            "passed": true
+        },
+        {
+            "check": "Failure checkpoint preserved",
+            "expected": {
+                "stage": "failed",
+                "committed_records": 0,
+                "transaction_rolled_back": true,
+                "processed_before_rollback": 100
+            },
+            "actual": {
+                "stage": "failed",
+                "committed_records": 0,
+                "transaction_rolled_back": true,
+                "processed_before_rollback": 100
+            },
+            "passed": true
+        },
+        {
+            "check": "Final rejection lifecycle",
+            "expected": [
+                {
+                    "run_id": 7,
+                    "status": "Resolved",
+                    "total": 50
+                },
+                {
+                    "run_id": 8,
+                    "status": "Ignored",
+                    "total": 50
+                },
+                {
+                    "run_id": 10,
+                    "status": "Ignored",
+                    "total": 50
+                }
+            ],
+            "actual": [
+                {
+                    "run_id": 7,
+                    "status": "Resolved",
+                    "total": 50
+                },
+                {
+                    "run_id": 8,
+                    "status": "Ignored",
+                    "total": 50
+                },
+                {
+                    "run_id": 10,
+                    "status": "Ignored",
+                    "total": 50
+                }
+            ],
+            "passed": true
+        },
+        {
+            "check": "Correction history and resolution",
+            "expected": 50,
+            "actual": 50,
+            "passed": true
+        },
+        {
+            "check": "Original full-load rejection count",
+            "expected": 302439,
+            "actual": 302439,
+            "passed": true
+        },
+        {
+            "check": "Orders without customers",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Order items without orders",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Order items without products",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Payments without orders",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        },
+        {
+            "check": "Payments without original payments",
+            "expected": 0,
+            "actual": 0,
+            "passed": true
+        }
+    ],
+    "execution_time_seconds": 8.2524
+}

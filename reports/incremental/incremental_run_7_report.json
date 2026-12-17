@@ -1,0 +1,30 @@
+{
+    "run_id": 7,
+    "batch_id": 1102,
+    "source_name": "customers",
+    "mode": "Incremental",
+    "status": "Success",
+    "source_records": 1000,
+    "extracted_records": 850,
+    "filtered_records": 150,
+    "processed_records": 850,
+    "accepted_records": 800,
+    "rejected_records": 50,
+    "inserted_records": 500,
+    "updated_records": 300,
+    "unchanged_records": 0,
+    "core_customers_before": 496419,
+    "core_customers_after": 496919,
+    "starting_watermark": {
+        "last_watermark": "2026-12-01 23:58:06",
+        "last_record_key": 232944,
+        "last_successful_run_id": 5
+    },
+    "final_watermark": {
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "watermark_advanced": true,
+    "execution_time_seconds": 2.5005
+}

@@ -1,0 +1,33 @@
+{
+    "run_id": 9,
+    "batch_id": 1104,
+    "attempt_number": 1,
+    "retry_of_batch_id": null,
+    "status": "Failed",
+    "source_checksum": "640db8d7c7441c732fff26ea3922d206d29d3b943c38b08f83250fcd419ad99e",
+    "source_records": 1000,
+    "processed_before_rollback": 100,
+    "committed_records": 0,
+    "error_message": "SimulatedPipelineFailure: Simulated failure after 100 records",
+    "rollback_verification": {
+        "staging_records": 0,
+        "cleaned_records": 0,
+        "validation_issues": 0,
+        "rejected_records": 0
+    },
+    "core_customers_before": 496919,
+    "core_customers_after": 496919,
+    "core_count_preserved": true,
+    "watermark_preserved": true,
+    "starting_watermark": {
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "final_watermark": {
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "execution_time_seconds": 0.9522
+}

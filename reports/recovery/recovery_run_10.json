@@ -1,0 +1,29 @@
+{
+    "run_id": 10,
+    "batch_id": 1105,
+    "attempt_number": 2,
+    "retry_of_batch_id": 1104,
+    "status": "Success",
+    "source_checksum": "640db8d7c7441c732fff26ea3922d206d29d3b943c38b08f83250fcd419ad99e",
+    "source_records": 1000,
+    "processed_records": 1000,
+    "accepted_records": 950,
+    "inserted_records": 0,
+    "updated_records": 0,
+    "unchanged_records": 950,
+    "rejected_records": 50,
+    "core_customers_before": 496919,
+    "core_customers_after": 496919,
+    "starting_watermark": {
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "final_watermark": {
+        "last_watermark": "2026-12-17 18:57:12",
+        "last_record_key": 500550,
+        "last_successful_run_id": 7
+    },
+    "watermark_preserved": true,
+    "execution_time_seconds": 2.1203
+}

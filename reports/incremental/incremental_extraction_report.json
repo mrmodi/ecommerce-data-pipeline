@@ -1,0 +1,20 @@
+{
+    "source_name": "customers",
+    "extraction_mode": "Incremental",
+    "starting_watermark": {
+        "last_watermark": "2026-12-01T23:58:06",
+        "last_record_key": 232944,
+        "last_successful_run_id": 5
+    },
+    "upper_watermark": {
+        "updated_at": "2026-12-17T18:57:12",
+        "record_key": 500550
+    },
+    "total_source_records": 1000,
+    "extracted_records": 850,
+    "filtered_records": 150,
+    "duplicate_customer_ids": 0,
+    "execution_time_seconds": 0.0737,
+    "watermark_advanced": false,
+    "core_data_modified": false
+}

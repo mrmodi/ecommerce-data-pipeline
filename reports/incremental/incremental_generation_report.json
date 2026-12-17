@@ -1,0 +1,15 @@
+{
+    "source_name": "customers",
+    "total_records": 1000,
+    "new_records": 500,
+    "modified_records": 300,
+    "unchanged_records": 150,
+    "invalid_records": 50,
+    "previous_max_customer_id": 500000,
+    "previous_max_updated_at": "2026-12-01T23:58:06",
+    "incremental_updated_at": "2026-12-17T18:57:12",
+    "output_file": "C:\\Users\\manan\\OneDrive\\Desktop\\Data Engineering\\ecommerce-data-pipeline\\data\\incremental\\customers_incremental.csv",
+    "expected_delta_records": 850,
+    "expected_delta_accepted": 800,
+    "expected_delta_rejected": 50
+}

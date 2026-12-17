@@ -1,0 +1,361 @@
+{
+    "source_name": "customers",
+    "original_run_id": 7,
+    "status": "Success",
+    "records_corrected": 50,
+    "original_payload_preserved": true,
+    "core_data_modified": false,
+    "watermark_advanced": false,
+    "corrections": [
+        {
+            "rejection_id": 302440,
+            "customer_id": "500501",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302441,
+            "customer_id": "500502",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302442,
+            "customer_id": "500503",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302443,
+            "customer_id": "500504",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302444,
+            "customer_id": "500505",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302445,
+            "customer_id": "500506",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302446,
+            "customer_id": "500507",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302447,
+            "customer_id": "500508",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302448,
+            "customer_id": "500509",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302449,
+            "customer_id": "500510",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302450,
+            "customer_id": "500511",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302451,
+            "customer_id": "500512",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302452,
+            "customer_id": "500513",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302453,
+            "customer_id": "500514",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302454,
+            "customer_id": "500515",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302455,
+            "customer_id": "500516",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302456,
+            "customer_id": "500517",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302457,
+            "customer_id": "500518",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302458,
+            "customer_id": "500519",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302459,
+            "customer_id": "500520",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302460,
+            "customer_id": "500521",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302461,
+            "customer_id": "500522",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302462,
+            "customer_id": "500523",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302463,
+            "customer_id": "500524",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302464,
+            "customer_id": "500525",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302465,
+            "customer_id": "500526",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302466,
+            "customer_id": "500527",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302467,
+            "customer_id": "500528",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302468,
+            "customer_id": "500529",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302469,
+            "customer_id": "500530",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302470,
+            "customer_id": "500531",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302471,
+            "customer_id": "500532",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302472,
+            "customer_id": "500533",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302473,
+            "customer_id": "500534",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302474,
+            "customer_id": "500535",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302475,
+            "customer_id": "500536",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302476,
+            "customer_id": "500537",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302477,
+            "customer_id": "500538",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302478,
+            "customer_id": "500539",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302479,
+            "customer_id": "500540",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302480,
+            "customer_id": "500541",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302481,
+            "customer_id": "500542",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302482,
+            "customer_id": "500543",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302483,
+            "customer_id": "500544",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302484,
+            "customer_id": "500545",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302485,
+            "customer_id": "500546",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302486,
+            "customer_id": "500547",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302487,
+            "customer_id": "500548",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302488,
+            "customer_id": "500549",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        },
+        {
+            "rejection_id": 302489,
+            "customer_id": "500550",
+            "field": "status",
+            "original_value": "INVALID_STATUS",
+            "corrected_value": "Active"
+        }
+    ]
+}
