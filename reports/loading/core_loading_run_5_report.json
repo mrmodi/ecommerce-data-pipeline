@@ -1,0 +1,119 @@
+{
+    "run_id": 5,
+    "load_type": "Full",
+    "status": "Success",
+    "started_at": "2026-12-17T12:48:17.528485+00:00",
+    "completed_at": "2026-12-17T12:56:28.054613+00:00",
+    "total_input_records": 10000000,
+    "total_inserted_records": 9697561,
+    "total_rejected_records": 302439,
+    "execution_time_seconds": 490.5265,
+    "records_per_second": 19769.7,
+    "transaction_status": "Committed",
+    "datasets": [
+        {
+            "source_name": "customers",
+            "expected_records": 496419,
+            "inserted_records": 496419,
+            "execution_time_seconds": 16.7335,
+            "records_per_second": 29666.19,
+            "status": "Success"
+        },
+        {
+            "source_name": "products",
+            "expected_records": 98752,
+            "inserted_records": 98752,
+            "execution_time_seconds": 3.7896,
+            "records_per_second": 26058.55,
+            "status": "Success"
+        },
+        {
+            "source_name": "orders",
+            "expected_records": 1966457,
+            "inserted_records": 1966457,
+            "execution_time_seconds": 106.0942,
+            "records_per_second": 18535.0,
+            "status": "Success"
+        },
+        {
+            "source_name": "order_items",
+            "expected_records": 4806314,
+            "inserted_records": 4806314,
+            "execution_time_seconds": 216.2293,
+            "records_per_second": 22227.86,
+            "status": "Success"
+        },
+        {
+            "source_name": "payments",
+            "expected_records": 2329619,
+            "inserted_records": 2329619,
+            "execution_time_seconds": 145.7576,
+            "records_per_second": 15982.83,
+            "status": "Success",
+            "transaction_breakdown": {
+                "payments": 2156771,
+                "refunds": 172848,
+                "total": 2329619
+            }
+        }
+    ],
+    "count_verification": {
+        "customers": {
+            "expected": 496419,
+            "actual": 496419,
+            "difference": 0,
+            "status": "Passed"
+        },
+        "products": {
+            "expected": 98752,
+            "actual": 98752,
+            "difference": 0,
+            "status": "Passed"
+        },
+        "orders": {
+            "expected": 1966457,
+            "actual": 1966457,
+            "difference": 0,
+            "status": "Passed"
+        },
+        "order_items": {
+            "expected": 4806314,
+            "actual": 4806314,
+            "difference": 0,
+            "status": "Passed"
+        },
+        "payments": {
+            "expected": 2329619,
+            "actual": 2329619,
+            "difference": 0,
+            "status": "Passed"
+        }
+    },
+    "foreign_key_verification": [
+        {
+            "table_name": "core.order_items",
+            "constraint_name": "fk_order_items_order",
+            "validated": true
+        },
+        {
+            "table_name": "core.order_items",
+            "constraint_name": "fk_order_items_product",
+            "validated": true
+        },
+        {
+            "table_name": "core.orders",
+            "constraint_name": "fk_orders_customer",
+            "validated": true
+        },
+        {
+            "table_name": "core.payments",
+            "constraint_name": "fk_payments_order",
+            "validated": true
+        },
+        {
+            "table_name": "core.payments",
+            "constraint_name": "fk_payments_original_payment",
+            "validated": true
+        }
+    ]
+}
