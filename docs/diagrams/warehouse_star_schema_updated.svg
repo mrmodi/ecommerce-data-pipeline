@@ -1,0 +1,252 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1960 1230" width="1960" height="1230" role="img" aria-labelledby="title desc">
+  <title id="title">E-commerce Analytics Warehouse — Fact constellation schema</title>
+  <desc id="desc">Six dimension tables and three fact tables connected by eleven one-to-many relationships. All foreign keys and selected analytical attributes are displayed. Customer dimension supports SCD Type 2 with non-overlapping customer versions.</desc>
+  <rect x="0" y="0" width="1960" height="1230" fill="#FFFFFF" rx="0" />
+  <text x="60" y="46" font-family="Arial, sans-serif" font-size="30" fill="#182C40" font-weight="700" text-anchor="start">E-commerce Analytics Warehouse</text>
+  <text x="60" y="72" font-family="Arial, sans-serif" font-size="17" fill="#52647A" font-weight="400" text-anchor="start">Fact constellation schema  |  6 dimensions · 3 facts · 11 relationships</text>
+  <rect x="1550" y="25" width="18" height="18" fill="#D5E8D4" rx="2" stroke="#79A875" stroke-width="1" />
+  <text x="1575" y="40" font-family="Arial, sans-serif" font-size="15" fill="#182C40" font-weight="400" text-anchor="start">Dimension</text>
+  <rect x="1725" y="25" width="18" height="18" fill="#DAE8FC" rx="2" stroke="#6C8EBF" stroke-width="1" />
+  <text x="1750" y="40" font-family="Arial, sans-serif" font-size="15" fill="#182C40" font-weight="400" text-anchor="start">Fact</text>
+  <line x1="235.0" y1="320.0" x2="182.5" y2="550.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="206.45" y="342.61" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="214.45" y="355.61" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="169.7" y="503.61" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="177.7" y="516.61" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="828.0" y1="460.0" x2="354.0" y2="550.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="746.47" y="451.73" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="754.47" y="464.73" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="414.67" y="514.73" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="422.67" y="527.73" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="975.0" y1="460.0" x2="975.0" y2="550.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="954.0" y="464.5" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="962.0" y="477.5" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="954.0" y="527.5" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="962.0" y="540.5" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="1122.0" y1="460.0" x2="1627.0" y2="550.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="1187.47" y="477.3" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1195.47" y="490.3" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1540.97" y="540.3" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1548.97" y="553.3" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="475.0" y1="705.0" x2="410.0" y2="709.8" stroke="#718096" stroke-width="1.7" />
+  <rect x="456.29" y="683.76" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="464.29" y="696.76" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="410.79" y="687.12" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="418.79" y="700.12" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="735.0" y1="705.0" x2="800.0" y2="709.8" stroke="#718096" stroke-width="1.7" />
+  <rect x="735.79" y="709.68" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="743.79" y="722.68" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="781.29" y="713.04" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="789.29" y="726.04" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="1215.0" y1="712.35" x2="1150.0" y2="713.2" stroke="#718096" stroke-width="1.7" />
+  <rect x="1197.08" y="690.48" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1205.08" y="703.48" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1151.58" y="691.07" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1159.58" y="704.07" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="828.0" y1="975.0" x2="347.0" y2="890.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="750.11" y="940.45" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="758.11" y="953.45" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="413.41" y="880.95" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="421.41" y="893.95" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="975.0" y1="975.0" x2="975.0" y2="890.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="980.0" y="953.25" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="988.0" y="966.25" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="980.0" y="893.75" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="988.0" y="906.75" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="1122.0" y1="975.0" x2="1662.0" y2="890.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="1197.02" y="966.09" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1205.02" y="979.09" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1575.02" y="906.59" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1583.02" y="919.59" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <line x1="1777.5" y1="975.0" x2="1777.5" y2="890.0" stroke="#718096" stroke-width="1.7" />
+  <rect x="1782.5" y="953.25" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1790.5" y="966.25" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">1</text>
+  <rect x="1782.5" y="893.75" width="16" height="17" fill="#FFFFFF" rx="0" />
+  <text x="1790.5" y="906.75" font-family="Arial, sans-serif" font-size="13" fill="#34475D" font-weight="700" text-anchor="middle">N</text>
+  <rect x="60" y="110" width="350" height="210" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+  <rect x="60" y="110" width="350" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+  <rect x="61" y="140" width="348" height="4" fill="#D5E8D4" rx="0" />
+  <text x="235.0" y="133" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_product</text>
+  <text x="72" y="163" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per product</text>
+  <line x1="71" x2="399" y1="170" y2="170" stroke="#79A875" stroke-opacity=".35" />
+  <text x="72" y="188" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+  <text x="112" y="188" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">product_key</text>
+  <text x="72" y="206" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK</text>
+  <text x="112" y="206" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">product_id</text>
+  <text x="72" y="224" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK</text>
+  <text x="112" y="224" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">sku</text>
+  <text x="112" y="242" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">product_name</text>
+  <text x="112" y="260" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">category, subcategory</text>
+  <text x="112" y="278" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">brand</text>
+  <text x="112" y="296" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">is_active</text>
+  <rect x="800" y="110" width="350" height="350" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+  <rect x="800" y="110" width="350" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+  <rect x="801" y="140" width="348" height="4" fill="#D5E8D4" rx="0" />
+  <text x="975.0" y="133" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_customer</text>
+  <text x="812" y="163" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per customer version (SCD Type 2)</text>
+  <line x1="811" x2="1139" y1="170" y2="170" stroke="#79A875" stroke-opacity=".35" />
+  <text x="812" y="188" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+  <text x="852" y="188" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_key</text>
+  <text x="812" y="206" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+  <text x="852" y="206" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_id</text>
+  <text x="852" y="224" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">first_name, last_name</text>
+  <text x="852" y="242" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">gender</text>
+  <text x="852" y="260" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">city, state, country</text>
+  <text x="852" y="278" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">registration_date</text>
+  <text x="852" y="296" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_status</text>
+  <text x="852" y="314" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">source_updated_at</text>
+  <text x="852" y="332" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">warehouse_loaded_at</text>
+  <text x="812" y="350" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+  <text x="852" y="350" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">effective_from</text>
+  <text x="852" y="368" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">effective_to</text>
+  <text x="852" y="386" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">is_current</text>
+  <line x1="811" x2="1139" y1="394" y2="394" stroke="#79A875" stroke-opacity=".35" />
+  <text x="812" y="412" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">UK*: customer_id + effective_from</text>
+  <text x="812" y="430" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">At most one current version per customer</text>
+  <text x="812" y="448" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">No overlapping validity periods ([start, end))</text>
+  <g transform="translate(0,140)">
+    <rect x="60" y="410" width="350" height="340" fill="#F1F6FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="60" y="410" width="350" height="35" fill="#DAE8FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="61" y="440" width="348" height="4" fill="#DAE8FC" rx="0" />
+    <text x="235.0" y="433" font-family="Arial, sans-serif" font-size="17" fill="#24466E" font-weight="700" text-anchor="middle">fact_order_items</text>
+    <text x="72" y="463" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">Grain: one row per order item</text>
+    <line x1="71" x2="399" y1="470" y2="470" stroke="#6C8EBF" stroke-opacity=".35" />
+    <text x="72" y="488" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">PK</text>
+    <text x="112" y="488" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">item_id</text>
+    <text x="72" y="506" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">ID</text>
+    <text x="112" y="506" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_id</text>
+    <text x="72" y="524" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="112" y="524" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_key</text>
+    <text x="72" y="542" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="112" y="542" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">product_key</text>
+    <text x="72" y="560" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="112" y="560" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">date_key</text>
+    <text x="72" y="578" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="112" y="578" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_status_key</text>
+    <text x="112" y="596" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_item_count</text>
+    <text x="112" y="614" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">quantity, unit_price</text>
+    <text x="112" y="632" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">subtotal</text>
+    <text x="112" y="650" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">discount_amount</text>
+    <text x="112" y="668" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">tax_rate, tax_amount</text>
+    <text x="112" y="686" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">total_amount</text>
+    <text x="72" y="704" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="112" y="704" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">net_merchandise_amount</text>
+    <text x="112" y="722" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_date</text>
+    <rect x="800" y="410" width="350" height="340" fill="#F1F6FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="800" y="410" width="350" height="35" fill="#DAE8FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="801" y="440" width="348" height="4" fill="#DAE8FC" rx="0" />
+    <text x="975.0" y="433" font-family="Arial, sans-serif" font-size="17" fill="#24466E" font-weight="700" text-anchor="middle">fact_orders</text>
+    <text x="812" y="463" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">Grain: one row per order</text>
+    <line x1="811" x2="1139" y1="470" y2="470" stroke="#6C8EBF" stroke-opacity=".35" />
+    <text x="812" y="488" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">PK</text>
+    <text x="852" y="488" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_id</text>
+    <text x="812" y="506" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="852" y="506" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_key</text>
+    <text x="812" y="524" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="852" y="524" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">date_key</text>
+    <text x="812" y="542" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="852" y="542" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_status_key</text>
+    <text x="812" y="560" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="852" y="560" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipping_location_key</text>
+    <text x="852" y="578" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_count</text>
+    <text x="852" y="596" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">subtotal, discount_amount</text>
+    <text x="852" y="614" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">tax_amount, shipping_charge</text>
+    <text x="852" y="632" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">total_amount</text>
+    <text x="852" y="650" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_date</text>
+    <text x="852" y="668" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipped_at, delivered_at</text>
+    <text x="812" y="686" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="852" y="686" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_to_ship_hours</text>
+    <text x="812" y="704" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="852" y="704" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">ship_to_delivery_hours</text>
+    <text x="812" y="722" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="852" y="722" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_to_delivery_hours</text>
+    <rect x="1550" y="410" width="350" height="340" fill="#F1F6FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="1550" y="410" width="350" height="35" fill="#DAE8FC" rx="4" stroke="#6C8EBF" stroke-width="1.5" />
+    <rect x="1551" y="440" width="348" height="4" fill="#DAE8FC" rx="0" />
+    <text x="1725.0" y="433" font-family="Arial, sans-serif" font-size="17" fill="#24466E" font-weight="700" text-anchor="middle">fact_payments</text>
+    <text x="1562" y="463" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">Grain: one row per payment/refund</text>
+    <line x1="1561" x2="1889" y1="470" y2="470" stroke="#6C8EBF" stroke-opacity=".35" />
+    <text x="1562" y="488" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">PK</text>
+    <text x="1602" y="488" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_id</text>
+    <text x="1562" y="506" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">UK</text>
+    <text x="1602" y="506" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">transaction_id</text>
+    <text x="1562" y="524" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">ID</text>
+    <text x="1602" y="524" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_id, original_payment_id</text>
+    <text x="1562" y="542" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="1602" y="542" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">customer_key</text>
+    <text x="1562" y="560" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="1602" y="560" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">date_key</text>
+    <text x="1562" y="578" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">FK</text>
+    <text x="1602" y="578" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_details_key</text>
+    <text x="1602" y="596" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">transaction_count</text>
+    <text x="1602" y="614" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_count, refund_count</text>
+    <text x="1602" y="632" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">successful_payment_count</text>
+    <text x="1602" y="650" font-family="Arial, sans-serif" font-size="12" fill="#182C40" font-weight="400" text-anchor="start">failed_payment_count, successful_refund_count</text>
+    <text x="1602" y="668" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_amount</text>
+    <text x="1562" y="686" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="1602" y="686" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">successful_payment_amount</text>
+    <text x="1562" y="704" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="1602" y="704" font-family="Arial, sans-serif" font-size="12" fill="#182C40" font-weight="400" text-anchor="start">failed_payment_amount, successful_refund_amount</text>
+    <text x="1562" y="722" font-family="Arial, sans-serif" font-size="11" fill="#24466E" font-weight="700" text-anchor="start">G</text>
+    <text x="1602" y="722" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">net_collected_amount</text>
+    <rect x="475" y="510" width="260" height="110" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="475" y="510" width="260" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="476" y="540" width="258" height="4" fill="#D5E8D4" rx="0" />
+    <text x="605.0" y="533" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_order_status</text>
+    <text x="487" y="563" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per order status</text>
+    <line x1="486" x2="724" y1="570" y2="570" stroke="#79A875" stroke-opacity=".35" />
+    <text x="487" y="588" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+    <text x="527" y="588" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_status_key</text>
+    <text x="487" y="606" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK</text>
+    <text x="527" y="606" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">order_status</text>
+    <rect x="1215" y="510" width="270" height="145" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="1215" y="510" width="270" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="1216" y="540" width="268" height="4" fill="#D5E8D4" rx="0" />
+    <text x="1350.0" y="533" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_shipping_location</text>
+    <text x="1227" y="563" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per shipping location</text>
+    <line x1="1226" x2="1474" y1="570" y2="570" stroke="#79A875" stroke-opacity=".35" />
+    <text x="1227" y="588" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+    <text x="1267" y="588" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipping_location_key</text>
+    <text x="1227" y="606" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1267" y="606" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipping_city</text>
+    <text x="1227" y="624" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1267" y="624" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipping_state</text>
+    <text x="1227" y="642" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1267" y="642" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">shipping_pincode</text>
+    <rect x="800" y="835" width="350" height="210" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="800" y="835" width="350" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="801" y="865" width="348" height="4" fill="#D5E8D4" rx="0" />
+    <text x="975.0" y="858" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_date</text>
+    <text x="812" y="888" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per calendar date</text>
+    <line x1="811" x2="1139" y1="895" y2="895" stroke="#79A875" stroke-opacity=".35" />
+    <text x="812" y="913" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+    <text x="852" y="913" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">date_key</text>
+    <text x="812" y="931" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK</text>
+    <text x="852" y="931" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">full_date</text>
+    <text x="852" y="949" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">year, quarter, month</text>
+    <text x="852" y="967" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">month_name</text>
+    <text x="852" y="985" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">day, day_of_week</text>
+    <text x="852" y="1003" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">day_name</text>
+    <text x="852" y="1021" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">is_weekend</text>
+    <rect x="1550" y="835" width="350" height="210" fill="#F4F9F3" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="1550" y="835" width="350" height="35" fill="#D5E8D4" rx="4" stroke="#79A875" stroke-width="1.5" />
+    <rect x="1551" y="865" width="348" height="4" fill="#D5E8D4" rx="0" />
+    <text x="1725.0" y="858" font-family="Arial, sans-serif" font-size="17" fill="#244826" font-weight="700" text-anchor="middle">dim_payment_details</text>
+    <text x="1562" y="888" font-family="Arial, sans-serif" font-size="12" fill="#52647A" font-weight="400" text-anchor="start">One row per payment detail combination</text>
+    <line x1="1561" x2="1889" y1="895" y2="895" stroke="#79A875" stroke-opacity=".35" />
+    <text x="1562" y="913" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">PK</text>
+    <text x="1602" y="913" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_details_key</text>
+    <text x="1562" y="931" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1602" y="931" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_method</text>
+    <text x="1562" y="949" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1602" y="949" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_gateway</text>
+    <text x="1562" y="967" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1602" y="967" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">payment_status</text>
+    <text x="1562" y="985" font-family="Arial, sans-serif" font-size="11" fill="#244826" font-weight="700" text-anchor="start">UK*</text>
+    <text x="1602" y="985" font-family="Arial, sans-serif" font-size="14" fill="#182C40" font-weight="400" text-anchor="start">transaction_type</text>
+    <text x="60" y="1000" font-family="Arial, sans-serif" font-size="14" fill="#52647A" font-weight="400" text-anchor="start">All dimension-to-fact relationships: 1 to 0..N.</text>
+    <text x="60" y="1020" font-family="Arial, sans-serif" font-size="14" fill="#52647A" font-weight="400" text-anchor="start">Selected attributes shown; most operational load metadata omitted.</text>
+    <text x="60" y="1074" font-family="Arial, sans-serif" font-size="13" fill="#52647A" font-weight="400" text-anchor="start">PK  Primary key     ·     FK  Foreign key     ·     UK  Unique key     ·     UK*  Composite unique key     ·     G  Stored generated measure     ·     ID  Source reference (not a foreign key)</text>
+  </g>
+</svg>

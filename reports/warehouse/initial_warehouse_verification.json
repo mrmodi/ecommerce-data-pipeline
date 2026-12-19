@@ -1,0 +1,2041 @@
+{
+    "report_name": "Initial warehouse verification",
+    "generated_at": "2026-12-19T11:12:56.687929+00:00",
+    "status": "Passed",
+    "source_database": "ecommerce_db",
+    "warehouse_database": "ecommerce_analytics_db",
+    "database_access": "Read-only",
+    "source_expected_warehouse_counts": {
+        "dim_date": 2557,
+        "dim_product": 98752,
+        "dim_customer": 496969,
+        "fact_payments": 2329619,
+        "fact_orders": 1966457,
+        "fact_order_items": 4806314,
+        "dim_order_status": 7,
+        "dim_shipping_location": 110,
+        "dim_payment_details": 102
+    },
+    "warehouse_counts": {
+        "dim_payment_details": 102,
+        "dim_shipping_location": 110,
+        "dim_order_status": 7,
+        "dim_date": 2557,
+        "dim_product": 98752,
+        "dim_customer": 496969,
+        "fact_orders": 1966457,
+        "fact_payments": 2329619,
+        "fact_order_items": 4806314
+    },
+    "dimension_records": 598497,
+    "fact_records": 9102390,
+    "total_warehouse_records": 9700887,
+    "financial_summary": {
+        "orders": {
+            "order_count": 1966457,
+            "subtotal": "166332997526.79",
+            "discount_amount": "11302357888.81",
+            "tax_amount": "32962966633.93",
+            "shipping_charge": "99203005.00",
+            "total_amount": "188092809276.91"
+        },
+        "order_items": {
+            "item_count": 4806314,
+            "quantity": 7496639,
+            "subtotal": "162428579905.21",
+            "discount_amount": "11034271926.02",
+            "tax_amount": "32190264782.96",
+            "net_merchandise_amount": "151394307979.19",
+            "total_amount": "183584572762.15"
+        },
+        "payments": {
+            "transaction_count": 2329619,
+            "payment_count": 2156771,
+            "refund_count": 172848,
+            "successful_payment_count": 1797344,
+            "failed_payment_count": 213813,
+            "successful_refund_count": 172848,
+            "successful_payment_amount": "171925141041.88",
+            "failed_payment_amount": "20402707491.19",
+            "successful_refund_amount": "16467767252.86",
+            "net_collected_amount": "155457373789.02"
+        }
+    },
+    "verification": {
+        "passed_checks": 24,
+        "failed_checks": 0,
+        "total_checks": 24,
+        "checks": [
+            {
+                "check": "source_connection_read_only",
+                "expected": [
+                    "ecommerce_db",
+                    "on"
+                ],
+                "actual": [
+                    "ecommerce_db",
+                    "on"
+                ],
+                "passed": true
+            },
+            {
+                "check": "warehouse_connection_read_only",
+                "expected": [
+                    "ecommerce_analytics_db",
+                    "on"
+                ],
+                "actual": [
+                    "ecommerce_analytics_db",
+                    "on"
+                ],
+                "passed": true
+            },
+            {
+                "check": "initial_source_baseline_verified",
+                "expected": {
+                    "dim_date": 2557,
+                    "dim_customer": 496969,
+                    "dim_product": 98752,
+                    "dim_order_status": 7,
+                    "dim_shipping_location": 110,
+                    "dim_payment_details": 102,
+                    "fact_orders": 1966457,
+                    "fact_order_items": 4806314,
+                    "fact_payments": 2329619
+                },
+                "actual": {
+                    "dim_date": 2557,
+                    "dim_product": 98752,
+                    "dim_customer": 496969,
+                    "fact_payments": 2329619,
+                    "fact_orders": 1966457,
+                    "fact_order_items": 4806314,
+                    "dim_order_status": 7,
+                    "dim_shipping_location": 110,
+                    "dim_payment_details": 102
+                },
+                "passed": true
+            },
+            {
+                "check": "dim_date_record_count",
+                "expected": 2557,
+                "actual": 2557,
+                "passed": true
+            },
+            {
+                "check": "dim_customer_record_count",
+                "expected": 496969,
+                "actual": 496969,
+                "passed": true
+            },
+            {
+                "check": "dim_product_record_count",
+                "expected": 98752,
+                "actual": 98752,
+                "passed": true
+            },
+            {
+                "check": "dim_order_status_record_count",
+                "expected": 7,
+                "actual": 7,
+                "passed": true
+            },
+            {
+                "check": "dim_shipping_location_record_count",
+                "expected": 110,
+                "actual": 110,
+                "passed": true
+            },
+            {
+                "check": "dim_payment_details_record_count",
+                "expected": 102,
+                "actual": 102,
+                "passed": true
+            },
+            {
+                "check": "fact_orders_record_count",
+                "expected": 1966457,
+                "actual": 1966457,
+                "passed": true
+            },
+            {
+                "check": "fact_order_items_record_count",
+                "expected": 4806314,
+                "actual": 4806314,
+                "passed": true
+            },
+            {
+                "check": "fact_payments_record_count",
+                "expected": 2329619,
+                "actual": 2329619,
+                "passed": true
+            },
+            {
+                "check": "date_dimension_coverage_valid",
+                "expected": [
+                    2557,
+                    2557,
+                    2557,
+                    "2020-01-01",
+                    "2026-12-31"
+                ],
+                "actual": [
+                    2557,
+                    2557,
+                    2557,
+                    "2020-01-01",
+                    "2026-12-31"
+                ],
+                "passed": true
+            },
+            {
+                "check": "customer_initial_versions_valid",
+                "expected": [
+                    496969,
+                    496969,
+                    496969,
+                    0
+                ],
+                "actual": [
+                    496969,
+                    496969,
+                    496969,
+                    0
+                ],
+                "passed": true
+            },
+            {
+                "check": "orders_financial_totals_match",
+                "expected": [
+                    1966457,
+                    "166332997526.79",
+                    "11302357888.81",
+                    "32962966633.93",
+                    "99203005.00",
+                    "188092809276.91"
+                ],
+                "actual": [
+                    1966457,
+                    "166332997526.79",
+                    "11302357888.81",
+                    "32962966633.93",
+                    "99203005.00",
+                    "188092809276.91"
+                ],
+                "passed": true
+            },
+            {
+                "check": "order_items_financial_totals_match",
+                "expected": [
+                    4806314,
+                    7496639,
+                    "162428579905.21",
+                    "11034271926.02",
+                    "32190264782.96",
+                    "151394307979.19",
+                    "183584572762.15"
+                ],
+                "actual": [
+                    4806314,
+                    7496639,
+                    "162428579905.21",
+                    "11034271926.02",
+                    "32190264782.96",
+                    "151394307979.19",
+                    "183584572762.15"
+                ],
+                "passed": true
+            },
+            {
+                "check": "payments_financial_totals_match",
+                "expected": [
+                    2329619,
+                    2156771,
+                    172848,
+                    1797344,
+                    213813,
+                    172848,
+                    "171925141041.88",
+                    "20402707491.19",
+                    "16467767252.86",
+                    "155457373789.02"
+                ],
+                "actual": [
+                    2329619,
+                    2156771,
+                    172848,
+                    1797344,
+                    213813,
+                    172848,
+                    "171925141041.88",
+                    "20402707491.19",
+                    "16467767252.86",
+                    "155457373789.02"
+                ],
+                "passed": true
+            },
+            {
+                "check": "order_status_distribution_matches",
+                "expected": [
+                    [
+                        "Cancelled",
+                        157262,
+                        "15006715986.22"
+                    ],
+                    [
+                        "Confirmed",
+                        58948,
+                        "5706761427.55"
+                    ],
+                    [
+                        "Delivered",
+                        1474896,
+                        "141013448526.67"
+                    ],
+                    [
+                        "Pending",
+                        39372,
+                        "3785630006.71"
+                    ],
+                    [
+                        "Processing",
+                        58984,
+                        "5701006754.60"
+                    ],
+                    [
+                        "Returned",
+                        98375,
+                        "9364251152.54"
+                    ],
+                    [
+                        "Shipped",
+                        78620,
+                        "7514995422.62"
+                    ]
+                ],
+                "actual": [
+                    [
+                        "Cancelled",
+                        157262,
+                        "15006715986.22"
+                    ],
+                    [
+                        "Confirmed",
+                        58948,
+                        "5706761427.55"
+                    ],
+                    [
+                        "Delivered",
+                        1474896,
+                        "141013448526.67"
+                    ],
+                    [
+                        "Pending",
+                        39372,
+                        "3785630006.71"
+                    ],
+                    [
+                        "Processing",
+                        58984,
+                        "5701006754.60"
+                    ],
+                    [
+                        "Returned",
+                        98375,
+                        "9364251152.54"
+                    ],
+                    [
+                        "Shipped",
+                        78620,
+                        "7514995422.62"
+                    ]
+                ],
+                "passed": true
+            },
+            {
+                "check": "payment_distribution_matches",
+                "expected": [
+                    [
+                        "COD",
+                        "Internal",
+                        "Pending",
+                        "Payment",
+                        29008,
+                        "2780646165.89"
+                    ],
+                    [
+                        "COD",
+                        "Internal",
+                        "Success",
+                        "Payment",
+                        187415,
+                        "17995477653.11"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3814,
+                        "371704252.31"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10593,
+                        "991493404.29"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1986,
+                        "185605445.16"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80430,
+                        "7729603032.28"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8632,
+                        "829778091.81"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3909,
+                        "367763376.32"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10655,
+                        "1019734010.24"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        2005,
+                        "201499204.28"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80349,
+                        "7667505763.84"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8640,
+                        "817737688.31"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3924,
+                        "377938354.03"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10655,
+                        "1033185477.00"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1978,
+                        "196261094.85"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80391,
+                        "7741801044.95"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8686,
+                        "842121016.87"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3937,
+                        "372311491.56"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10629,
+                        "1011538449.75"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1965,
+                        "190835209.72"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80645,
+                        "7710043763.29"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8704,
+                        "823683973.02"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3831,
+                        "361438082.17"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10743,
+                        "1012175955.12"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1978,
+                        "196214786.18"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80529,
+                        "7698253208.89"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8653,
+                        "829655574.03"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3955,
+                        "375769470.36"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10650,
+                        "1011975290.98"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1946,
+                        "185722079.41"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80390,
+                        "7664250284.26"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8645,
+                        "800912111.64"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3851,
+                        "379787445.62"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10728,
+                        "1023317019.37"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1955,
+                        "191253988.81"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80576,
+                        "7667653300.60"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8714,
+                        "819301450.43"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3855,
+                        "373632733.00"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10733,
+                        "1024907671.58"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1958,
+                        "185691483.57"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80404,
+                        "7690538180.61"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8656,
+                        "824916159.81"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3968,
+                        "382431328.07"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10769,
+                        "1021174074.53"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1944,
+                        "184254436.35"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80602,
+                        "7634060575.31"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8626,
+                        "791103229.49"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3789,
+                        "351757383.46"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10462,
+                        "1004483681.84"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1884,
+                        "179303228.44"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80280,
+                        "7687239439.24"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8806,
+                        "843492657.74"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3936,
+                        "373075021.58"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10676,
+                        "1015423935.59"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1930,
+                        "191498645.68"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80592,
+                        "7742295369.59"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8635,
+                        "837557252.62"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3809,
+                        "363794206.64"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10801,
+                        "1030928090.11"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1951,
+                        "185100456.83"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80193,
+                        "7711534116.63"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8523,
+                        "818365494.93"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3876,
+                        "366799856.78"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10710,
+                        "1053864822.08"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1891,
+                        "173301937.97"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80255,
+                        "7689138425.32"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8563,
+                        "803114232.07"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3877,
+                        "378053030.71"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10656,
+                        "1011697557.60"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1934,
+                        "184937366.66"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80668,
+                        "7670022782.20"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8567,
+                        "809673170.76"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3902,
+                        "375563847.19"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10759,
+                        "1044140162.76"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1929,
+                        "184812618.39"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80842,
+                        "7747716737.87"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8631,
+                        "820636544.92"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3844,
+                        "385924171.10"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10758,
+                        "1021529873.54"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1878,
+                        "173394877.78"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80472,
+                        "7692439959.49"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8663,
+                        "842942304.07"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3991,
+                        "373388722.06"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10841,
+                        "1034051876.54"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1950,
+                        "179167785.69"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80667,
+                        "7759353259.86"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8739,
+                        "841480154.50"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3945,
+                        "373898750.51"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10613,
+                        "991578602.87"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1875,
+                        "184376082.89"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80677,
+                        "7654540023.62"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8662,
+                        "816557452.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3845,
+                        "348507762.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10757,
+                        "1034675196.89"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        2011,
+                        "202747771.32"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80605,
+                        "7694812915.68"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8628,
+                        "834108882.93"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3871,
+                        "368713189.49"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10625,
+                        "1010832338.51"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1929,
+                        "182969502.52"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80362,
+                        "7676861205.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8475,
+                        "820629810.67"
+                    ]
+                ],
+                "actual": [
+                    [
+                        "COD",
+                        "Internal",
+                        "Pending",
+                        "Payment",
+                        29008,
+                        "2780646165.89"
+                    ],
+                    [
+                        "COD",
+                        "Internal",
+                        "Success",
+                        "Payment",
+                        187415,
+                        "17995477653.11"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3814,
+                        "371704252.31"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10593,
+                        "991493404.29"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1986,
+                        "185605445.16"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80430,
+                        "7729603032.28"
+                    ],
+                    [
+                        "Credit Card",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8632,
+                        "829778091.81"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3909,
+                        "367763376.32"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10655,
+                        "1019734010.24"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        2005,
+                        "201499204.28"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80349,
+                        "7667505763.84"
+                    ],
+                    [
+                        "Credit Card",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8640,
+                        "817737688.31"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3924,
+                        "377938354.03"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10655,
+                        "1033185477.00"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1978,
+                        "196261094.85"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80391,
+                        "7741801044.95"
+                    ],
+                    [
+                        "Credit Card",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8686,
+                        "842121016.87"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3937,
+                        "372311491.56"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10629,
+                        "1011538449.75"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1965,
+                        "190835209.72"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80645,
+                        "7710043763.29"
+                    ],
+                    [
+                        "Credit Card",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8704,
+                        "823683973.02"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3831,
+                        "361438082.17"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10743,
+                        "1012175955.12"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1978,
+                        "196214786.18"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80529,
+                        "7698253208.89"
+                    ],
+                    [
+                        "Debit Card",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8653,
+                        "829655574.03"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3955,
+                        "375769470.36"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10650,
+                        "1011975290.98"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1946,
+                        "185722079.41"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80390,
+                        "7664250284.26"
+                    ],
+                    [
+                        "Debit Card",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8645,
+                        "800912111.64"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3851,
+                        "379787445.62"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10728,
+                        "1023317019.37"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1955,
+                        "191253988.81"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80576,
+                        "7667653300.60"
+                    ],
+                    [
+                        "Debit Card",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8714,
+                        "819301450.43"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3855,
+                        "373632733.00"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10733,
+                        "1024907671.58"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1958,
+                        "185691483.57"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80404,
+                        "7690538180.61"
+                    ],
+                    [
+                        "Debit Card",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8656,
+                        "824916159.81"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3968,
+                        "382431328.07"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10769,
+                        "1021174074.53"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1944,
+                        "184254436.35"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80602,
+                        "7634060575.31"
+                    ],
+                    [
+                        "Net Banking",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8626,
+                        "791103229.49"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3789,
+                        "351757383.46"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10462,
+                        "1004483681.84"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1884,
+                        "179303228.44"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80280,
+                        "7687239439.24"
+                    ],
+                    [
+                        "Net Banking",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8806,
+                        "843492657.74"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3936,
+                        "373075021.58"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10676,
+                        "1015423935.59"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1930,
+                        "191498645.68"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80592,
+                        "7742295369.59"
+                    ],
+                    [
+                        "Net Banking",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8635,
+                        "837557252.62"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3809,
+                        "363794206.64"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10801,
+                        "1030928090.11"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1951,
+                        "185100456.83"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80193,
+                        "7711534116.63"
+                    ],
+                    [
+                        "Net Banking",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8523,
+                        "818365494.93"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3876,
+                        "366799856.78"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10710,
+                        "1053864822.08"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1891,
+                        "173301937.97"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80255,
+                        "7689138425.32"
+                    ],
+                    [
+                        "UPI",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8563,
+                        "803114232.07"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3877,
+                        "378053030.71"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10656,
+                        "1011697557.60"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1934,
+                        "184937366.66"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80668,
+                        "7670022782.20"
+                    ],
+                    [
+                        "UPI",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8567,
+                        "809673170.76"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3902,
+                        "375563847.19"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10759,
+                        "1044140162.76"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        1929,
+                        "184812618.39"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80842,
+                        "7747716737.87"
+                    ],
+                    [
+                        "UPI",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8631,
+                        "820636544.92"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3844,
+                        "385924171.10"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10758,
+                        "1021529873.54"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1878,
+                        "173394877.78"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80472,
+                        "7692439959.49"
+                    ],
+                    [
+                        "UPI",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8663,
+                        "842942304.07"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Cancelled",
+                        "Payment",
+                        3991,
+                        "373388722.06"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Failed",
+                        "Payment",
+                        10841,
+                        "1034051876.54"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Pending",
+                        "Payment",
+                        1950,
+                        "179167785.69"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Success",
+                        "Payment",
+                        80667,
+                        "7759353259.86"
+                    ],
+                    [
+                        "Wallet",
+                        "Cashfree",
+                        "Success",
+                        "Refund",
+                        8739,
+                        "841480154.50"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Cancelled",
+                        "Payment",
+                        3945,
+                        "373898750.51"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Failed",
+                        "Payment",
+                        10613,
+                        "991578602.87"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Pending",
+                        "Payment",
+                        1875,
+                        "184376082.89"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Success",
+                        "Payment",
+                        80677,
+                        "7654540023.62"
+                    ],
+                    [
+                        "Wallet",
+                        "PayU",
+                        "Success",
+                        "Refund",
+                        8662,
+                        "816557452.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Cancelled",
+                        "Payment",
+                        3845,
+                        "348507762.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Failed",
+                        "Payment",
+                        10757,
+                        "1034675196.89"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Pending",
+                        "Payment",
+                        2011,
+                        "202747771.32"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Success",
+                        "Payment",
+                        80605,
+                        "7694812915.68"
+                    ],
+                    [
+                        "Wallet",
+                        "Razorpay",
+                        "Success",
+                        "Refund",
+                        8628,
+                        "834108882.93"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Cancelled",
+                        "Payment",
+                        3871,
+                        "368713189.49"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Failed",
+                        "Payment",
+                        10625,
+                        "1010832338.51"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Pending",
+                        "Payment",
+                        1929,
+                        "182969502.52"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Success",
+                        "Payment",
+                        80362,
+                        "7676861205.24"
+                    ],
+                    [
+                        "Wallet",
+                        "Stripe",
+                        "Success",
+                        "Refund",
+                        8475,
+                        "820629810.67"
+                    ]
+                ],
+                "passed": true
+            },
+            {
+                "check": "all_fact_customer_versions_valid",
+                "expected": 0,
+                "actual": 0,
+                "passed": true
+            },
+            {
+                "check": "order_item_cross_fact_consistency",
+                "expected": 0,
+                "actual": 0,
+                "passed": true
+            },
+            {
+                "check": "payment_cross_fact_consistency",
+                "expected": 0,
+                "actual": 0,
+                "passed": true
+            },
+            {
+                "check": "refund_original_payment_references_valid",
+                "expected": 0,
+                "actual": 0,
+                "passed": true
+            },
+            {
+                "check": "warehouse_foreign_keys_validated",
+                "expected": [
+                    11,
+                    11
+                ],
+                "actual": [
+                    11,
+                    11
+                ],
+                "passed": true
+            }
+        ]
+    },
+    "limitations": [
+        "Initial customer history uses the available customer snapshot with registration_date as effective_from.",
+        "True historical customer attribute versions before warehouse initialization are not available.",
+        "Source and warehouse use independent read-only snapshots. Source data must remain unchanged during initial loading and verification.",
+        "Financial reconciliation compares source and warehouse totals and distributions. It does not assert that all original business transactions are reconciled."
+    ],
+    "database_records_modified": false,
+    "execution_time_seconds": 37.2682
+}
